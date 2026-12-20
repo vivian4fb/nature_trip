@@ -1,14 +1,14 @@
 {
   "meta": {
     "title": "Trips & departure dates",
-    "description": "{count, plural, one {# small-group, naturalist-led nature trip} other {# small-group, naturalist-led nature trips}} in India, from the Western Ghats to the Himalaya: itineraries, route maps and departure dates."
+    "description": "{count, plural, one {# small-group, naturalist-led nature trip} other {# small-group, naturalist-led nature trips}} in India, from the Western Ghats to the Himalaya: itineraries and route maps."
   },
   "pageNav": {
     "label": "On this page"
   },
   "head": {
     "title": "Guided trips, <accent>honest expectations</accent>",
-    "lede": "Small-group nature trips led by naturalists, in the Western Ghats, Central India and the Himalaya. Each trip page has a day-by-day itinerary, a map and the next departure dates."
+    "lede": "Small-group nature trips led by naturalists, in the Western Ghats, Central India and the Himalaya. Each trip page has a day-by-day itinerary and a map. Departure dates are coming soon."
   },
   "nav": {
     "title": "Trips",
@@ -22,13 +22,14 @@
   },
   "list": {
     "title": "Choose your trip",
-    "intro": "Small groups on set dates. Every date is confirmed when you enquire."
+    "intro": "Small groups on set dates. New dates are coming soon."
   },
   "card": {
     "duration": "Duration",
     "difficulty": "Difficulty",
     "season": "Season",
     "nextDepartures": "Next departures",
+    "comingSoon": "Coming Soon",
     "cta": "Itinerary, map & dates"
   },
   "private": {

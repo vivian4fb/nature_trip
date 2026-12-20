@@ -109,7 +109,7 @@
     "lede": "Small groups on fixed dates, or the same routes privately on your own dates.",
     "days": "{count, plural, one {# day} other {# days}}",
     "nextDepartures": "Next departures",
-    "next": "Next",
+    "comingSoon": "Coming Soon",
     "lines": {
       "western-ghats-endemics": "Rainforest bird sanctuaries, cloud grassland and tiger country, from Kerala to Karnataka.",
       "monsoon-rainforest-nights": "The forest at its greenest: frogs, reptiles and night walks, when the rains bring everything out."

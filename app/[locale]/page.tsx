@@ -11,7 +11,6 @@ import type { Trip } from '@/lib/data';
 import { creditText, img, photoOrThrow } from '@/lib/photos';
 import { blurStyle, blurUrl } from '@/lib/placeholders';
 import { factsFor } from '@/lib/speciesFacts';
-import { getDepartures, formatDate } from '@/lib/schedule';
 import { waLink } from '@/lib/site';
 import HomeHero from '@/components/HomeHero';
 import SpeciesIndex, { type IndexSpecies, type SpeciesGroup } from '@/components/SpeciesIndex';
@@ -233,7 +232,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             {FEATURED.map((f) => {
               const tr = trip(f.id);
               const p = photoOrThrow(f.photo);
-              const dates = getDepartures(tr, 2);
               return (
                 <Link key={tr.id} href={`/trips/${tr.id}/`} className="group block">
                   <span className="block aspect-[16/10] overflow-hidden rounded-xl bg-wd-deep" style={blurStyle(p.src)}>
@@ -256,11 +254,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                   <span className="mt-2 block text-wd-muted leading-relaxed">{t(`trips.lines.${f.id}`)}</span>
                   <span className="mt-4 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm">
                     <span className="text-wd-faint">{t('trips.nextDepartures')}</span>
-                    {dates.map((d) => (
-                      <time key={d} dateTime={d} className="font-medium text-wd-ink tabular-nums">
-                        {formatDate(d, locale)}
-                      </time>
-                    ))}
+                    <span className="font-medium text-wd-ink">{t('trips.comingSoon')}</span>
                   </span>
                 </Link>
               );
@@ -270,7 +264,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             {MORE.map((m) => {
               const tr = trip(m.id);
               const p = photoOrThrow(m.photo);
-              const dates = getDepartures(tr, 2);
               return (
                 <Link key={tr.id} href={`/trips/${tr.id}/`} className="group grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-center gap-5">
                   <span className="block aspect-[4/3] overflow-hidden rounded-xl bg-wd-deep" style={blurStyle(p.src)}>
@@ -295,10 +288,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                     </span>
                     <span className="mt-1.5 block text-sm leading-relaxed text-wd-muted">{tr.description}</span>
                     <span className="mt-2 flex flex-wrap items-baseline gap-x-3 text-sm">
-                      <span className="text-wd-faint">{t('trips.next')}</span>
-                      {dates.map((d) => (
-                        <time key={d} dateTime={d} className="font-medium text-wd-ink tabular-nums">{formatDate(d, locale)}</time>
-                      ))}
+                      <span className="text-wd-faint">{t('trips.nextDepartures')}</span>
+                      <span className="font-medium text-wd-ink">{t('trips.comingSoon')}</span>
                     </span>
                   </span>
                 </Link>

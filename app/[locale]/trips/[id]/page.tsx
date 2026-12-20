@@ -15,7 +15,7 @@ import { creditText, img, photoName, photoOrThrow, tripPhoto, tripPhotoSlugs, tr
 import { blurStyle, blurUrl } from '@/lib/placeholders';
 import PhotoStrip, { type StripPhoto } from '@/components/PhotoStrip';
 import { routeFor } from '@/lib/routePhotos';
-import { describeDepartureRule, formatDepartureRange, getDepartures } from '@/lib/schedule';
+import { describeDepartureRule } from '@/lib/schedule';
 import { SITE, SITE_URL, waLink } from '@/lib/site';
 import { categorySlug } from '../../faq/faq-utils';
 import PrintButton from '../PrintButton';
@@ -31,9 +31,6 @@ export const dynamicParams = false;
 export async function generateStaticParams() {
   return englishTrips.map((trip) => ({ id: trip.id }));
 }
-
-/** Number of upcoming departures listed on each trip page. */
-const DEPARTURE_COUNT = 4;
 
 const DIFFICULTY_CHIP: Record<Trip['difficulty'], string> = {
   Easy: 'chip',
@@ -98,8 +95,6 @@ export default async function TripDetailPage({ params }: PageArgs) {
   const { trips, guestResponsibilities } = getContent(locale);
 
   const photo = tripPhoto(trip.id);
-  // Computed here, at build time, never in client code (see lib/schedule.ts).
-  const departures = getDepartures(trip, DEPARTURE_COUNT);
   const fit = tripFit(english, locale);
   const mapId = isTripMapId(trip.id) ? trip.id : null;
   const mapKind = mapId ? tripMaps[mapId].kind : null;
@@ -177,9 +172,7 @@ export default async function TripDetailPage({ params }: PageArgs) {
               </ul>
               <p className="mt-6 text-sm">
                 <span className="text-wd-faint">{`${t('hero.nextDeparture')} `}</span>
-                <time dateTime={departures[0]} className="font-semibold text-wd-ink">
-                  {formatDepartureRange(trip, departures[0], locale)}
-                </time>
+                <span className="font-semibold text-wd-ink">{t('dates.comingSoon')}</span>
               </p>
               <div className="mt-7 flex flex-wrap gap-3 no-print">
                 <a href="#dates" className="btn btn-primary">{t('hero.seeDates')}</a>
@@ -454,25 +447,7 @@ export default async function TripDetailPage({ params }: PageArgs) {
           </div>
 
           <div className="grid gap-6 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:items-start">
-            <ul className="border-t border-[var(--wd-line)]" aria-label={t('dates.listLabel')}>
-              {departures.map((d, i) => (
-                <li key={d} className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-[var(--wd-line)] py-4">
-                  <time dateTime={d} className="text-lg font-semibold text-wd-ink tabular-nums">
-                    {formatDepartureRange(trip, d, locale)}
-                  </time>
-                  <span className="flex items-baseline gap-4">
-                    {i === 0 && <span className="text-sm font-medium text-wd-lime">{t('dates.next')}</span>}
-                    <Link
-                      href={{ pathname: '/contact/', query: { trip: trip.id, date: formatDepartureRange(trip, d, locale) }, hash: 'enquiry' }}
-                      className="link-arrow text-sm no-print"
-                      aria-label={t('dates.askDateLabel', { date: formatDepartureRange(trip, d, locale) })}
-                    >
-                      {t('dates.askDate')}
-                    </Link>
-                  </span>
-                </li>
-              ))}
-            </ul>
+            <p className="border-y border-[var(--wd-line)] py-6 text-lg font-semibold text-wd-ink">{t('dates.comingSoon')}</p>
 
             <aside className="glass glass-strong glass-pad">
               <p className="text-sm leading-relaxed text-wd-muted">{t('dates.tellUs')}</p>

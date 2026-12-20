@@ -732,7 +732,6 @@ export const faqCategories: FaqCategory[] = [
   'Booking'
 ];
 
-const leadWeeks = Math.round(SITE.bookingLeadDays / 7);
 
 export const faqs: Faq[] = [
   // --- About the trips -----------------------------------------------------
@@ -975,11 +974,10 @@ export const faqs: Faq[] = [
   },
   {
     category: 'Booking',
-    question: 'Are the listed dates fixed? How far ahead should I book?',
+    question: 'When are the departure dates?',
     policy: true,
     answer:
-      `The dates on each trip page are planned departures for the coming seasons, set by each trip's season and departure pattern. We list departures at least ${leadWeeks} weeks ahead, to leave time for park permits, lodges and your own travel plans. ` +
-      'We confirm each date with you when you enquire. If none of them suits you, ask about a private departure. ' +
+      'Departure dates are coming soon. Until then, tell us when you would like to travel, or ask about a private departure. ' +
       'Parks occasionally close or suspend safaris at short notice for weather, wildlife-management or legal reasons. If that happens on your dates, we substitute a comparable site or activity and tell you as early as we can.'
   }
 ];

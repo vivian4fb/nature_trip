@@ -1,4 +1,4 @@
-import { useLocale, useTranslations } from 'next-intl';
+import { useTranslations } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { LOCALE_META, type Locale } from '@/i18n/locales';
 import type { Metadata } from 'next';
@@ -10,7 +10,6 @@ import IndiaOverviewMap from '@/components/IndiaOverviewMap';
 import { getContent } from '@/lib/content';
 import type { Trip } from '@/lib/data';
 import { img, photoName, tripPhoto } from '@/lib/photos';
-import { formatDate, getDepartures } from '@/lib/schedule';
 import { SITE, waLink } from '@/lib/site';
 
 /* Western Ghats home-ground trips first; the rest keep their lib/data.ts order. */
@@ -34,9 +33,6 @@ function privateServices(locale: Locale) {
     return service;
   });
 }
-
-/** Next departure dates shown on each card. */
-const CARD_DEPARTURES = 3;
 
 const DIFFICULTY_CHIP: Record<Trip['difficulty'], string> = {
   Easy: 'chip',
@@ -108,7 +104,7 @@ export default async function TripsPage({ params }: { params: Promise<{ locale: 
         </div>
       </section>
 
-      {/* One card per trip, with the next departures. */}
+      {/* One card per trip. */}
       <section id="trips" className="wd-section">
         <div className="wd-wrap">
           <div className="wd-head">
@@ -168,10 +164,7 @@ export default async function TripsPage({ params }: { params: Promise<{ locale: 
 function TripCard({ trip }: { trip: Trip }) {
   const t = useTranslations('trips.card');
   const difficulty = useTranslations('tripDetail.difficulty');
-  const locale = useLocale();
   const photo = tripPhoto(trip.id);
-  // Computed at build time in this server component, never in client code.
-  const dates = getDepartures(trip, CARD_DEPARTURES);
   const href = `/trips/${trip.id}/`;
   return (
     <article className="glass card-3d overflow-hidden flex flex-col">
@@ -213,13 +206,7 @@ function TripCard({ trip }: { trip: Trip }) {
         </dl>
         <div className="mt-auto">
           <p className="mb-2 text-sm text-wd-faint">{t('nextDepartures')}</p>
-          <ul className="mb-5 flex flex-wrap gap-x-4 gap-y-1 text-sm font-medium text-wd-ink tabular-nums">
-            {dates.map((d) => (
-              <li key={d}>
-                <time dateTime={d}>{formatDate(d, locale)}</time>
-              </li>
-            ))}
-          </ul>
+          <p className="mb-5 text-sm font-medium text-wd-ink">{t('comingSoon')}</p>
           <Link href={href} className="btn btn-primary w-full">{t('cta')}</Link>
         </div>
       </div>

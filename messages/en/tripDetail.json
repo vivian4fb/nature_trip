@@ -141,18 +141,15 @@
   },
   "dates": {
     "title": "Upcoming departures",
-    "intro": "{rule}. Dates are confirmed when you enquire, and private departures on dates of your choosing are available.",
-    "listLabel": "Upcoming departure dates",
-    "next": "Next departure",
+    "intro": "{rule}. Private departures on dates of your choosing are available.",
+    "comingSoon": "Coming Soon",
     "tellUs": "Tell us which date you have in mind, your group size and any dietary or medical needs.",
     "enquire": "Enquire on WhatsApp",
     "enquireMessage": "Hello Wildora, I'm interested in the {trip}. Could you tell me more?",
     "privateDates": "Ask about private dates",
     "privateMessage": "Hello Wildora, I'd like to ask about a private departure of the {trip} on our own dates.",
     "form": "Send an enquiry form",
-    "whyMonths": "Why these months",
-    "askDate": "Ask about this date",
-    "askDateLabel": "Ask about this date: {date}"
+    "whyMonths": "Why these months"
   },
   "seo": {
     "western-ghats-endemics": {
