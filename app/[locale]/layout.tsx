@@ -36,8 +36,8 @@ export const viewport: Viewport = {
   viewportFit: 'cover',
   /* Android: the keyboard shrinks the layout like on iOS, so focused fields stay in view. */
   interactiveWidget: 'resizes-content',
-  themeColor: '#f1f2e9',
-  colorScheme: 'light',
+  themeColor: '#071712',
+  colorScheme: 'dark',
 };
 
 export default async function LocaleLayout({ children, params }: { children: ReactNode; params: Promise<{ locale: string }> }) {

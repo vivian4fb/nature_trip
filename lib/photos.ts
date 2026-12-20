@@ -1,5 +1,6 @@
 import { overlayEntry } from '@/i18n/content';
 import type { Locale } from '@/i18n/locales';
+import { BASE_PATH } from './deployment';
 import type { PlacePhoto } from './placePhotos';
 
 export interface Photo {
@@ -182,8 +183,7 @@ export function photoOrThrow(slug: string): Photo {
   return p;
 }
 
-/* GitHub Pages serves the site under /nature_trip; <img> src needs the prefix explicitly. */
-export const BASE_PATH = '/nature_trip';
+export { BASE_PATH };
 export const img = (path: string) => `${BASE_PATH}${path}`;
 
 /** "Author, licence" for a credited photo, else undefined. */

@@ -12,6 +12,7 @@ import { creditText, img, photoOrThrow } from '@/lib/photos';
 import { blurStyle, blurUrl } from '@/lib/placeholders';
 import { factsFor } from '@/lib/speciesFacts';
 import { waLink } from '@/lib/site';
+import './home.css';
 import HomeHero from '@/components/HomeHero';
 import SpeciesIndex, { type IndexSpecies, type SpeciesGroup } from '@/components/SpeciesIndex';
 import { WhatsAppIcon } from '@/components/FloatingCTA';
@@ -19,7 +20,7 @@ import GuestReviews from '@/components/GuestReviews';
 import SeasonLegend from '@/components/SeasonLegend';
 
 /* Home: enough to spark curiosity; the detail lives one click deeper.
-   Hero → numbers → species index → naturalists → trips → guest reviews → seasons → contact. */
+   Hero → numbers → trips → species index → naturalists → guest reviews → seasons → contact. */
 
 type HomeMessages = Messages['home'];
 
@@ -55,23 +56,19 @@ const FIELD: { name: keyof HomeMessages['field']['photos']; widths: number[] }[]
 ];
 const fieldSrc = (name: string, w: number) => `/photos/field/${name}-${w}.webp`;
 
-const SEASON_ORDER: (keyof HomeMessages['seasons']['shortTitles'])[] = [
+const TRIP_ORDER: (keyof HomeMessages['seasons']['shortTitles'])[] = [
   'western-ghats-endemics',
   'monsoon-rainforest-nights',
   'central-india-big-cats',
   'himalaya-birds-mountain-wildlife',
 ];
 
-const FEATURED: { id: keyof HomeMessages['trips']['lines']; photo: string }[] = [
-  { id: 'western-ghats-endemics', photo: 'grassland-shola-mosaic' },
-  { id: 'monsoon-rainforest-nights', photo: 'bronze-frog' },
-];
-
-/* The other two trips, smaller: photo beside the facts, with the trip's own description. */
-const MORE = [
-  { id: 'central-india-big-cats', photo: 'tigress-with-cubs' },
-  { id: 'himalaya-birds-mountain-wildlife', photo: 'himalayan-whistling-thrush' },
-];
+const TRIP_PHOTOS: Record<(typeof TRIP_ORDER)[number], string> = {
+  'western-ghats-endemics': 'grassland-shola-mosaic',
+  'monsoon-rainforest-nights': 'bronze-frog',
+  'central-india-big-cats': 'tigress-with-cubs',
+  'himalaya-birds-mountain-wildlife': 'himalayan-whistling-thrush',
+};
 
 /* Title and description come from the layout (common.meta). */
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }): Promise<Metadata> {
@@ -113,28 +110,84 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
 
   return (
     <>
-      <HomeHero />
+      <HomeHero locale={locale} />
 
-      {/* The business in three numbers, each with the sentence that backs it */}
-      <section className="wd-wrap" aria-label={t('stats.label')}>
-        <dl className="grid sm:grid-cols-3 border-b border-[var(--wd-line)]">
-          {STATS.map(([figure, key], i) => (
-            <div
-              key={key}
-              className={`flex flex-col py-6 sm:py-8 ${i > 0 ? 'border-t sm:border-t-0 sm:border-l border-[var(--wd-line)] sm:pl-8' : ''} ${i < 2 ? 'sm:pr-8' : ''}`}
-            >
-              <dt className="order-2 mt-2 font-semibold text-wd-ink">{t(`stats.${key}.label`)}</dt>
-              <dd className="order-1 font-display text-[clamp(2.75rem,5vw,3.75rem)] font-semibold leading-none tracking-[-0.03em] text-wd-ink tabular-nums">
-                {figure}
-              </dd>
-              <dd className="order-3 mt-1 text-sm leading-relaxed text-wd-muted">{t(`stats.${key}.note`)}</dd>
+      <section className="field-stats" aria-label={t('stats.label')}>
+        <dl className="wd-wrap">
+          {STATS.map(([figure, key]) => (
+            <div key={key}>
+              <dt>
+                <svg width="40" height="40" viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  {key === 'years' && (
+                    <>
+                      <circle cx="8" cy="22" r="6" /><circle cx="24" cy="22" r="6" />
+                      <path d="M2.4 20 6 8h7l1 14m4 0 1-14h7l3.6 12M8 8V5h4v3m8 0V5h4v3M14 14h4m-4 5h4" />
+                    </>
+                  )}
+                  {key === 'species' && (
+                    <path d="M5 24C4 14 11 5 27 3c1 16-6 25-19 23M3 29 22 10M11 21v-6m5 1 6-1m-11 6 7-1" />
+                  )}
+                  {key === 'groupSize' && (
+                    <>
+                      <circle cx="16" cy="10" r="4.5" />
+                      <path d="M8 27v-2a8 8 0 0 1 16 0v2M7 8a4 4 0 1 0 0 8m18-8a4 4 0 1 1 0 8M2 25a6 6 0 0 1 5-6m23 6a6 6 0 0 0-5-6" />
+                    </>
+                  )}
+                </svg>
+                {t(`stats.${key}.label`)}
+              </dt>
+              <dd>{figure}</dd>
+              <dd className="sr-only">{t(`stats.${key}.note`)}</dd>
             </div>
           ))}
         </dl>
       </section>
 
+      <section className="wd-section" id="trips">
+        <div className="wd-wrap">
+          <div className="flex flex-wrap gap-5 items-end justify-between mb-8">
+            <div>
+              <h2 className="h-section">{t('trips.title')}</h2>
+              <p className="lede mt-3">{t('trips.lede')}</p>
+            </div>
+            <Link href="/trips/" className="link-arrow">{t('trips.all')}</Link>
+          </div>
+          <div className="grid gap-5 md:grid-cols-2">
+            {TRIP_ORDER.map((id) => {
+              const tr = trip(id);
+              const photo = photoOrThrow(TRIP_PHOTOS[id]);
+              return (
+                <Link key={id} href={`/trips/${id}/`} className="expedition">
+                  <img
+                    src={img(photo.src)}
+                    srcSet={`${img(photo.thumb)} 480w, ${img(photo.src)} ${photo.w}w`}
+                    sizes="(min-width: 768px) 45vw, 100vw"
+                    loading="lazy" decoding="async" alt=""
+                    style={blurStyle(photo.src)}
+                  />
+                  <span className="expedition__arrow" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6">
+                      <path d="M4 16 16 4M4 4h12v12" />
+                    </svg>
+                  </span>
+                  <span className="expedition__facts">
+                    {t('trips.days', { count: tr.durationDays })} · {t(`trips.difficulty.${tr.difficulty}`)}
+                  </span>
+                  <span className="expedition__title">{tr.title}</span>
+                  <span className="text-white/90">{tr.season}</span>
+                </Link>
+              );
+            })}
+          </div>
+          <div className="flex flex-wrap items-center justify-between gap-4 mt-6">
+            <p className="text-wd-muted">{t('trips.nextDepartures')} · {t('trips.comingSoon')}</p>
+            <Link href="/trips/western-ghats-endemics/#itinerary" className="link-arrow">{t('journeyCta')}</Link>
+          </div>
+        </div>
+      </section>
+
       {/* Species index */}
-      <section className="wd-section" id="species">
+      <section className="wd-section border-t border-[var(--wd-line)]" id="species">
         <div className="wd-wrap">
           <div className="mb-8 max-w-2xl">
             <h2 className="h-section">{t('species.title')}</h2>
@@ -221,87 +274,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
-      {/* Trips */}
-      <section className="wd-section" id="trips">
-        <div className="wd-wrap">
-          <div className="mb-10 max-w-2xl">
-            <h2 className="h-section">{t('trips.title')}</h2>
-            <p className="lede mt-3">{t('trips.lede')}</p>
-          </div>
-          <div className="grid gap-x-8 gap-y-10 md:grid-cols-2">
-            {FEATURED.map((f) => {
-              const tr = trip(f.id);
-              const p = photoOrThrow(f.photo);
-              return (
-                <Link key={tr.id} href={`/trips/${tr.id}/`} className="group block">
-                  <span className="block aspect-[16/10] overflow-hidden rounded-xl bg-wd-deep" style={blurStyle(p.src)}>
-                    <img
-                      src={img(p.src)}
-                      alt=""
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover transition-transform duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.02]"
-                    />
-                  </span>
-                  <span className="mt-5 flex flex-wrap gap-x-5 gap-y-1 text-sm text-wd-muted">
-                    <span>{t('trips.days', { count: tr.durationDays })}</span>
-                    <span>{t(`trips.difficulty.${tr.difficulty}`)}</span>
-                    <span>{tr.season}</span>
-                  </span>
-                  <span className="mt-2 block font-display text-2xl md:text-3xl font-semibold text-wd-ink group-hover:text-wd-lime transition-colors">
-                    {tr.title}
-                  </span>
-                  <span className="mt-2 block text-wd-muted leading-relaxed">{t(`trips.lines.${f.id}`)}</span>
-                  <span className="mt-4 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm">
-                    <span className="text-wd-faint">{t('trips.nextDepartures')}</span>
-                    <span className="font-medium text-wd-ink">{t('trips.comingSoon')}</span>
-                  </span>
-                </Link>
-              );
-            })}
-          </div>
-          <div className="mt-10 grid gap-x-8 gap-y-8 md:grid-cols-2">
-            {MORE.map((m) => {
-              const tr = trip(m.id);
-              const p = photoOrThrow(m.photo);
-              return (
-                <Link key={tr.id} href={`/trips/${tr.id}/`} className="group grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-center gap-5">
-                  <span className="block aspect-[4/3] overflow-hidden rounded-xl bg-wd-deep" style={blurStyle(p.src)}>
-                    <img
-                      src={img(p.thumb)}
-                      srcSet={`${img(p.thumb)} 480w, ${img(p.src)} ${p.w}w`}
-                      sizes="(min-width: 768px) 20vw, 40vw"
-                      alt=""
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover transition-transform duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.02]"
-                    />
-                  </span>
-                  <span>
-                    <span className="flex flex-wrap gap-x-4 gap-y-0.5 text-sm text-wd-muted">
-                      <span>{t('trips.days', { count: tr.durationDays })}</span>
-                      <span>{t(`trips.difficulty.${tr.difficulty}`)}</span>
-                      <span>{tr.season}</span>
-                    </span>
-                    <span className="mt-1.5 block font-display text-xl md:text-2xl font-semibold leading-tight text-wd-ink group-hover:text-wd-lime transition-colors">
-                      {tr.title}
-                    </span>
-                    <span className="mt-1.5 block text-sm leading-relaxed text-wd-muted">{tr.description}</span>
-                    <span className="mt-2 flex flex-wrap items-baseline gap-x-3 text-sm">
-                      <span className="text-wd-faint">{t('trips.nextDepartures')}</span>
-                      <span className="font-medium text-wd-ink">{t('trips.comingSoon')}</span>
-                    </span>
-                  </span>
-                </Link>
-              );
-            })}
-          </div>
-          <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8 border-t border-[var(--wd-line)] pt-6 text-wd-muted">
-            <Link href="/trips/western-ghats-endemics/#itinerary" className="link-arrow shrink-0">{t('journeyCta')}</Link>
-          </div>
-        </div>
-      </section>
-
       <GuestReviews reviews={reviews} />
 
       {/* When to go */}
@@ -324,7 +296,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               </tr>
             </thead>
             <tbody>
-              {SEASON_ORDER.map((id) => {
+              {TRIP_ORDER.map((id) => {
                 const tr = trip(id);
                 return (
                   <tr key={id}>
@@ -354,7 +326,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       </section>
 
       {/* Contact */}
-      <section className="wd-section bg-wd-deep">
+      <section className="wd-section home-contact">
         <div className="wd-wrap wd-wrap--narrow text-center">
           <h2 className="h-section">{t('contact.title')}</h2>
           <p className="lede mt-4 max-w-xl mx-auto">{t('contact.lede')}</p>

@@ -52,7 +52,7 @@ export default function Footer() {
       <div className="wd-wrap py-12 grid gap-10 md:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
         <div>
           <Link href="/" className="inline-flex items-center gap-2.5">
-            <LeafMark className="w-9 h-9" id="wdfoot" />
+            <LeafMark className="brand-mark" />
             <span className="font-display text-2xl font-semibold text-wd-ink">{SITE.name}</span>
           </Link>
           <p className="mt-4 text-sm leading-relaxed text-wd-muted max-w-sm">{t('tagline')}</p>
@@ -82,7 +82,7 @@ export default function Footer() {
           <h3 className="font-display text-lg font-semibold text-wd-ink mb-3">{t('talkToUs')}</h3>
           {/* A quiet link, not a green button: the page's own WhatsApp button stays the one call to action. */}
           <a href={waLink(tw('footer'))} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-semibold text-wd-ink underline underline-offset-4 decoration-[var(--wd-line-strong)] hover:decoration-current">
-            <WhatsAppIcon className="w-5 h-5 text-[#1a9e4b]" /> {SITE.whatsapp.display}
+            <WhatsAppIcon className="w-5 h-5 text-wd-lime" /> {SITE.whatsapp.display}
           </a>
           {SITE.email && (
             <p className="mt-4 text-sm">

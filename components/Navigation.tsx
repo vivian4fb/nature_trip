@@ -53,8 +53,8 @@ const isGroup = (item: NavLink | NavGroup): item is NavGroup => 'links' in item;
 const [BRAND_MAIN, ...brandRest] = SITE.name.split(' ');
 const BRAND_SUB = brandRest.join(' ');
 
-/* Solid paper bar. On the home page it starts clear over the full-bleed hero photo
-   (white text) and turns to paper once the page scrolls. Dropdowns are disclosure buttons
+/* Solid evergreen bar. On the home page it starts clear over the full-bleed hero photo
+   (white text) and turns opaque once the page scrolls. Dropdowns are disclosure buttons
    (click or tap; a mouse also opens them on hover), closed by Escape, a click outside, focus
    leaving, or navigating. */
 export default function Navigation() {
@@ -179,44 +179,43 @@ export default function Navigation() {
   return (
     <header className="site-nav no-print" data-over-hero={overHero ? '' : undefined}>
       <nav className="wd-wrap flex items-center justify-between h-16 md:h-[72px]" aria-label={t('label')}>
-        <Link href="/" className="flex items-center gap-2.5" aria-label={t('homeLabel')}>
-          <LeafMark className="w-8 h-8" id="wdnav" />
+        <Link href="/" className="brand flex items-center gap-2.5" aria-label={t('homeLabel')}>
+          <LeafMark className="brand-mark" />
           <span className="leading-none">
-            <span className="block font-display text-[1.35rem] font-semibold">{BRAND_MAIN}</span>{' '}
-            {BRAND_SUB && <span className="block text-[0.6rem] uppercase tracking-[0.3em] opacity-75 mt-0.5">{BRAND_SUB}</span>}
+            <span className="brand-name block">{BRAND_MAIN}</span>{' '}
+            {BRAND_SUB && <span className="brand-sub block">{BRAND_SUB}</span>}
           </span>
         </Link>
 
-        <div className="flex items-center gap-5 lg:gap-8">
-          <div className="hidden lg:flex items-center gap-8">
-            {NAV.map((item) =>
-              isGroup(item) ? (
-                dropdown(
-                  item.label,
-                  t(item.label),
-                  item.links.map((l) => (
-                    <li key={l.href}>
-                      <Link
-                        href={l.href}
-                        className="nav-drop__link"
-                        aria-current={isActive(l.href) ? 'page' : undefined}
-                        onClick={() => setDrop(null)}
-                      >
-                        {t(l.label)}
-                      </Link>
-                    </li>
-                  )),
-                  { active: item.links.some((l) => isActive(l.href)) },
-                )
-              ) : (
-                <Link key={item.href} href={item.href} className="nav-link" aria-current={isActive(item.href) ? 'page' : undefined}>
-                  {t(item.label)}
-                </Link>
-              ),
-            )}
-            <Link href="/contact/" className={`btn ${overHero ? 'btn-light' : 'btn-primary'} !py-2.5 !px-5 text-sm`}>{t('planTrip')}</Link>
-          </div>
+        <div className="hidden lg:flex items-center gap-9">
+          {NAV.map((item) =>
+            isGroup(item) ? (
+              dropdown(
+                item.label,
+                t(item.label),
+                item.links.map((l) => (
+                  <li key={l.href}>
+                    <Link
+                      href={l.href}
+                      className="nav-drop__link"
+                      aria-current={isActive(l.href) ? 'page' : undefined}
+                      onClick={() => setDrop(null)}
+                    >
+                      {t(l.label)}
+                    </Link>
+                  </li>
+                )),
+                { active: item.links.some((l) => isActive(l.href)) },
+              )
+            ) : (
+              <Link key={item.href} href={item.href} className="nav-link" aria-current={isActive(item.href) ? 'page' : undefined}>
+                {t(item.label)}
+              </Link>
+            ),
+          )}
+        </div>
 
+        <div className="flex items-center gap-3 lg:gap-6">
           {/* Every planned language; those not yet published are listed but not links. */}
           {dropdown(
             'language',
@@ -252,6 +251,13 @@ export default function Navigation() {
             /* Starts with the visible code, so speech users can say what they see. */
             { label: `${locale.toUpperCase()} – ${tl('button', { language: LOCALE_META[locale].name })}`, end: true },
           )}
+
+          <Link href="/contact/" className="btn btn-primary hidden lg:inline-flex !py-3 !px-5">
+            {t('planTrip')}
+            <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+              <path d="M4 16 16 4M4 4h12v12" />
+            </svg>
+          </Link>
 
           <button
             ref={menuButton}

@@ -72,10 +72,7 @@ export interface SiteConfig {
   timeZone: string;
 }
 
-/** The published site's root URL (with the GitHub Pages base path), for canonical links, the sitemap
-    and structured data. Temporarily the calvin223 fork's GitHub Pages (2026-10-14); change it when
-    the site moves to its own domain. */
-export const SITE_URL = 'https://calvin223.github.io/nature_trip/';
+export { SITE_URL } from './deployment';
 
 export const SITE: SiteConfig = {
   name: 'Wildora Expeditions',

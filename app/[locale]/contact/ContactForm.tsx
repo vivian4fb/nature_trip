@@ -211,7 +211,7 @@ export default function ContactForm({ trips }: { trips: TripOption[] }) {
       </p>
 
       {attempted && errorCount > 0 && (
-        <div role="alert" className="wd-appear mt-5 rounded-xl border border-[rgba(226,85,59,0.45)] bg-[rgba(226,85,59,0.12)] px-4 py-3 text-sm text-[#7c2a1a]">
+        <div role="alert" className="wd-appear mt-5 rounded-xl border border-[rgba(226,85,59,0.45)] bg-[rgba(226,85,59,0.12)] px-4 py-3 text-sm text-wd-trogon">
           {t('form.errorSummary', { count: errorCount })}
         </div>
       )}
@@ -337,7 +337,7 @@ export default function ContactForm({ trips }: { trips: TripOption[] }) {
           </div>
         )}
         {status === 'error' && (
-          <div className="wd-appear rounded-xl border border-[rgba(226,85,59,0.45)] bg-[rgba(226,85,59,0.12)] px-4 py-3 text-sm leading-relaxed text-[#7c2a1a]">
+          <div className="wd-appear rounded-xl border border-[rgba(226,85,59,0.45)] bg-[rgba(226,85,59,0.12)] px-4 py-3 text-sm leading-relaxed text-wd-trogon">
             {t(hasEmail ? 'form.status.errorWithEmail' : 'form.status.error')}
           </div>
         )}

@@ -1,49 +1,54 @@
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
-import { img } from '@/lib/photos';
-import { blurStyle } from '@/lib/placeholders';
+import type { Locale } from '@/i18n/locales';
+import { img, photoOrThrow } from '@/lib/photos';
+import { factsFor } from '@/lib/speciesFacts';
+import WildlifeCarousel from './WildlifeCarousel';
 
-/* Full-bleed hero: one photograph, the headline anchored bottom-left.
-   Art-directed crops from the client's 6000 px original (scripts/build-images.mjs):
-   16:9 on landscape screens, 9:16 on phones. */
-const WIDE = '/photos/hero/tiger-wide-2400.webp';
+const PHOTOS = ['tiger-cub-resting', 'white-throated-kingfisher', 'asian-elephant', 'indian-leopard'] as const;
 
-export default function HomeHero() {
-  const t = useTranslations('home');
+export default function HomeHero({ locale }: { locale: Locale }) {
+  const t = useTranslations('home.hero');
+  const slides = PHOTOS.map((slug) => {
+    const p = photoOrThrow(slug);
+    const species = factsFor(slug, locale);
+    return {
+      slug, src: img(p.src), alt: t(`photos.${slug}`),
+      name: species?.name ?? p.name, latin: species?.latin,
+    };
+  });
+
   return (
-    <section className="home-hero" style={blurStyle(WIDE)} aria-labelledby="home-hero-title">
-      <picture>
-        <source
-          media="(min-aspect-ratio: 4/5)"
-          srcSet={`${img('/photos/hero/tiger-wide-1280.webp')} 1280w, ${img(WIDE)} 2400w`}
-          sizes="100vw"
-        />
-        <img
-          className="home-hero__img"
-          src={img('/photos/hero/tiger-tall-1080.webp')}
-          srcSet={`${img('/photos/hero/tiger-tall-720.webp')} 720w, ${img('/photos/hero/tiger-tall-1080.webp')} 1080w`}
-          sizes="100vw"
-          alt={t('hero.imageAlt')}
-          fetchPriority="high"
-        />
-      </picture>
-
+    <section className="home-hero" aria-labelledby="home-hero-title">
       <div className="home-hero__body wd-wrap">
-        {/* UNESCO: "Older than the Himalaya mountains, the mountain chain of the Western Ghats…"
-            https://whc.unesco.org/en/list/1342/ */}
-        <h1 id="home-hero-title">{t('hero.title')}</h1>
-        <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/90">{t('hero.lede')}</p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/trips/" className="btn btn-light btn-lg">{t('hero.tripsCta')}</Link>
-          <Link href="/trips/western-ghats-endemics/#itinerary" className="btn btn-glass btn-lg">{t('journeyCta')}</Link>
+        <p className="home-hero__label">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 0v4m0 16v4M0 12h4m16 0h4" />
+            <path d="m17 6-3.3 7.5L7 18l3.3-7.5Z" fill="currentColor" stroke="none" />
+          </svg>
+          {t('label')}
+        </p>
+        <h1 id="home-hero-title">
+          {t.rich('title', { accent: (words) => <span>{words}</span> })}
+        </h1>
+        <p className="home-hero__intro">{t('lede')}</p>
+        <div className="home-hero__actions">
+          <Link href="/trips/#trips" className="btn btn-primary btn-lg">
+            {t('tripsCta')}
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+              <path d="M2 12h19m-8-8 8 8-8 8" />
+            </svg>
+          </Link>
+          <Link href="/trips/western-ghats-endemics/#itinerary" className="btn btn-glass btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" aria-hidden="true">
+              <path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3ZM9 2v17m6-14v17" />
+            </svg>
+            {t('routeCta')}
+          </Link>
         </div>
       </div>
-
-      <p className="home-hero__caption">
-        {t.rich('hero.captionName', { latin: 'Panthera tigris tigris', i: (chunks) => <i className="font-display">{chunks}</i> })}
-        <br />
-        {t('hero.captionNote')}
-      </p>
+      <WildlifeCarousel slides={slides} />
     </section>
   );
 }

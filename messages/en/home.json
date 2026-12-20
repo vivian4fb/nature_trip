@@ -1,12 +1,17 @@
 {
   "journeyCta": "Follow the 10-day route",
   "hero": {
-    "imageAlt": "A young Bengal tiger lies on the forest floor, looking straight at the camera",
-    "title": "Walk into a forest older than the Himalaya.",
-    "lede": "Small-group journeys through the rainforest, cloud grassland and tiger country of South India's Western Ghats, guided by the naturalists who study them.",
-    "tripsCta": "See trips & dates",
-    "captionName": "Bengal tiger, <i>{latin}</i>",
-    "captionNote": "Near-adult, resting on the forest floor"
+    "label": "Naturalist-led expeditions",
+    "title": "Discover <accent>Wild India.</accent>",
+    "lede": "Explore the rainforests, mountain grasslands and tiger country of the Western Ghats in small groups with local naturalists.",
+    "tripsCta": "Explore trips",
+    "routeCta": "10-day route",
+    "photos": {
+      "tiger-cub-resting": "A young Bengal tiger lies on the forest floor, looking straight at the camera",
+      "white-throated-kingfisher": "A white-throated kingfisher with bright blue wings perched on a stump",
+      "asian-elephant": "An Asian elephant on a sunlit forest trail",
+      "indian-leopard": "An Indian leopard resting along a tree branch"
+    }
   },
   "stats": {
     "label": "Wildora in numbers",
@@ -25,7 +30,7 @@
   },
   "species": {
     "title": "What lives in these hills",
-    "lede": "Much of the wildlife here exists nowhere else on Earth. Filter by group, and select a photograph to see it full size.",
+    "lede": "Many of these species live only in the Western Ghats. Select a photograph to read the field notes.",
     "all": "All species and field photographs",
     "items": {
       "nilgiri-tahr": {
@@ -105,20 +110,17 @@
     }
   },
   "trips": {
-    "title": "Four trips, each in its season",
+    "title": "Choose your expedition",
     "lede": "Small groups on fixed dates, or the same routes privately on your own dates.",
     "days": "{count, plural, one {# day} other {# days}}",
     "nextDepartures": "Next departures",
     "comingSoon": "Coming Soon",
-    "lines": {
-      "western-ghats-endemics": "Rainforest bird sanctuaries, cloud grassland and tiger country, from Kerala to Karnataka.",
-      "monsoon-rainforest-nights": "The forest at its greenest: frogs, reptiles and night walks, when the rains bring everything out."
-    },
     "difficulty": {
       "Easy": "Easy",
       "Moderate": "Moderate",
       "Challenging": "Challenging"
-    }
+    },
+    "all": "All trips & dates"
   },
   "seasons": {
     "title": "When to go",

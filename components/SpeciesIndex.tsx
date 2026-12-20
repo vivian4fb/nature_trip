@@ -87,7 +87,7 @@ export default function SpeciesIndex({ species, groups }: { species: IndexSpecie
                     className="h-full w-full object-cover transition-transform duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.02]"
                   />
                 </span>
-                <span className="mt-3 flex items-baseline justify-between gap-2">
+                <span className="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
                   <span className="font-semibold text-wd-ink">{s.name}</span>
                   {s.endemic && <span className="chip chip-sun text-xs shrink-0">{t('endemic')}</span>}
                 </span>

@@ -39,7 +39,7 @@ function MonthStrip({ months }: { months: number[] }) {
           <li
             key={m}
             className={`rounded py-2 text-center text-[0.62rem] sm:text-[0.7rem] font-semibold ${
-              inSeason ? 'bg-wd-emerald text-white' : 'bg-wd-canopy text-wd-muted'
+              inSeason ? 'bg-wd-emerald text-wd-night' : 'bg-wd-canopy text-wd-muted'
             }`}
           >
             <span className="sm:hidden">{m[0]}</span>

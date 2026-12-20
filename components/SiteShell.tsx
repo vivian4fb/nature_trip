@@ -1,4 +1,4 @@
-import { Hanken_Grotesk } from 'next/font/google';
+import { Hanken_Grotesk, Space_Grotesk } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations } from 'next-intl/server';
 import type { ReactNode } from 'react';
@@ -8,8 +8,7 @@ import FloatingCTA from '@/components/FloatingCTA';
 import { LOCALE_META, type Locale } from '@/i18n/locales';
 import { SITE, SITE_URL } from '@/lib/site';
 
-/* One family for everything (variable weight, with italics for Latin names): headings are set
-   large, bold and tight; the photographs carry the character. */
+const space = Space_Grotesk({ variable: '--font-space', subsets: ['latin'] });
 /* `subsets` only chooses what is preloaded: Latin covers English. Accented letters (latin-ext, for the
    planned languages) still load on demand through the font's unicode ranges. */
 const hanken = Hanken_Grotesk({ variable: '--font-hanken', subsets: ['latin'], style: ['normal', 'italic'] });
@@ -34,7 +33,7 @@ export default async function SiteShell({ locale, children }: { locale: Locale; 
 
   return (
     <html lang={LOCALE_META[locale].htmlLang} suppressHydrationWarning>
-      <body className={`${hanken.variable} antialiased`}>
+      <body className={`${hanken.variable} ${space.variable} antialiased`}>
         {/* Structured data is valid anywhere in the document; here it needs no hand-written <head>. */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {/* The browser gets only the shared 'common' strings here; pages add their own with ClientMessages. */}

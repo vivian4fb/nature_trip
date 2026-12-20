@@ -1,40 +1,32 @@
 @import "tailwindcss";
 
-/* ═══════════════════════════════════════════════════════════════════════════
-   Wildora — "Field Notes" design system
-   Light and editorial: shola-lichen paper, forest ink, one shola-green action
-   colour and a little hornbill gold. Photographs carry the mood; the chrome stays
-   quiet. Motion only where it means something: the hero settles in once,
-   sections fade in as they enter view (CSS only, off for reduced motion), and
-   controls answer the hand (press, hover, filter, lightbox, menu).
-   Class names are unchanged from the old dark theme, so pages restyle in place.
-   ═══════════════════════════════════════════════════════════════════════════ */
-
+/* Evergreen surfaces, high-contrast citron actions and warmer accents for field notes. */
 :root {
-  --wd-night: #f1f2e9;      /* page background: pale shola lichen */
-  --wd-deep: #e6e8dc;       /* sunken surfaces, image placeholders */
-  --wd-canopy: #dcdfcf;
-  --wd-forest: #1f4630;     /* deep shola green */
-  --wd-emerald: #2c5e3f;
-  --wd-fern: #3d7550;
-  --wd-lime: #2c5e3f;       /* accent text, active states (≈7:1 on paper) */
-  --wd-leaf: #1f4630;       /* accent hover */
-  --wd-moss: #5d6b2c;
-  --wd-earth: #7a5230;
-  --wd-bark: #4a3220;
-  --wd-sand: #e9e2c9;
-  --wd-sun: #8f6112;        /* hornbill gold, darkened to read as text (≈5:1) */
-  --wd-sun-soft: #e9b54a;   /* the bright gold, for fills only */
-  --wd-sun-deep: #6f4b0e;
-  --wd-trogon: #b03e28;     /* trogon red: errors, endemic tags */
-  --wd-ink: #1b211b;        /* body text */
-  --wd-muted: #4c554a;      /* secondary text (≈7:1) */
-  --wd-faint: #646d61;      /* tertiary text (≈5:1) */
-  --wd-surface: #fafaf4;    /* cards */
-  --wd-line: rgba(27, 33, 27, 0.12);
-  --wd-line-strong: rgba(27, 33, 27, 0.24);
-  --wd-glass: var(--wd-surface);
-  --wd-glass-strong: #fdfdf8;
+  color-scheme: dark;
+  --wd-night: #071712;
+  --wd-deep: #0c211b;
+  --wd-canopy: #203932;
+  --wd-forest: #154333;
+  --wd-emerald: #89d890;
+  --wd-fern: #75c792;
+  --wd-lime: #c1fa67;
+  --wd-leaf: #d9ff9f;
+  --wd-moss: #bfce8d;
+  --wd-earth: #dfa87d;
+  --wd-bark: #bd966d;
+  --wd-sand: #ebe0bd;
+  --wd-sun: #f3c572;
+  --wd-sun-soft: #e9b54a;
+  --wd-sun-deep: #df9c47;
+  --wd-trogon: #ffab97;
+  --wd-ink: #f5f9f6;
+  --wd-muted: #c0cec8;
+  --wd-faint: #a1b5ac;
+  --wd-surface: #102720;
+  --wd-line: rgb(203 237 219 / 15%);
+  --wd-line-strong: rgb(203 237 219 / 36%);
+  --wd-glass: linear-gradient(135deg, #112b23, #0c211b);
+  --wd-glass-strong: #102820;
   /* Motion: strong custom curves (Emil Kowalski's set). Enter/exit and press use --ease-out;
      movement on screen uses --ease-in-out; gesture follow-through uses --ease-drawer. */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -43,8 +35,8 @@
   --wd-ease: var(--ease-out);
   /* Lets <details> animate to height: auto where supported. */
   interpolate-size: allow-keywords;
-  --wd-max: 80rem;
-  --wd-gutter: clamp(1rem, 4vw, 2rem);
+  --wd-max: 90rem;
+  --wd-gutter: clamp(1.25rem, 6vw, 5.5rem);
   --wd-nav-h: 4.5rem;
 
   --background: var(--wd-night);
@@ -90,7 +82,8 @@ body {
   }
 }
 .font-display { letter-spacing: -0.015em; }
-::selection { background: rgba(44, 94, 63, 0.18); }
+::selection { background: var(--wd-lime); color: #071712; }
+button:not(:disabled), summary { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--wd-lime); outline-offset: 3px; border-radius: 4px; }
 /* Controls answer the finger, not the browser: no double-tap-zoom wait, a long press doesn't
    select a label or pop the link callout, and links and toggles dim while pressed (the tap
@@ -104,25 +97,41 @@ button, summary, [role="button"], .btn, .tab { user-select: none; -webkit-user-s
 
 @layer components {
 /* ── Layout primitives ─────────────────────────────────────────────────────── */
-/* First block of every inner page: clears the fixed nav. */
-.wd-page-head { position: relative; padding-top: clamp(6.25rem, 9vw, 7.75rem); padding-bottom: clamp(1rem, 3vw, 2rem); }
+/* Offset anchors on pages without a secondary sticky navigation. */
+html:not(:has(.subnav)) .wd-section[id] { scroll-margin-top: var(--wd-nav-h); }
+@media screen {
+  .wd-page-head, .home-contact { isolation: isolate; }
+  .wd-page-head::before, .home-contact::before {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    inset: 0 0 0 auto;
+    z-index: -1;
+    width: min(64vw, 60rem);
+    background: url("./contours.svg") no-repeat right center / cover;
+    mask-image: radial-gradient(ellipse at right, #000, transparent 73%);
+    opacity: 0.2;
+  }
+}
+
+.wd-page-head { position: relative; padding-top: clamp(6.5rem, 10vw, 9rem); padding-bottom: clamp(1rem, 3vw, 2rem); }
 .wd-wrap {
   max-width: var(--wd-max); margin-inline: auto;
   padding-left: max(var(--wd-gutter), env(safe-area-inset-left, 0px));
   padding-right: max(var(--wd-gutter), env(safe-area-inset-right, 0px));
 }
 .wd-wrap--narrow { max-width: 56rem; }
-.wd-section { position: relative; padding-block: clamp(1.5rem, 3vw, 2.5rem); }
+.wd-section { position: relative; padding-block: clamp(2.25rem, 4.5vw, 4.5rem); }
 .wd-section--tight { padding-block: clamp(1.25rem, 2.5vw, 1.75rem); }
 /* Section head: heading and its one-line purpose, left-aligned with the content below. */
 .wd-head { max-width: 44rem; margin-bottom: clamp(1.5rem, 3vw, 2.25rem); }
 .wd-head p { color: var(--wd-muted); margin-top: 0.85rem; line-height: 1.65; font-size: 1.05rem; }
+.h-display, .h-section, .h-card { font-family: var(--font-space), var(--font-hanken), sans-serif; text-wrap: balance; }
 .h-display { font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.02; font-weight: 700; color: var(--wd-ink); letter-spacing: -0.04em; }
 .h-section { font-size: clamp(1.9rem, 4vw, 2.9rem); line-height: 1.08; font-weight: 700; color: var(--wd-ink); letter-spacing: -0.035em; }
 .h-card { font-size: 1.25rem; line-height: 1.25; font-weight: 650; color: var(--wd-ink); letter-spacing: -0.015em; }
 .lede { color: var(--wd-muted); font-size: clamp(1.02rem, 1.6vw, 1.18rem); line-height: 1.7; }
-/* Formerly a gradient on one word of a headline; now the headline reads as one voice. */
-.accent-text { color: inherit; }
+.accent-text { color: var(--wd-lime); }
 
 /* ── Surfaces ──────────────────────────────────────────────────────────────── */
 .glass { position: relative; background: var(--wd-glass); border: 1px solid var(--wd-line); border-radius: 1rem; }
@@ -133,7 +142,7 @@ button, summary, [role="button"], .btn, .tab { user-select: none; -webkit-user-s
    Cards that are not links stay still, so nothing pretends to be clickable. */
 .card-3d { transition: border-color 200ms ease, box-shadow 200ms ease; }
 @media (hover: hover) and (pointer: fine) {
-  a.card-3d:hover { border-color: var(--wd-line-strong); box-shadow: 0 18px 40px -28px rgba(27, 33, 27, 0.35); }
+  a.card-3d:hover { border-color: var(--wd-fern); box-shadow: 0 18px 40px -28px #000; }
 }
 
 /* ── Buttons & chips ───────────────────────────────────────────────────────── */
@@ -146,22 +155,19 @@ button, summary, [role="button"], .btn, .tab { user-select: none; -webkit-user-s
 }
 .btn:active { transform: scale(0.97); }
 .btn-lg { padding: 1rem 1.9rem; font-size: 1.03rem; }
-.btn-primary { background: var(--wd-emerald); color: #fff; }
+.btn-primary { background: var(--wd-lime); color: #091911; font-weight: 700; }
 .btn-ghost { background: transparent; color: var(--wd-ink); border-color: var(--wd-line-strong); }
-.btn-wa { background: #25d366; color: #062a12; }
+.btn-wa { background: var(--wd-lime); color: #062a12; }
 /* Steps aside while another WhatsApp link is on screen (FloatingCTA), so there's only ever one. */
 .floating-cta { right: max(1rem, env(safe-area-inset-right, 0px)); bottom: max(1rem, env(safe-area-inset-bottom, 0px)); transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
 @media (min-width: 640px) { .floating-cta { right: max(1.25rem, env(safe-area-inset-right, 0px)); bottom: max(1.25rem, env(safe-area-inset-bottom, 0px)); } }
 .floating-cta[data-covered] { opacity: 0; transform: translateY(0.5rem); pointer-events: none; }
 /* On photographs */
-.btn-light { background: #fff; color: var(--wd-ink); }
-.btn-glass { background: rgba(255, 255, 255, 0.12); color: #fff; border-color: rgba(255, 255, 255, 0.4); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.btn-glass { background: rgba(21, 43, 34, 0.5); color: #fff; border-color: rgba(255, 255, 255, 0.4); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 /* Hover colours only for a real pointer: on touch they'd stick after the tap. */
 @media (hover: hover) and (pointer: fine) {
-  .btn-primary:hover { background: var(--wd-forest); }
+  .btn-primary:hover, .btn-wa:hover { background: var(--wd-leaf); }
   .btn-ghost:hover { background: var(--wd-deep); }
-  .btn-wa:hover { background: #1fbf5b; }
-  .btn-light:hover { background: var(--wd-night); }
   .btn-glass:hover { background: rgba(255, 255, 255, 0.22); }
 }
 /* A fact about something (duration, grade, season): plain text, no lozenge. Rows of them are
@@ -174,11 +180,11 @@ button, summary, [role="button"], .btn, .tab { user-select: none; -webkit-user-s
 .photo-scrim { position: absolute; inset-inline: 0; bottom: 0; padding: 3rem 1rem 0.9rem; background: linear-gradient(to top, rgba(12, 17, 12, 0.72), transparent); }
 /* A text link that leads somewhere: underlined, firming up on hover. */
 .link-arrow {
-  display: inline-block; color: var(--wd-ink); font-weight: 600;
+  display: inline-block; color: var(--wd-lime); font-weight: 600;
   text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em;
   text-decoration-color: var(--wd-line-strong); transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
-@media (hover: hover) and (pointer: fine) { .link-arrow:hover { color: var(--wd-lime); text-decoration-color: currentColor; } }
+@media (hover: hover) and (pointer: fine) { .link-arrow:hover { color: var(--wd-leaf); text-decoration-color: currentColor; } }
 
 /* Underline tabs (filters). The bar is drawn by FilterTabs and glides between tabs. */
 .tabs { position: relative; overscroll-behavior-x: contain; display: flex; gap: clamp(1.25rem, 3vw, 2rem); border-bottom: 1px solid var(--wd-line); overflow-x: auto; scrollbar-width: none; }
@@ -186,12 +192,12 @@ button, summary, [role="button"], .btn, .tab { user-select: none; -webkit-user-s
 .tab { position: relative; flex: none; display: inline-flex; align-items: baseline; gap: 0.4rem; padding: 0.75rem 0; font-size: 0.95rem; font-weight: 500; color: var(--wd-muted); transition: color 0.2s ease; }
 .tab { transition: color 200ms ease, transform 160ms var(--ease-out); }
 .tab:active { transform: scale(0.97); }
-.tab[aria-pressed="true"] { color: var(--wd-ink); }
+.tab[aria-pressed="true"] { color: var(--wd-lime); }
 @media (hover: hover) and (pointer: fine) { .tab:hover { color: var(--wd-ink); } }
 .tab__count { font-size: 0.75rem; color: var(--wd-faint); font-variant-numeric: tabular-nums; }
 .tabs--center { justify-content: safe center; }
 /* 1px wide, scaled to the active tab by FilterTabs: transform-only, so the slide stays on the compositor. */
-.tab__bar { position: absolute; left: 0; bottom: 0; width: 1px; height: 2px; transform-origin: 0 0; background: var(--wd-ink); pointer-events: none; }
+.tab__bar { position: absolute; left: 0; bottom: 0; width: 1px; height: 2px; transform-origin: 0 0; background: var(--wd-lime); pointer-events: none; }
 .tab__bar[data-ready] { transition: transform 260ms var(--ease-out); }
 
 /* In-page navigation (PageNav): sticks under the main nav. */
@@ -216,18 +222,18 @@ html:has(.subnav) { scroll-padding-top: 8.5rem; }
   display: flex; gap: 0.75rem; align-items: flex-start;
   padding: 0.9rem 1.1rem; border-radius: 0.9rem;
   background: rgba(233, 181, 74, 0.1); border: 1px dashed rgba(143, 97, 18, 0.35);
-  color: #4d3a14; font-size: 0.88rem; line-height: 1.55;
+  color: var(--wd-sand); font-size: 0.88rem; line-height: 1.55;
 }
 
 /* Forms */
 .wd-input {
   width: 100%; padding: 0.8rem 1rem; border-radius: 0.8rem; font-size: max(16px, 1rem); /* under 16px iOS zooms in on focus */
-  background: #fff; color: var(--wd-ink);
+  background: var(--wd-night); color: var(--wd-ink);
   border: 1px solid var(--wd-line-strong);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
-.wd-input::placeholder { color: #8a9286; }
-.wd-input:focus { outline: none; border-color: var(--wd-lime); box-shadow: 0 0 0 3px rgba(44, 94, 63, 0.16); }
+.wd-input::placeholder { color: var(--wd-faint); }
+.wd-input:focus { outline: none; border-color: var(--wd-lime); box-shadow: 0 0 0 3px rgb(193 250 103 / 16%); }
 .wd-label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--wd-ink); margin-bottom: 0.4rem; }
 
 /* Accordion (FAQ) using <details> */
@@ -329,16 +335,23 @@ button.photo-tile:active { transform: scale(0.98); }
 @starting-style { .wd-appear { opacity: 0; transform: translateY(4px); } }
 
 /* ── Navigation ────────────────────────────────────────────────────────────── */
-/* Solid paper bar; over the home hero it starts clear, with white text, until the page scrolls. */
+.brand-mark { width: 2.65rem; color: var(--wd-lime); flex: none; }
+.brand-name { font: 700 1.75rem/.95 var(--font-space), sans-serif; letter-spacing: -0.055em; }
+.brand-sub { font-size: 0.58rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.32em; margin-top: 0.3rem; padding-left: 0.1rem; }
+@media (max-width: 639px) {
+  .brand-mark { width: 2rem; }
+  .brand-name { font-size: 1.45rem; }
+  .brand-sub { font-size: 0.48rem; }
+}
 .site-nav {
   position: fixed; inset: 0 0 auto 0; z-index: 60;
   background: var(--wd-night); border-bottom: 1px solid var(--wd-line);
-  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+  transition: background-color 150ms ease, border-color 150ms ease;
   color: var(--wd-ink);
 }
-.site-nav[data-over-hero] { background: transparent; border-bottom-color: transparent; color: #fff; }
-.nav-link { position: relative; color: inherit; opacity: 0.78; font-size: 0.92rem; font-weight: 500; padding: 0.4rem 0; transition: opacity 0.2s ease; }
-.nav-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 1.5px; border-radius: 2px; background: currentColor; transform: scaleX(0); transition: transform 200ms var(--ease-out); }
+.site-nav[data-over-hero] { background: linear-gradient(rgb(2 13 10 / 40%), transparent); border-bottom-color: rgb(255 255 255 / 16%); color: #fff; }
+.nav-link { position: relative; color: inherit; opacity: 0.95; font-size: 1rem; font-weight: 500; padding: 0.4rem 0; transition: opacity 0.2s ease; }
+.nav-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 1.5px; border-radius: 2px; background: var(--wd-lime); transform: scaleX(0); transition: transform 200ms var(--ease-out); }
 .nav-link[aria-current="page"], .nav-link[data-active], .nav-link[aria-expanded="true"] { opacity: 1; }
 .nav-link[aria-current="page"]::after, .nav-link[data-active]::after { transform: scaleX(1); }
 
@@ -351,10 +364,10 @@ button.photo-tile:active { transform: scale(0.98); }
 .nav-drop { position: absolute; top: 100%; left: 50%; z-index: 70; padding-top: 0.85rem; opacity: 0; visibility: hidden; transform: translateX(-50%) translateY(-4px) scale(0.97); transform-origin: top center; transition: opacity 120ms ease, transform 120ms var(--ease-out), visibility 0s 120ms; }
 .nav-drop[data-open] { opacity: 1; visibility: visible; transform: translateX(-50%); transition: opacity 160ms ease, transform 160ms var(--ease-out), visibility 0s; }
 .nav-drop__panel { padding: 0.3rem; border: 1px solid var(--wd-line); border-radius: 0.9rem; background: var(--wd-glass-strong); color: var(--wd-ink); box-shadow: 0 22px 44px -24px rgba(27, 33, 27, 0.4); }
-.nav-drop__link { display: block; padding: 0.4rem 1rem; border-radius: 0.6rem; font-size: 0.92rem; line-height: 1.35; font-weight: 500; color: var(--wd-ink); white-space: nowrap; transition: background-color 150ms ease; }
+.nav-drop__link { display: block; padding: 0.7rem 1rem; border-radius: 0.6rem; font-size: 0.92rem; line-height: 1.35; font-weight: 500; color: var(--wd-ink); white-space: nowrap; transition: background-color 150ms ease; }
 .nav-drop__link:focus-visible { outline-offset: -2px; }
 .nav-drop__link[aria-current="page"] { color: var(--wd-lime); }
-@media (hover: hover) and (pointer: fine) { .nav-drop__link:hover { background: var(--wd-deep); } }
+@media (hover: hover) and (pointer: fine) { .nav-drop__link:hover { background: var(--wd-canopy); } }
 .nav-drop__link:active { background: var(--wd-canopy); opacity: 1; }
 /* Right-aligned panel for the language menu at the bar's end, so it never runs off the screen. */
 .nav-drop--end { left: auto; right: 0; transform: translateY(-4px) scale(0.97); transform-origin: top right; }
@@ -382,22 +395,10 @@ button.photo-tile:active { transform: scale(0.98); }
 }
 
 /* Form feedback */
-.wd-alert { padding: 0.85rem 1rem; border-radius: 0.8rem; background: rgba(176, 62, 40, 0.07); border: 1px solid rgba(176, 62, 40, 0.3); color: #7c2a1a; font-size: 0.9rem; }
+.wd-alert { padding: 0.85rem 1rem; border-radius: 0.8rem; background: rgba(176, 62, 40, 0.07); border: 1px solid rgba(176, 62, 40, 0.3); color: var(--wd-trogon); font-size: 0.9rem; }
 } /* end @layer components */
 
-/* ── Home: full-bleed hero ─────────────────────────────────────────────────── */
-.home-hero { position: relative; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; color: #fff; background: #1d2a20; }
-.home-hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-@media (prefers-reduced-motion: no-preference) {
-  .home-hero__img { animation: wd-settle 1.2s var(--ease-out) both; }
-}
 @keyframes wd-fade { from { opacity: 0; } to { opacity: 1; } }
-@keyframes wd-settle { from { opacity: 0; transform: scale(1.04); } to { opacity: 1; transform: none; } }
-.home-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(10, 16, 11, 0.45) 0%, transparent 22%, transparent 42%, rgba(10, 16, 11, 0.82) 100%); }
-.home-hero__body { position: relative; z-index: 1; width: 100%; padding-bottom: clamp(2.5rem, 7vh, 5rem); }
-.home-hero h1 { color: #fff; font-size: clamp(2.6rem, 6.4vw, 5.4rem); line-height: 0.98; letter-spacing: -0.04em; font-weight: 700; max-width: 14ch; }
-.home-hero__caption { position: absolute; right: max(var(--wd-gutter), 1rem, env(safe-area-inset-right, 0px)); top: calc(var(--wd-nav-h) + 1.25rem); z-index: 1; font-size: 0.75rem; color: rgba(255, 255, 255, 0.8); text-align: right; }
-@media (max-width: 640px) { .home-hero__caption { display: none; } }
 
 /* ── Trip itinerary (RouteStory): sticky photo that cross-fades as each day reaches centre ── */
 /* Landscape frame for landscape photographs, capped so it always fits under the nav. */
@@ -406,7 +407,7 @@ button.photo-tile:active { transform: scale(0.98); }
 .route-stage { position: sticky; top: max(calc(var(--wd-nav-h) + 1.5rem), calc(50svh + var(--wd-nav-h) / 2 - 37.5cqw)); aspect-ratio: 4 / 3; max-height: calc(100svh - var(--wd-nav-h) - 4rem); width: 100%; border-radius: 1rem; overflow: hidden; background: var(--wd-deep); }
 .route-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 600ms ease; }
 .route-stage img[data-on] { opacity: 1; }
-.route-stop { min-height: 56vh; display: flex; flex-direction: column; justify-content: center; opacity: 0.4; transition: opacity 300ms ease; }
+.route-stop { min-height: 56vh; display: flex; flex-direction: column; justify-content: center; opacity: 0.7; transition: opacity 300ms ease; }
 .route-stop[data-on] { opacity: 1; }
 @media (max-width: 1023px) { .route-stop { min-height: 0; opacity: 1; } }
 
@@ -460,7 +461,7 @@ button.photo-tile:active { transform: scale(0.98); }
 .opt-list li { display: inline; }
 .opt-list li + li::before { content: '\00a0· '; }
 
-/* ── Maps keep their own dark palette, as an inset on the paper page ───────── */
+/* ── Maps keep their own dark palette, as an inset on the page ───────── */
 .wdm {
   --wd-night: #07140d; --wd-deep: #0a1c12; --wd-canopy: #0d2618; --wd-forest: #134e2e; --wd-emerald: #1f7a45;
   --wd-lime: #9ad14b; --wd-sand: #efe6c8; --wd-sun: #f2b134; --wd-ink: #eaf3e3; --wd-sea: #06231f;
@@ -502,6 +503,12 @@ button.photo-tile:active { transform: scale(0.98); }
 
 /* ── Print: trip pages print as clean itineraries ──────────────────────────── */
 @media print {
+  :root {
+    color-scheme: light;
+    --wd-ink: #111; --wd-muted: #343c38; --wd-faint: #48544e; --wd-lime: #225739;
+    --wd-sun: #79510b; --wd-sand: #573f12; --wd-trogon: #892b1c;
+    --wd-night: #fff; --wd-deep: #f1f4f2; --wd-line: #ccc; --wd-line-strong: #aaa;
+  }
   .site-nav, .site-footer, .floating-cta, .no-print { display: none !important; }
   .route-stop { min-height: 0; opacity: 1; margin-bottom: 1.5rem; }
   .trail__head { position: static; }
@@ -517,6 +524,7 @@ button.photo-tile:active { transform: scale(0.98); }
 /* ── Accessibility preferences ─────────────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .site-nav { transition: none; }
   .fade-up { animation-name: wd-fade; }
   @starting-style { .wd-appear { transform: none; } }
   .wd-acc::details-content { transition: none; }
@@ -529,7 +537,8 @@ button.photo-tile:active { transform: scale(0.98); }
   .blur-carousel__frame { transform: none !important; }
   .focus__detail, .focus__detail[data-active] { transform: none; }
   .floating-cta { transform: none; }
-  .nav-drop, .nav-drop[data-open] { transform: translateX(-50%); }
+  .nav-drop:not(.nav-drop--end), .nav-drop:not(.nav-drop--end)[data-open] { transform: translateX(-50%); }
+  .nav-drop--end { transform: none; }
   .mobile-menu, .menu-icon > svg { transform: none !important; }
   .focus__dot[aria-current]::after { animation: none; }
   .focus__toggle { display: none; } /* no fill, so no autoplay to pause */
@@ -537,8 +546,9 @@ button.photo-tile:active { transform: scale(0.98); }
 @media (prefers-reduced-transparency: reduce) {
   .btn-glass { background: rgba(15, 20, 15, 0.85); backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
-@media (prefers-contrast: more) {
-  :root { --wd-line: rgba(27, 33, 27, 0.4); --wd-line-strong: rgba(27, 33, 27, 0.65); --wd-muted: #2f362e; --wd-faint: #3f473d; }
+@media screen and (prefers-contrast: more) {
+  .route-stop { opacity: 1; }
+  :root { --wd-line: #829b91; --wd-line-strong: #ddebe4; --wd-muted: #fff; --wd-faint: #edf8f2; }
 }
 
 /* Placeholder for legal details the owners have not supplied yet. */

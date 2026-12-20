@@ -7,11 +7,11 @@ import { waLink } from '@/lib/site';
 
 /* One floating button: WhatsApp. The enquiry form is "Plan a Trip" in the header. Hidden on
    /contact, which has its own buttons and the form, and stepping aside while any other WhatsApp
-   link (a page CTA, the footer number) is on screen, so a screen never shows two. */
+   link (a page CTA, the footer number) is on screen. The home hero also keeps the lower corners clear. */
 export default function FloatingCTA() {
   const t = useTranslations('common.whatsapp');
   const pathname = usePathname() ?? '';
-  const [covered, setCovered] = useState(false);
+  const [covered, setCovered] = useState(pathname === '/');
 
   useEffect(() => {
     const onScreen = new Set<Element>();
@@ -22,6 +22,9 @@ export default function FloatingCTA() {
       }
       setCovered(onScreen.size > 0);
     });
+    // Keep the wildlife carousel and its controls clear on the landing screen.
+    const hero = document.querySelector('.home-hero');
+    if (hero) io.observe(hero);
     document.querySelectorAll('a[href^="https://wa.me/"]').forEach((a) => {
       if (!a.closest('.floating-cta')) io.observe(a);
     });
@@ -40,10 +43,10 @@ export default function FloatingCTA() {
         href={waLink(t('default'))}
         target="_blank"
         rel="noopener noreferrer"
-        className="btn btn-wa !px-3.5 sm:!pl-3.5 sm:!pr-5 !py-3.5 shadow-xl"
+        className="btn btn-wa !px-3.5 !py-3.5 shadow-xl"
       >
         <WhatsAppIcon className="w-6 h-6" />
-        <span className="sr-only sm:not-sr-only text-sm">{t('floatingText')}</span>
+        <span className="sr-only">{t('floatingText')}</span>
       </a>
     </aside>
   );
