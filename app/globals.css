@@ -335,11 +335,11 @@ button.photo-tile:active { transform: scale(0.98); }
 @starting-style { .wd-appear { opacity: 0; transform: translateY(4px); } }
 
 /* ── Navigation ────────────────────────────────────────────────────────────── */
-.brand-mark { width: 2.65rem; color: var(--wd-lime); flex: none; }
+.brand-mark { width: 2.95rem; color: var(--wd-lime); flex: none; }
 .brand-name { font: 700 1.75rem/.95 var(--font-space), sans-serif; letter-spacing: -0.055em; }
 .brand-sub { font-size: 0.58rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.32em; margin-top: 0.3rem; padding-left: 0.1rem; }
 @media (max-width: 639px) {
-  .brand-mark { width: 2rem; }
+  .brand-mark { width: 2.5rem; }
   .brand-name { font-size: 1.45rem; }
   .brand-sub { font-size: 0.48rem; }
 }

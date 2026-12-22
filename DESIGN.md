@@ -1,7 +1,8 @@
 # Wildora design system
 
 Wildora pairs a deep evergreen background with bright lime actions and the team's own
-field photography. The leaf mark echoes the W in Wildora. Fine contour lines appear on
+field photography. The leaf mark echoes the W in Wildora, with a
+slender loris hanging in profile from the branch beneath it. Fine contour lines appear on
 inner page headers and the home enquiry section.
 
 Space Grotesk sets the large headings, wordmark and figures. Hanken Grotesk carries the
@@ -77,7 +78,7 @@ gallery drift and the animated home progress indicator.
 | `app/[locale]/species/page.tsx` | Also the collapsed species list under the gallery (`.species-index`, a `.wd-acc` accordion): every photo's notes as plain text for search engines |
 | `app/[locale]/trips/[id]/page.tsx` | Trip page; each departure row ends with a quiet "Ask about this date" link (opens the form pre-filled), the panel beside keeps the one green WhatsApp button |
 | `components/Navigation.tsx` | Evergreen bar, clear with white text over the home hero until scrolled. Trips ▾ · Species · About ▾ · Travel info ▾ from 1024 px (dropdowns: page names only, left-aligned), full-screen menu below |
-| `app/icon.svg`, `app/favicon.ico` | Browser tab icon: the three-leaf mark (`components/LeafMark.tsx`); the .ico is the same leaf at 16, 32 and 48 px for browsers without SVG icons |
+| `app/icon.svg`, `app/favicon.ico` | Browser tab icon: the leaf and loris mark (`components/LeafMark.tsx`); the .ico is the same mark at 16, 32 and 48 px for browsers without SVG icons |
 | `components/Footer.tsx` | Link columns, WhatsApp as a quiet link (one green button per screen), bottom row with every legal page; text uses `--wd-muted` on the darker footer for contrast |
 | `components/LegalPage.tsx` | Legal document layout: draft notice, contents list, section cards, last updated, see also |
 | `components/LanguageSwitcher.tsx` | Footer and menu language list; renders only once a second language is published |
