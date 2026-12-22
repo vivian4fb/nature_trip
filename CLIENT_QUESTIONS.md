@@ -30,7 +30,7 @@
 | 17 | **Facebook / Instagram** URLs. | ☐ |
 | 18 | Is a **European phone or WhatsApp number** available, in addition to the Indian one? Will anyone reply in CET hours? | ☐ |
 | 19 | Sustainability facts: percentage to conservation, local ownership, community spend, carbon figure per trip. | ☐ |
-| 20 | Day 10 of the Endemics trip: add a night in Bandipur or Mysuru before the airport transfer? | ☐ |
+| 20 | Day 10 of the Endemics trip: add a night in Bandipur or Mysuru before the airport transfer? | ☑ 2026-12-22: Bandipur moves to Day 9 (replacing Mukurthi), night there, Day 10 is departure only |
 | 21 | Is German (or Dutch/French) content wanted, and is anyone able to answer in those languages? | ☑ 2026-10-14: French, German, Spanish, Portuguese (Portugal) and Polish, translated once the English copy is final. Still open: who translates and checks, and can anyone answer enquiries in those languages? |
 
 ## From the design review (2026-10-14)

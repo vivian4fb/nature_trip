@@ -26,7 +26,7 @@
   "attribution": "Map data: <link>Natural Earth</link> (public domain)",
   "trips": {
     "western-ghats-endemics": {
-      "ariaLabel": "Map of southern India showing the 10-day Western Ghats Endemics route: Thattekad, Munnar with day visits to Pampadum Shola and Eravikulam, Chinnar, Top Slip, Valparai, Ooty with a day visit to Mukurthi, and Bandipur. Arrival via Kochi airport; departure via Mysuru or Bengaluru airport.",
+      "ariaLabel": "Map of southern India showing the 10-day Western Ghats Endemics route: Thattekad, Munnar with day visits to Pampadum Shola and Eravikulam, Chinnar, Top Slip, Valparai, Ooty and Bandipur. Arrival via Kochi airport; departure via Mysuru or Bengaluru airport.",
       "note": "Straight lines show the order of travel, not roads. Shaded band: the Western Ghats."
     },
     "monsoon-rainforest-nights": {

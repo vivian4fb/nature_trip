@@ -463,7 +463,7 @@ export const trips: Trip[] = [
       'Rain-shadow forest at Chinnar (Day 5)',
       'Rainforest fragments and tea-estate edges around Valparai, Nallamudi and Sholayar (Days 6–7)',
       'Doddabetta, Wenlock Downs and the Government Botanical Garden, Ooty (Day 8)',
-      'High shola-grassland country at Mukurthi, Avalanche and Emerald (Day 9)'
+      'Dry deciduous forest at Bandipur Tiger Reserve (Day 9)'
     ],
     itinerary: [
       {
@@ -474,7 +474,7 @@ export const trips: Trip[] = [
       {
         day: 2,
         title: 'Thattekad Bird Sanctuary',
-        description: 'A full day focused on the endemic birds of the Western Ghats in one of South India\'s richest lowland forests. Night at Thattekad.'
+        description: 'A full day focused on the endemic birds of the Western Ghats in one of South India\'s richest lowland forests. Butterfly to look for: Malabar Tree Nymph, a large, pale forest glider. Night at Thattekad.'
       },
       {
         day: 3,
@@ -484,12 +484,12 @@ export const trips: Trip[] = [
       {
         day: 4,
         title: 'Eravikulam National Park',
-        description: 'Visit Rajamalai and the interpretation centre in the heartland of the Nilgiri Tahr. Also watch for Nilgiri Pipit, Black-and-orange Flycatcher, and Nilgiri Flycatcher. Night at Munnar.'
+        description: 'Visit Rajamalai and the interpretation centre in the heartland of the Nilgiri Tahr. Also watch for Nilgiri Pipit, Black-and-orange Flycatcher, and Nilgiri Flycatcher. Butterfly to look for: Palni Fritillary, found only in these southern hills. Night at Munnar.'
       },
       {
         day: 5,
         title: 'Chinnar Wildlife Sanctuary',
-        description: 'Cross into the rain-shadow forests of Chinnar for Grizzled Giant Squirrel, Indian Star Tortoise, Mugger Crocodile, and Indian Giant Flying Squirrel. Night at Chinnar.'
+        description: 'Cross into the rain-shadow forests of Chinnar for Grizzled Giant Squirrel, Indian Star Tortoise, Mugger Crocodile, and Indian Giant Flying Squirrel. Butterfly to look for: the tiny Grass Jewel, among India\'s smallest. Night at Chinnar.'
       },
       {
         day: 6,
@@ -508,13 +508,13 @@ export const trips: Trip[] = [
       },
       {
         day: 9,
-        title: 'Mukurthi National Park',
-        description: 'Walk the high shola-grassland country of Mukurthi, Avalanche, and Emerald for Nilgiri Tahr, Black-and-orange Flycatcher, and a rare chance of Nilgiri Marten. Night at Ooty.'
+        title: 'Bandipur Tiger Reserve (Karnataka)',
+        description: 'A finale in Bandipur National Park with its interpretation centre. Chances of Bengal Tiger, Asian Elephant, Leopard, Dhole, Gaur, Sambar Deer, and Crested Hawk-Eagle. Night at Bandipur.'
       },
       {
         day: 10,
-        title: 'Bandipur Tiger Reserve (Karnataka) & Departure',
-        description: 'A finale in Bandipur National Park with its interpretation centre. Chances of Bengal Tiger, Asian Elephant, Leopard, Dhole, Gaur, Sambar Deer, and Crested Hawk-Eagle before departure.'
+        title: 'Departure',
+        description: 'Depart from Bandipur for Mysuru (about 80 km by road) or Bengaluru (BLR).'
       }
     ],
     included: [
@@ -774,7 +774,7 @@ export const faqs: Faq[] = [
     // repeat places named in the itineraries.
     question: 'Apart from wildlife, I want to see beautiful places. Is that included?',
     answer:
-      'Yes. Scenic places are part of each route, not an extra. On the Western Ghats Endemics Expedition you pass through the shola forests and grasslands of Pampadum Shola and Mukurthi, Rajamalai in Eravikulam National Park, the tea-estate country around Valparai, and Doddabetta and Wenlock Downs near Ooty. ' +
+      'Yes. Scenic places are part of each route, not an extra. On the Western Ghats Endemics Expedition you pass through the shola forests and grasslands of Pampadum Shola, Rajamalai in Eravikulam National Park, the tea-estate country around Valparai, Doddabetta and Wenlock Downs near Ooty, and the dry forest of Bandipur. ' +
       'The monsoon trip includes a waterfall or viewpoint visit and stops in spice and plantation country; the Himalaya trip follows a ridge route with mountain views. ' +
       'Each trip page shows the route day by day in its itinerary. If landscapes matter more to you than wildlife, we can weight a private itinerary towards them.'
   },

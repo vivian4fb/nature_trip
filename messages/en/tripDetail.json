@@ -60,11 +60,11 @@
     },
     "westernGhatsEndemics": {
       "pace": "Moderate, and on the move: {bases, plural, =3 {three bases} =4 {four bases} =5 {five bases} =6 {six bases} =7 {seven bases} =8 {eight bases} =9 {nine bases} =10 {ten bases} =11 {eleven bases} =12 {twelve bases} one {# base} other {# bases}} in {days, plural, =3 {three days} =4 {four days} =5 {five days} =6 {six days} =7 {seven days} =8 {eight days} =9 {nine days} =10 {ten days} =11 {eleven days} =12 {twelve days} one {# day} other {# days}} ({places}), so you pack up and move on {moves, plural, =2 {two times} =3 {three times} =4 {four times} =5 {five times} =6 {six times} =7 {seven times} =8 {eight times} =9 {nine times} =10 {ten times} =11 {eleven times} =12 {twelve times} one {# time} other {# times}}.",
-      "terrain": "Lowland forest at Thattekad, shola forest and grassland on the high ground at Pampadum Shola and Mukurthi, the Nilgiri tahr country of Eravikulam, and rain-shadow forest at Chinnar.",
+      "terrain": "Lowland forest at Thattekad, shola forest and grassland on the high ground at Pampadum Shola, the Nilgiri tahr country of Eravikulam, rain-shadow forest at Chinnar, and tiger country at Bandipur.",
       "rhythm": "Cool to cold mornings on the high ground around Munnar and Ooty, and possible showers from the north-east monsoon between October and December.",
       "mayNotSuit": {
         "roads": "Time on the road: the route crosses Kerala, Tamil Nadu and Karnataka, with transfers between bases on hill roads. If you would rather unpack once, ask about a private trip with fewer bases.",
-        "footing": "Uneven ground on the high shola-grassland walks at Mukurthi, Avalanche and Emerald, which need steady footing and basic fitness."
+        "footing": "Uneven ground on the high shola-grassland walks, which need steady footing and basic fitness."
       }
     },
     "monsoonRainforestNights": {

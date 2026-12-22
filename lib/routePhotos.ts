@@ -21,8 +21,7 @@ const ROUTE: Record<string, Stop[]> = {
     { from: 5, slug: 'chinnar' },
     { from: 6, slug: 'valparai' },
     { from: 8, slug: 'ooty' },
-    { from: 9, slug: 'mukurthi' },
-    { from: 10, slug: 'bandipur' },
+    { from: 9, slug: 'bandipur' },
   ],
   'central-india-big-cats': [
     { from: 1, slug: 'ci-meadow', where: 'kanha' },

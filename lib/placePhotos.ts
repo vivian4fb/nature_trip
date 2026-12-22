@@ -79,16 +79,6 @@ export const placePhotos: PlacePhoto[] = [
     alt: 'Tea terraces and vegetable fields in the Ketti Valley outside Ooty, with the blue Nilgiri ranges in the haze beyond',
     credit: { author: 'Timothy A. Gonsalves', ...commons('Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg'), ...BY_SA_4, changes: RESIZED },
   }),
-  place('mukurthi', 1440, 1068, {
-    caption: 'Nilgiri tahr country, Mukurthi National Park',
-    alt: 'Golden grassland ridges, cliffs and strips of shola forest in Mukurthi National Park',
-    credit: {
-      author: 'A. J. T. Johnsingh, WWF-India and NCF',
-      ...commons('Tahr_habitat_in_Mukurthy_National_Park,_AJT_Johnsingh.DSCN3954.jpg'),
-      ...BY_SA_4,
-      changes: CROPPED,
-    },
-  }),
   place('bandipur', 1440, 950, {
     caption: 'Dry deciduous forest, Bandipur Tiger Reserve',
     alt: 'Open dry deciduous woodland of Bandipur National Park in fresh green leaf',

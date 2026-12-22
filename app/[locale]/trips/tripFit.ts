@@ -114,10 +114,10 @@ const SPECS: Record<string, FitSpec> = {
       evidence: [
         inItinerary(/lowland forests/),
         inItinerary(/Pampadum Shola/),
-        inItinerary(/shola-grassland country of Mukurthi/),
         inItinerary(/Eravikulam/),
         inItinerary(/heartland of the Nilgiri Tahr/),
         inItinerary(/rain-shadow forests of Chinnar/),
+        inItinerary(/Bandipur National Park/),
       ],
     },
     rhythm: {
@@ -136,7 +136,7 @@ const SPECS: Record<string, FitSpec> = {
       },
       {
         text: (_, m) => m.t('westernGhatsEndemics.mayNotSuit.footing'),
-        evidence: [isGrade('Moderate'), inItinerary(/Walk the high shola-grassland/)],
+        evidence: [isGrade('Moderate'), inHighlights(/Walk shola-grassland mosaics/)],
       },
     ],
   },
