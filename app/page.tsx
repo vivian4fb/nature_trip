@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { DEFAULT_LOCALE, ENABLED_LOCALES, LOCALE_META, LOCALE_STORAGE_KEY } from '@/i18n/locales';
-import { searchVerification } from '@/i18n/metadata';
+import { NO_SHARE_TEXT, searchVerification, SHARE_IMAGE } from '@/i18n/metadata';
 import { SITE_URL } from '@/lib/site';
 import { BASE_PATH } from '@/lib/photos';
 
@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: 'Wildora Expeditions',
   alternates: { canonical: `${DEFAULT_LOCALE}/` },
+  openGraph: { type: 'website', title: 'Wildora Expeditions', description: NO_SHARE_TEXT, siteName: 'Wildora Expeditions', images: [SHARE_IMAGE] },
   /* Search Console checks the address it was given, usually this bare one. */
   verification: searchVerification,
 };

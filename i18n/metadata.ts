@@ -16,6 +16,14 @@ export function alternates(locale: Locale, path: string) {
   };
 }
 
+/** The home hero as a sharing card. Logo, tiger and headline sit inside the centre square, because
+    WhatsApp crops small thumbnails to it. JPEG under 300 KB, which every messaging app accepts. */
+export const SHARE_IMAGE = { url: 'share/wildora-hero.jpg', width: 1200, height: 630, type: 'image/jpeg' };
+
+/** The home page is shared as the brand name alone (owner's request). This is an invisible
+    character: with no og:description at all, apps fall back to the search description. */
+export const NO_SHARE_TEXT = '\u200e';
+
 /** The site-wide Open Graph fields (sharing previews). A page that sets its own openGraph replaces the
     layout's whole object, so it spreads these in and adds its own title, description and url. */
 export async function siteOpenGraph(locale: Locale) {
@@ -25,7 +33,7 @@ export async function siteOpenGraph(locale: Locale) {
     locale: LOCALE_META[locale].og,
     alternateLocale: routing.locales.filter((l) => l !== locale).map((l) => LOCALE_META[l].og),
     siteName: t('siteName'),
-    images: [{ url: 'photos/mammals/lion-tailed-macaque-wide.webp', width: 1600, height: 900, alt: t('ogImageAlt') }],
+    images: [{ ...SHARE_IMAGE, alt: t('ogImageAlt') }],
   };
 }
 

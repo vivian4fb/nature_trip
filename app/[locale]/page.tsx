@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import ClientMessages from '@/i18n/ClientMessages';
 import type { Locale } from '@/i18n/locales';
-import { alternates, siteOpenGraph } from '@/i18n/metadata';
+import { alternates, NO_SHARE_TEXT, siteOpenGraph } from '@/i18n/metadata';
 import { Link } from '@/i18n/navigation';
 import type { Messages } from '@/messages';
 import { getContent } from '@/lib/content';
@@ -76,7 +76,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: L
   const t = await getTranslations({ locale, namespace: 'common.meta' });
   return {
     alternates: alternates(locale, '/'),
-    openGraph: { ...(await siteOpenGraph(locale)), title: t('title'), description: t('ogDescription'), url: `${locale}/` },
+    openGraph: { ...(await siteOpenGraph(locale)), title: t('siteName'), description: NO_SHARE_TEXT, url: `${locale}/` },
   };
 }
 
