@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Espécies e galeria de campo",
+    "description": "A fauna que os nossos naturalistas procuram, dos endemismos dos Gates Ocidentais e rãs da monção aos grandes felinos, com fotografias de campo."
+  },
+  "hero": {
+    "title": "A vida selvagem <accent>que procuramos</accent>",
+    "lede": "Aves e mamíferos endémicos dos Gates Ocidentais, rãs e répteis da monção, borboletas e traças, plantas da floresta e os grandes mamíferos das reservas de tigres. Escolha um grupo para filtrar {count} {count, plural, one {fotografia} other {fotografias}} de campo."
+  },
+  "credits": "Fotografias de campo cedidas pela equipa da Wildora. <link>Créditos das fotografias</link>",
+  "filter": {
+    "label": "Filtrar por grupo"
+  },
+  "tabs": {
+    "All": "Todas",
+    "Birds": "Aves",
+    "Mammals": "Mamíferos",
+    "Reptiles": "Répteis",
+    "Amphibians": "Anfíbios",
+    "Butterflies & Moths": "Borboletas e traças",
+    "Invertebrates": "Invertebrados",
+    "Flora": "Flora"
+  },
+  "categories": {
+    "Birds": "Aves",
+    "Mammals": "Mamíferos",
+    "Reptiles": "Répteis",
+    "Amphibians": "Anfíbios",
+    "Butterflies": "Borboletas",
+    "Flora": "Flora"
+  },
+  "focus": {
+    "title": "Espécies em destaque",
+    "endemic": "Endémica",
+    "threatened": "Ameaçada",
+    "habitat": "Habitat",
+    "fieldNote": "Nota de campo",
+    "show": "Mostrar {name}",
+    "pause": "Pausar a reprodução automática",
+    "resume": "Retomar a reprodução automática"
+  },
+  "gallery": {
+    "allTitle": "Fotografias de campo",
+    "count": "{count} {count, plural, one {fotografia} other {fotografias}}. Selecione uma para a ampliar."
+  },
+  "why": {
+    "title": "A importância das espécies próprias de cada região",
+    "paragraphs": [
+      "Algumas espécies são ícones de distribuição ampla; outras estão ligadas a uma única região, habitat, altitude ou estação do ano. O macaco-de-cauda-de-leão e o tahr-dos-nilgiris vivem nos Gates Ocidentais e em mais nenhum lugar da Terra.",
+      "As espécies endémicas e ameaçadas são especialmente importantes porque dependem de habitats específicos. Quando esses habitats são danificados, pode não haver uma segunda oportunidade noutro lugar.",
+      "Nas nossas viagens procuramos as espécies endémicas e próprias da região que cada percurso e cada época tornam prováveis, e mantemos a observação ética e de baixo impacto."
+    ]
+  },
+  "ethics": {
+    "title": "Observação ética da vida selvagem",
+    "doTitle": "O que fazemos",
+    "do": [
+      "Manter uma distância segura e respeitosa dos animais",
+      "Fotografar com ética, sem pressionar os animais para obter uma imagem",
+      "Ensinar a identificar pela vista e pelo som",
+      "Respeitar o comportamento dos animais e os habitats",
+      "Cumprir as regras dos parques sobre veículos, percursos e horários"
+    ],
+    "dontTitle": "O que não fazemos",
+    "dont": [
+      "Usar gravações de cantos para atrair aves",
+      "Perturbar animais no ninho ou em reprodução",
+      "Tocar nos animais, atraí-los com isco ou cercá-los",
+      "Recolher espécimes ou ovos",
+      "Pisar a vegetação para tirar fotografias"
+    ]
+  },
+  "cta": {
+    "title": "Procura alguma espécie em particular?",
+    "lede": "Diga-nos que espécies mais gostaria de ver. Dizemos-lhe que viagem e que época oferecem as melhores probabilidades.",
+    "browseTrips": "Ver viagens",
+    "askWhatsApp": "Perguntar por WhatsApp",
+    "whatsappMessage": "Olá, Wildora. Gostaria de ver uma espécie em particular. Que viagem seria a mais indicada?"
+  },
+  "index": {
+    "summary": "Todas as {count} espécies e habitats fotografados: nomes, estatuto e distribuição",
+    "intro": "As notas de todas as fotografias acima, numa única lista. O estatuto segue a Lista Vermelha da UICN, quando existe avaliação."
+  }
+}

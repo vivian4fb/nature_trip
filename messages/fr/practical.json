@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Infos pratiques",
+    "description": "Ce que vous organisez et emportez, assurance, santé et allergies à déclarer, niveaux de difficulté, listes de bagages et ce que chaque voyage inclut."
+  },
+  "head": {
+    "title": "Avant de partir",
+    "lede": "Que faire à chaque étape, du choix d’un voyage adapté à votre rythme jusqu’à la préparation du sac, et les informations de santé et d’assurance que nous demandons à chaque participant."
+  },
+  "essentials": {
+    "title": "Trois choses que nous demandons à chaque participant",
+    "link": "Lire les détails"
+  },
+  "nav": {
+    "title": "Infos pratiques",
+    "enquire": "Quand vous nous contactez",
+    "book": "Quand vous réservez",
+    "leave": "Avant de quitter la maison",
+    "trip": "Pendant le voyage",
+    "faq": "Autres questions"
+  },
+  "stages": {
+    "enquire": {
+      "title": "Quand vous nous contactez",
+      "intro": "Choisissez un voyage adapté à votre rythme. Lors d’un départ privé, nous pouvons régler le rythme sur votre groupe."
+    },
+    "book": {
+      "title": "Quand vous réservez",
+      "intro": "Trois conditions de réservation valables pour chaque participant. Beaucoup de nos itinéraires traversent des zones isolées et l’hôpital le plus proche peut être à plusieurs heures : nous adaptons donc le rythme et notre organisation en cas d’urgence à ce que vous nous dites."
+    },
+    "leave": {
+      "title": "Avant de quitter la maison",
+      "intro": "Voici ce que vous organisez et emportez vous-même. Chaque page de voyage indique ce qui est inclus entre le point de départ et le point d’arrivée."
+    },
+    "trip": {
+      "title": "Pendant le voyage",
+      "intro": "Nous séjournons dans des lodges, des maisons d’hôtes et des hébergements nature choisis pour leur confort et leur proximité avec le terrain. Les repas sont inclus dans tous les voyages ; signalez-nous toute allergie ou tout besoin alimentaire à la réservation."
+    }
+  },
+  "health": {
+    "required": "Obligatoire à la réservation",
+    "notSure": "Vous ne savez pas si un voyage est compatible avec un problème de santé, une allergie ou votre mobilité ? Posez-nous la question avant de réserver.",
+    "ask": "Poser une question de santé",
+    "whatsappMessage": "Bonjour Wildora, j’ai une question de santé avant de réserver : "
+  },
+  "difficulty": {
+    "title": "Votre rythme",
+    "none": "Aucun départ à date fixe n’est actuellement classé « {grade} ». Un itinéraire privé peut l’être, sur demande."
+  },
+  "packing": {
+    "title": "Que mettre dans votre sac",
+    "intro": "Une liste générale pour tous nos itinéraires. Chaque <link>page de voyage</link> la complète par sa propre liste « À emporter », selon la saison et le terrain.",
+    "hint": "Cochez au fur et à mesure. Les coches s’effacent quand vous quittez la page.",
+    "essential": {
+      "title": "L’équipement indispensable",
+      "items": [
+        "Des chaussures de marche solides, basses ou montantes, déjà faites à vos pieds et avec une bonne adhérence",
+        "Une veste de pluie imperméable, pas seulement déperlante",
+        "Des pantalons longs et des chemises à manches longues de couleurs neutres",
+        "Un vêtement chaud pour le petit matin et l’altitude",
+        "Chapeau, lunettes de soleil et crème solaire",
+        "Un répulsif contre les insectes",
+        "Une gourde réutilisable",
+        "Une lampe frontale ou de poche, avec des piles de rechange"
+      ]
+    },
+    "extras": {
+      "title": "Utile en plus",
+      "items": [
+        "Des jumelles (8× ou 10×)",
+        "Un appareil photo avec téléobjectif ou objectif macro, des batteries et des cartes mémoire de rechange",
+        "Un carnet de terrain et un stylo",
+        "Votre propre guide d’identification (nous emportons des ouvrages à partager)",
+        "Des sacs étanches pour les appareils électroniques",
+        "Un petit sac à dos pour la journée",
+        "Une batterie externe et un adaptateur pour les prises indiennes (types C, D et M ; 230 V) : l’électricité peut être intermittente dans les lodges isolés",
+        "Des sacs pour les vêtements mouillés",
+        "Des mouchoirs, du gel hydroalcoolique et des lingettes pour la route"
+      ]
+    }
+  },
+  "included": {
+    "title": "Ce que nous organisons",
+    "seeTrip": "Voir le voyage",
+    "notIncluded": "Non inclus, quel que soit le voyage",
+    "notIncludedBody": "L’assurance médicale de voyage et tout ce qui figure sous <link>Avant de quitter la maison</link>."
+  },
+  "faq": {
+    "title": "Autres questions",
+    "intro": "{answers, plural, one {# réponse} other {# réponses}} sur {topics, plural, one {# thème} other {# thèmes}} : voir la <link>page FAQ</link>."
+  }
+}

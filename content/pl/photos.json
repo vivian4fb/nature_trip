@@ -1,0 +1,311 @@
+{
+ "common-indian-toad": {
+  "name": "Ropucha azjatycka"
+ },
+ "green-frog": {
+  "name": "Zielona żaba wodna"
+ },
+ "painted-frog": {
+  "name": "Żaba malowana"
+ },
+ "bar-headed-goose": {
+  "name": "Gęś tybetańska"
+ },
+ "blue-bearded-bee-eater": {
+  "name": "Żołna brodata"
+ },
+ "blue-tailed-bee-eater": {
+  "name": "Żołna modrosterna"
+ },
+ "collared-dove": {
+  "name": "Sierpówka"
+ },
+ "dusky-eagle-owl": {
+  "name": "Puchacz brunatny"
+ },
+ "himalayan-whistling-thrush": {
+  "name": "Gwizdokos fioletowy"
+ },
+ "hoopoe": {
+  "name": "Dudek"
+ },
+ "indian-roller": {
+  "name": "Kraska orientalna"
+ },
+ "white-throated-kingfisher": {
+  "name": "Łowiec krasnodzioby"
+ },
+ "legge-s-hawk-eagle": {
+  "name": "Wojownik jarzębaty"
+ },
+ "lesser-yellownape-woodpecker": {
+  "name": "Dzięcioł żółtoczuby"
+ },
+ "montagu-s-harrier": {
+  "name": "Błotniak łąkowy"
+ },
+ "mottled-wood-owl": {
+  "name": "Puszczyk falisty"
+ },
+ "osprey": {
+  "name": "Rybołów"
+ },
+ "indian-paradise-flycatcher": {
+  "name": "Muchodławka rajska"
+ },
+ "indian-peafowl": {
+  "name": "Paw indyjski"
+ },
+ "pied-cuckoo": {
+  "name": "Kukułka czarno-biała"
+ },
+ "plain-prinia": {
+  "name": "Prinia płowa"
+ },
+ "purple-heron": {
+  "name": "Czapla purpurowa"
+ },
+ "red-whiskered-bulbul": {
+  "name": "Bilbil zbroczony"
+ },
+ "indian-rock-eagle-owl": {
+  "name": "Puchacz indyjski"
+ },
+ "sri-lanka-bay-owl": {
+  "name": "Puchówka cejlońska"
+ },
+ "woolly-necked-stork": {
+  "name": "Bocian białoszyi"
+ },
+ "baronet": {
+  "name": "Baronet"
+ },
+ "common-map": {
+  "name": "Motyl mapowy (Cyrestis)"
+ },
+ "crimson-tip": {
+  "name": "Colotis karminowy"
+ },
+ "large-salmon-arab": {
+  "name": "Colotis łososiowy"
+ },
+ "common-leopard-butterfly": {
+  "name": "Motyl lamparci (Phalanta)"
+ },
+ "southern-birdwing": {
+  "name": "Południowy motyl ptasioskrzydły"
+ },
+ "tawny-coster": {
+  "name": "Akrea płowa"
+ },
+ "yellow-pansy": {
+  "name": "Junonia żółta"
+ },
+ "black-faced-langur": {
+  "name": "Hulman"
+ },
+ "blackbuck": {
+  "name": "Antylopa indyjska"
+ },
+ "chital-herd": {
+  "name": "Stado aksisów"
+ },
+ "asian-elephant": {
+  "name": "Słoń indyjski"
+ },
+ "asian-elephant-tusker": {
+  "name": "Słoń indyjski z ciosami"
+ },
+ "nilgiri-tahr": {
+  "name": "Nilgiritar (samiec)"
+ },
+ "indian-gaur": {
+  "name": "Gaur"
+ },
+ "indian-giant-squirrel": {
+  "name": "Wiewióra dekańska"
+ },
+ "indian-leopard": {
+  "name": "Lampart indyjski"
+ },
+ "lion-tailed-macaque": {
+  "name": "Makak lwi"
+ },
+ "slender-loris": {
+  "name": "Lori szary"
+ },
+ "sloth-bear": {
+  "name": "Wargacz leniwy"
+ },
+ "smooth-coated-otter": {
+  "name": "Wydrzyca gładkowłosa"
+ },
+ "stripe-necked-mongoose": {
+  "name": "Mangusta pręgoszyja"
+ },
+ "bengal-tiger-on-the-move": {
+  "name": "Tygrys bengalski w ruchu"
+ },
+ "tiger-cub-resting": {
+  "name": "Odpoczywający młody tygrys"
+ },
+ "tiger-cub": {
+  "name": "Tygrysiątko"
+ },
+ "tigress-with-cubs": {
+  "name": "Tygrysica z młodymi"
+ },
+ "bengal-tiger": {
+  "name": "Tygrys bengalski"
+ },
+ "atlas-moth": {
+  "name": "Pawica atlas"
+ },
+ "indian-moon-moth": {
+  "name": "Księżycówka indyjska"
+ },
+ "bamboo-forest": {
+  "name": "Las bambusowy"
+ },
+ "dry-deciduous-forest": {
+  "name": "Suchy las zrzucający liście"
+ },
+ "indian-coral-tree": {
+  "name": "Erytryna zmienna"
+ },
+ "evergreen-forest": {
+  "name": "Las wiecznie zielony"
+ },
+ "flame-of-the-forest": {
+  "name": "Płomień lasu"
+ },
+ "glory-lily": {
+  "name": "Glorioza wspaniała"
+ },
+ "grassland-shola-mosaic": {
+  "name": "Mozaika muraw i lasów shola"
+ },
+ "montane-shola-forest": {
+  "name": "Górski las shola"
+ },
+ "nilgiri-rhododendron": {
+  "name": "Różanecznik nilgiryjski"
+ },
+ "bronze-backed-tree-snake": {
+  "name": "Dendrelaf brązowogrzbiety"
+ },
+ "indian-chameleon": {
+  "name": "Kameleon indyjski"
+ },
+ "common-skink": {
+  "name": "Scynk (Eutropis)"
+ },
+ "monitor-lizard": {
+  "name": "Waran"
+ },
+ "indian-star-tortoise": {
+  "name": "Żółw gwiaździsty"
+ },
+ "giant-wood-spider": {
+  "name": "Prządka olbrzymia"
+ },
+ "indian-red-scorpion": {
+  "name": "Indyjski skorpion czerwony"
+ },
+ "man-faced-stink-bug": {
+  "name": "Tarczówka o ludzkiej twarzy"
+ },
+ "bronze-frog": {
+  "name": "Żaba brązowa"
+ },
+ "golden-backed-frog": {
+  "name": "Żaba złotogrzbieta"
+ },
+ "broad-tailed-grassbird": {
+  "name": "Pokrzewik szerokosterny"
+ },
+ "flame-throated-bulbul": {
+  "name": "Bilbil rubinowy"
+ },
+ "great-cormorant": {
+  "name": "Kormoran zwyczajny"
+ },
+ "great-indian-hornbill": {
+  "name": "Dzioborożec wielki"
+ },
+ "malabar-grey-hornbill": {
+  "name": "Dzioborożec szary"
+ },
+ "malabar-parakeet": {
+  "name": "Aleksandretta seledynowa"
+ },
+ "malabar-trogon": {
+  "name": "Sędzioł malabarski (samiec)"
+ },
+ "malabar-whistling-thrush": {
+  "name": "Gwizdokos malabarski"
+ },
+ "nilgiri-flycatcher": {
+  "name": "Modrówka turkusowa (samiec)"
+ },
+ "nilgiri-pipit": {
+  "name": "Świergotek samotny"
+ },
+ "nilgiri-wood-pigeon": {
+  "name": "Gołąb brązowogrzbiety"
+ },
+ "white-bellied-treepie": {
+  "name": "Srokówka białobrzucha"
+ },
+ "white-bellied-woodpecker": {
+  "name": "Dzięcioł białobrzuchy"
+ },
+ "white-cheeked-barbet": {
+  "name": "Pstrogłów białolicy"
+ },
+ "yellow-throated-bulbul": {
+  "name": "Bilbil żółtogardły"
+ },
+ "asian-elephant-herd": {
+  "name": "Stado słoni indyjskich"
+ },
+ "indian-wild-dog": {
+  "name": "Cyjon (dziki pies indyjski)"
+ },
+ "jungle-cat": {
+  "name": "Kot błotny"
+ },
+ "nilgiri-tahr-female": {
+  "name": "Nilgiritar (samica)"
+ },
+ "rhesus-macaque": {
+  "name": "Rezus"
+ },
+ "ruddy-mongoose": {
+  "name": "Mangusta ruda"
+ },
+ "anaimalai-spiny-lizard": {
+  "name": "Kolczasta jaszczurka z Anamalai"
+ },
+ "forest-calotes": {
+  "name": "Zmiennogama leśna"
+ },
+ "green-calotes": {
+  "name": "Zmiennogama pospolita"
+ },
+ "hump-nosed-pit-viper": {
+  "name": "Mokasyn indyjski"
+ },
+ "large-scaled-green-lizard": {
+  "name": "Zmiennogama wielkołuska"
+ },
+ "large-scaled-pit-viper": {
+  "name": "Trwożnica wielkołuska"
+ },
+ "malabar-pit-viper": {
+  "name": "Trwożnica malabarska"
+ },
+ "saw-scaled-viper": {
+  "name": "Efa piaskowa"
+ }
+}

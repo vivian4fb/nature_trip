@@ -1,0 +1,191 @@
+{
+ "thattekad": {
+  "caption": "Rzeka Periyar w Thattekad",
+  "alt": "Spokojna woda rzeki Periyar w Thattekad, w której odbija się nizinny las wiecznie zielony, i skupisko głazów",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" },
+  "name": "Rezerwat Ptaków Thattekad",
+  "label": "Thattekad",
+  "stay": "Nocleg: Thattekad (2 noce)"
+ },
+ "pampadum-shola": {
+  "caption": "Lasy shola i murawy, Park Narodowy Pampadum Shola",
+  "alt": "Płaty lasu shola i trawiaste dno doliny poniżej zalesionych wzgórz w Parku Narodowym Pampadum Shola",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "eravikulam": {
+  "caption": "Górskie murawy pod Anamudi, Park Narodowy Eravikulam",
+  "alt": "Górskie murawy w Parku Narodowym Eravikulam, a za nimi skalne zbocza masywu Anamudi i zamglona dolina",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" },
+  "name": "Park Narodowy Eravikulam (Rajamalai)",
+  "label": "Eravikulam",
+  "stay": "Wypad dzienny; nocleg: Munnar"
+ },
+ "chinnar": {
+  "caption": "Zarośla w cieniu opadowym, Rezerwat Dzikiej Przyrody Chinnar",
+  "alt": "Suchy, krzewiasty las Rezerwatu Dzikiej Przyrody Chinnar ciągnie się aż do nagiej granitowej kopuły pod monsunowymi chmurami",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" },
+  "name": "Rezerwat Dzikiej Przyrody Chinnar",
+  "label": "Chinnar",
+  "stay": "Nocleg: Chinnar"
+ },
+ "valparai": {
+  "caption": "Poranna mgła nad płaskowyżem Valparai",
+  "alt": "Wczesnoporanna mgła nad plantacjami herbaty i zalesionymi wzgórzami płaskowyżu Valparai, widok z Sheikalmudi",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" },
+  "name": "Valparai",
+  "label": "Valparai",
+  "stay": "Nocleg: Valparai (2 noce)"
+ },
+ "ooty": {
+  "caption": "Dolina Ketti tuż pod Ooty",
+  "alt": "Tarasy herbaciane i pola warzywne w dolinie Ketti pod Ooty, a w oddali niebieskie, zamglone pasma Nilgiri",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" },
+  "name": "Ooty (Udhagamandalam)",
+  "label": "Ooty",
+  "stay": "Nocleg: Ooty"
+ },
+ "bandipur": {
+  "caption": "Suchy las zrzucający liście, Rezerwat Tygrysów Bandipur",
+  "alt": "Świetlisty, suchy las zrzucający liście w Parku Narodowym Bandipur, okryty świeżą zielenią",
+  "credit": { "changes": "przycięto przy krawędziach, zmniejszono i przekonwertowano do formatu WebP" },
+  "name": "Rezerwat Tygrysów Bandipur",
+  "label": "Bandipur",
+  "stay": "Nocleg: Bandipur (dzień 9); wyjazd: dzień 10"
+ },
+ "ci-meadow": {
+  "caption": "Łąka o świcie, Rezerwat Tygrysów Kanha, Madhya Pradesh",
+  "alt": "Otwarta, trawiasta łąka o świcie otoczona bezlistnymi drzewami, dalej zalesione wzgórza",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "ci-waterhole": {
+  "caption": "Jezioro Sondar, Rezerwat Tygrysów Kanha, Madhya Pradesh",
+  "alt": "W spokojnej wodzie odbija się ściana lasu salowego, wzdłuż brzegu sucha trawa",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "ci-rocky-edge": {
+  "caption": "Wzgórza z piaskowca, Rezerwat Tygrysów Bandhavgarh, Madhya Pradesh",
+  "alt": "Zalesione urwiska z piaskowca nad suchą łąką w Bandhavgarh",
+  "credit": { "changes": "przycięto przy krawędziach, zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "ci-village": {
+  "caption": "Wieś w strefie buforowej Rezerwatu Tygrysów Kanha, Madhya Pradesh",
+  "alt": "Gruntowa droga wzdłuż wiejskich domów i wysokich drzew w porannej mgle",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "mo-waterfall": {
+  "caption": "Wodospad Jog w lipcu, dystrykt Shivamogga, Karnataka",
+  "alt": "Wodospad Jog wezbrany po monsunowych deszczach, otoczony mokrym, zielonym lasem",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "mo-spice": {
+  "caption": "Kardamon w cieniu drzew, Góry Kardamonowe, Kerala",
+  "alt": "Rośliny kardamonu rosnące w cieniu wysokich leśnych drzew",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "mo-stream": {
+  "caption": "Strumień w lesie deszczowym koło Kalpetty, Wayanad, Kerala",
+  "alt": "Woda pędzi po głazach przez mokry las wiecznie zielony",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "hi-views": {
+  "caption": "Trisul i Nanda Devi widziane z Kausani, Uttarakhand",
+  "alt": "Ośnieżone szczyty Trisul i Nanda Devi nad kolejnymi zalesionymi grzbietami pogórza, widok z Kausani",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "hi-ridge": {
+  "caption": "Crank’s Ridge, Kasar Devi, koło Almory, Uttarakhand",
+  "alt": "Ścieżka wzdłuż porośniętego sosnami grzbietu koło Almory",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "hi-forest": {
+  "caption": "Kwitnące różaneczniki na szlaku na Sandakphu, góry Dardżylingu",
+  "alt": "Dwa duże różaneczniki obsypane czerwonymi kwiatami na skraju himalajskiego lasu",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "hi-village": {
+  "caption": "Pola tarasowe we wsi w Rezerwacie Dzikiej Przyrody Binsar, Uttarakhand",
+  "alt": "Ścieżka przez tarasowe pola pszenicy do kumaońskiego domu z kamienia i łupku, w tle zamglone wzgórza",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "hi-highforest": {
+  "caption": "Las jodłowy przy górnej granicy lasu, Park Narodowy Singalila, góry Dardżylingu",
+  "alt": "Wysokogórski las jodłowy niknący we mgle nad zaroślami różaneczników",
+  "credit": { "changes": "zmniejszono i przekonwertowano do formatu WebP" }
+ },
+ "munnar": {
+  "name": "Munnar",
+  "label": "Munnar",
+  "stay": "Baza noclegowa na dni 3–4 (2 noce)"
+ },
+ "pampadum": {
+  "name": "Park Narodowy Pampadum Shola i Vattavada",
+  "label": "Pampadum Shola",
+  "stay": "Wypad dzienny; nocleg: Munnar"
+ },
+ "topslip": {
+  "name": "Top Slip, Rezerwat Tygrysów Anamalai",
+  "label": "Top Slip",
+  "stay": "Po drodze do Valparai"
+ },
+ "cok": {
+  "name": "Port lotniczy Koczin (COK)",
+  "label": "Lotnisko Koczin (COK)"
+ },
+ "mysuru": {
+  "name": "Mysuru",
+  "label": "Mysuru"
+ },
+ "blr": {
+  "name": "Port lotniczy Kempegowda, Bengaluru (BLR)",
+  "label": "Lotnisko Bengaluru (BLR)"
+ },
+ "city:Coimbatore": { "name": "Coimbatore" },
+ "monsoon-rainforest-nights": {
+  "regionLabel": [
+   "Lasy deszczowe Ghatów Zachodnich",
+   "dokładna baza przy rezerwacji"
+  ],
+  "label": [
+   "Monsunowy",
+   "las deszczowy"
+  ]
+ },
+ "city:Mumbai": { "name": "Mumbaj" },
+ "city:Pune": { "name": "Pune" },
+ "city:Mangaluru": { "name": "Mangaluru" },
+ "city:Bengaluru": { "name": "Bengaluru" },
+ "city:Kochi": { "name": "Koczin" },
+ "central-india-big-cats": {
+  "regionLabel": [
+   "Rezerwaty tygrysów Indii Środkowych",
+   "konkretne parki przy rezerwacji"
+  ],
+  "label": [
+   "Indie Środkowe:",
+   "wielkie koty"
+  ]
+ },
+ "city:Nagpur": { "name": "Nagpur" },
+ "city:Bhopal": { "name": "Bhopal" },
+ "city:Jabalpur": { "name": "Jabalpur" },
+ "city:Raipur": { "name": "Raipur" },
+ "himalaya-birds-mountain-wildlife": {
+  "regionLabel": [
+   "Himalaje Indyjskie",
+   "trasa i baza przy rezerwacji"
+  ],
+  "label": [
+   "Ptaki",
+   "Himalajów"
+  ]
+ },
+ "city:New Delhi": { "name": "Nowe Delhi" },
+ "city:Kolkata": { "name": "Kalkuta" },
+ "city:Chennai": { "name": "Chennai" },
+ "western-ghats-endemics": {
+  "label": [
+   "Endemity",
+   "Ghatów Zachodnich"
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Wyprawy i terminy wyjazdów",
+    "description": "{count, plural, one {# wyprawa przyrodnicza w małej grupie} few {# wyprawy przyrodnicze w małych grupach} many {# wypraw przyrodniczych w małych grupach} other {# wyprawy przyrodniczej w małych grupach}} z przyrodnikiem w Indiach, od Ghatów Zachodnich po Himalaje: programy i mapy."
+  },
+  "pageNav": {
+    "label": "Na tej stronie"
+  },
+  "head": {
+    "title": "Wyprawy z przewodnikiem, <accent>bez obietnic na wyrost</accent>",
+    "lede": "Wyprawy przyrodnicze w małych grupach, prowadzone przez przyrodników: Ghaty Zachodnie, Indie Środkowe i Himalaje. Na stronie każdej wyprawy jest program dzień po dniu i mapa. Terminy wyjazdów podamy wkrótce."
+  },
+  "nav": {
+    "title": "Wyprawy",
+    "where": "Dokąd jeździmy",
+    "trips": "Wyprawy i terminy",
+    "private": "Wyprawy prywatne i jednodniowe"
+  },
+  "where": {
+    "title": "Gdzie odbywają się wyprawy",
+    "body": "Trasa „Endemity Ghatów Zachodnich” prowadzi z nizinnego lasu w Thattekad w Kerali, przez krainę lasów shola powyżej Munnaru i Ooty, do krainy tygrysów w Bandipur w Karnatace. Wybór regionu na mapie otwiera stronę wyprawy."
+  },
+  "list": {
+    "title": "Wybierz wyprawę",
+    "intro": "Małe grupy w ustalonych terminach. Nowe daty podamy wkrótce."
+  },
+  "card": {
+    "duration": "Czas trwania",
+    "difficulty": "Trudność",
+    "season": "Sezon",
+    "nextDepartures": "Najbliższe wyjazdy",
+    "comingSoon": "Wkrótce",
+    "cta": "Program, mapa i terminy"
+  },
+  "private": {
+    "title": "Wyprawy prywatne i jednodniowe",
+    "intro": "Każdą z tych tras możemy zorganizować prywatnie, w terminie dogodnym dla Państwa.",
+    "bestFor": "Dla kogo:",
+    "plan": "Zaplanuj wyprawę prywatną",
+    "whatsappMessage": "Dzień dobry, chcę zaplanować z Wildorą wyprawę prywatną lub wycieczkę jednodniową. Termin, liczba osób i zainteresowania: ",
+    "enquiry": "Wyślij zapytanie",
+    "groups": "Wyjazd dla szkoły, uczelni lub klubu?",
+    "groupsLink": "Programy dla grup i szkół"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "route": {
+    "day": "Tag {days}",
+    "days": "Tage {days}",
+    "stopDetail": "{days} · {stay}",
+    "arrival": "Anreise",
+    "departureOption": "Abreiseoption",
+    "srStop": "{days}: {name}. {stay}.",
+    "srBase": "{name}. {stay}.",
+    "srArrival": "Anreise: {name}, weiter nach: {stop}.",
+    "srDeparture": "Abreiseoption: {name}, ab: {stop}."
+  },
+  "stopList": {
+    "label": "Stationen auf OpenStreetMap",
+    "open": "In OpenStreetMap öffnen",
+    "openLabel": "In OpenStreetMap öffnen: {name} (öffnet in neuem Tab)"
+  },
+  "key": {
+    "label": "Legende",
+    "dayNumber": "Tag der Reise",
+    "overnight": "Übernachtung",
+    "route": "Route",
+    "dayTrip": "Tagesausflug",
+    "transfer": "Transfer"
+  },
+  "attribution": "Kartendaten: <link>Natural Earth</link> (gemeinfrei)",
+  "trips": {
+    "western-ghats-endemics": {
+      "ariaLabel": "Karte Südindiens mit der 10-Tage-Route zu den Endemiten der Westghats: Thattekad, Munnar mit Tagesbesuchen in Pampadum Shola und Eravikulam, Chinnar, Top Slip, Valparai, Ooty und Bandipur. Anreise über den Flughafen Kochi, Abreise über Mysuru oder den Flughafen Bengaluru.",
+      "note": "Gerade Linien zeigen die Reihenfolge der Stationen, nicht den Straßenverlauf. Schattiertes Band: die Westghats."
+    },
+    "monsoon-rainforest-nights": {
+      "ariaLabel": "Karte der westlichen indischen Halbinsel mit schattiertem Regenwaldgürtel der Westghats. Der genaue Standort im Regenwald wird bei der Buchung festgelegt.",
+      "note": "Ungefähre Region: der Regenwaldgürtel der Westghats. Der genaue Standort und die Orte der Nachtwanderungen werden bei der Buchung festgelegt."
+    },
+    "central-india-big-cats": {
+      "ariaLabel": "Karte Zentralindiens; die ungefähre Lage der zentralindischen Tigerreservate ist schattiert. Die genauen Parks werden bei der Buchung festgelegt.",
+      "note": "Ungefähre Region: die zentralindischen Tigerreservate. Die genauen Parks und Safarizonen werden bei der Buchung festgelegt."
+    },
+    "himalaya-birds-mountain-wildlife": {
+      "ariaLabel": "Karte Nordindiens mit schattiertem indischem Himalaya. Route und Standort werden bei der Buchung genau festgelegt.",
+      "note": "Ungefähre Region: der indische Himalaya. Route, Standort und Höhenlage werden bei der Buchung genau festgelegt."
+    }
+  },
+  "overview": {
+    "ariaLabel": "Indienkarte mit vier Reiseregionen: die Route zu den Endemiten der Westghats im äußersten Südwesten, der Monsun-Regenwaldgürtel entlang der Westghats, die zentralindischen Tigerreservate und der indische Himalaya.",
+    "note": "Schattierte Flächen sind ungefähre Angaben; die genauen Parks und Standorte werden bei der Buchung festgelegt."
+  }
+}

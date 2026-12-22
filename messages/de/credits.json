@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "Bild- & Kartennachweise",
+    "description": "Fotografinnen und Fotografen, Lizenzen und Quellen der Kartendaten auf der Website von Wildora Expeditions."
+  },
+  "head": {
+    "title": "Bild- & Kartennachweise",
+    "lede": "Wir verwenden nur Bilder und Kartendaten, zu deren Nutzung wir berechtigt sind. Hier steht, woher sie jeweils stammen."
+  },
+  "wildlife": {
+    "heading": "Fotos von Tieren, Pflanzen und Lebensräumen",
+    "body": "Die Fotos von Arten und Lebensräumen auf dieser Website stammen vom Wildora-Team, mit Ausnahme der unten aufgeführten. Bitte verwenden Sie die Fotos des Teams nicht ohne Genehmigung weiter.",
+    "commons": "Diese Bilder stammen von Wikimedia Commons und stehen unter offenen Lizenzen. Bearbeitete Fassungen werden unter derselben Lizenz weitergegeben wie das Original."
+  },
+  "landscape": {
+    "heading": "Landschaftsfotos",
+    "body": "Landschaftsfotos in den Reiseverläufen auf den <link>Reiseseiten</link>, von Wikimedia Commons unter offenen Lizenzen. Bearbeitete Fassungen werden unter derselben Lizenz weitergegeben wie das Original.",
+    "photo": "Foto: {author}, <sourceLink>{source}</sourceLink>, <licenceLink>{licence}</licenceLink>",
+    "changes": "Änderungen: {changes}."
+  },
+  "maps": {
+    "heading": "Karten",
+    "body": "Die Karten beruhen auf Daten von <naturalEarth>Natural Earth</naturalEarth>, die gemeinfrei sind. Die Grenzen Indiens folgen dem Natural-Earth-Datensatz aus indischer Sicht. Routenlinien und Positionen der Stationen sind Näherungen und dienen nur der Orientierung. Links zu einzelnen Orten führen zu <osm>OpenStreetMap</osm> (© OpenStreetMap-Mitwirkende)."
+  },
+  "typefaces": {
+    "heading": "Schriften",
+    "body": "Hanken Grotesk, unter der SIL Open Font License."
+  },
+  "wrongCredit": "Gehört etwas hier Ihnen und ist falsch ausgewiesen? <link>Sagen Sie uns Bescheid</link>, dann korrigieren oder entfernen wir es."
+}

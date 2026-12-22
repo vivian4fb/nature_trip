@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "FAQ",
+    "description": "Odpowiedzi o wyprawach Wildory: gdzie i kiedy się odbywają, kto może jechać, jedzenie, dostępność, zdrowie, ubezpieczenie i rezerwacja."
+  },
+  "categories": {
+    "about-the-trips": "O wyprawach",
+    "who-can-join": "Kto może jechać",
+    "food-diet": "Jedzenie i dieta",
+    "accessibility": "Dostępność",
+    "health-safety": "Zdrowie i bezpieczeństwo",
+    "practicalities": "Sprawy praktyczne",
+    "booking": "Rezerwacja"
+  },
+  "hero": {
+    "title": "Najczęściej zadawane <accent>pytania</accent>",
+    "lede": "Proste odpowiedzi o tym, dokąd prowadzą nasze wyprawy, dla kogo są, o jedzeniu, zdrowiu, ubezpieczeniu i rezerwacji: {total} {total, plural, one {pytanie} few {pytania} many {pytań} other {pytania}} w {topics} {topics, plural, one {dziale} few {działach} many {działach} other {działu}}. Jeśli brakuje Państwa pytania, prosimy zadać je na WhatsApp."
+  },
+  "browser": {
+    "asideLabel": "Tematy FAQ i wyszukiwarka",
+    "searchLabel": "Szukaj w pytaniach",
+    "searchPlaceholder": "np. dieta wegańska, ubezpieczenie, gniazdka",
+    "matches": "Znaleziono {shown} z {total} {total, plural, one {pytania} few {pytań} many {pytań} other {pytania}}",
+    "summary": "{total} {total, plural, one {pytanie} few {pytania} many {pytań} other {pytania}} w {topics} {topics, plural, one {dziale} few {działach} many {działach} other {działu}}",
+    "topicsLabel": "Tematy FAQ",
+    "topics": "Tematy",
+    "noMatch": "Brak pytań pasujących do „{query}”.",
+    "tryAgain": "Można spróbować innego słowa albo <link>zapytać nas na WhatsApp</link>",
+    "whatsappMessage": "Dzień dobry, mam pytanie, na które nie ma odpowiedzi w FAQ Wildory: {query}"
+  }
+}

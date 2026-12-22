@@ -1,7 +1,8 @@
 # Languages on the Wildora site
 
 The site is built to be published in English, French, German, Spanish, Portuguese (Portugal) and
-Polish. Today only English is published; the others are switched on one at a time once translated.
+Polish. All six are published (since 2026-12-22). Edit English first, then the same key in every other
+language: a string missing from a translation shows in English, but an outdated one keeps its old meaning.
 
 ## Where the text lives
 
@@ -19,7 +20,8 @@ Dates are formatted per language automatically (`lib/schedule.ts`).
 1. **Messages:** copy `messages/en/` to `messages/de/`, translate every value (keep the keys), then
    register it in `messages/index.ts` (`import de from './de'` and add it to `TRANSLATIONS`).
    Anything not yet translated falls back to English, string by string.
-2. **Content:** create `content/de/trips.json` etc. and register them in `i18n/content.ts`.
+2. **Content:** create `content/de/trips.json` etc., gather them in `content/de/index.ts` and register it in
+   `i18n/content.ts`.
    Each file maps an item's key to only the fields that change, for example:
    ```json
    { "western-ghats-endemics": { "title": "Endemiten der Westghats", "itinerary": [{ "title": "Ankunft in Thattekad" }] } }

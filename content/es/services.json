@@ -1,0 +1,26 @@
+{
+ "guided-day-tours": {
+  "title": "Excursiones guiadas de un día",
+  "tagline": "Aves, safaris, senderos y humedales",
+  "description": "Guía de medio día o de día completo para viajeros que ya están en la región, con rutas adaptadas a la temporada, la fauna local y su ritmo.",
+  "forWho": "Viajeros, huéspedes de complejos turísticos, familias"
+ },
+ "private-custom": {
+  "title": "Viajes privados y a medida",
+  "tagline": "Sus fechas, su ritmo, su nivel de comodidad",
+  "description": "Un itinerario privado construido en torno a sus intereses, su forma física, las especies que sueña con ver, el alojamiento que prefiera y las fechas de que disponga.",
+  "forWho": "Parejas, amigos, personas que viajan solas"
+ },
+ "target-species": {
+  "title": "Rutas por especies objetivo",
+  "tagline": "Fauna con un propósito claro",
+  "description": "Rutas planificadas en torno a las especies que más le interesa buscar: endemismos de los Ghats occidentales, cálaos, tigres, leopardos, elefantes, ranas, mariposas y más. Planificamos para tener las mejores posibilidades, nunca una garantía.",
+  "forWho": "Observadores de aves, naturalistas, fotógrafos"
+ },
+ "custom-groups": {
+  "title": "Programas a medida para grupos",
+  "tagline": "Pensados para su grupo",
+  "description": "Programas flexibles para grupos privados, clubes, empresas, familias, colegios, universidades y grupos de viaje internacionales.",
+  "forWho": "Grupos de 6 o más personas"
+ }
+}

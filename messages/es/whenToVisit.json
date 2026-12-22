@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Cuándo viajar",
+    "description": "Cuándo se realiza cada viaje de Wildora, mes a mes, y por qué: temporadas, cierres de parques y mejores meses para ver fauna en la India."
+  },
+  "monthStrip": {
+    "months": [
+      "Ene",
+      "Feb",
+      "Mar",
+      "Abr",
+      "May",
+      "Jun",
+      "Jul",
+      "Ago",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dic"
+    ]
+  },
+  "hero": {
+    "title": "El viaje adecuado para el mes en que puede viajar",
+    "lede": "Cada uno de nuestros viajes se realiza solo en los meses que convienen a su fauna, a su clima y a las normas de los parques. Aquí le contamos cuándo sale cada uno y por qué."
+  },
+  "homeGround": "Nuestro terreno",
+  "cta": {
+    "title": "¿No sabe qué mes le conviene?",
+    "lede": "Envíenos sus fechas y la fauna que le gustaría ver. Le diremos qué viaje encaja o si le conviene más un viaje privado.",
+    "whatsappMessage": "Hola, Wildora: ¿me podrían ayudar a elegir el mes adecuado para un viaje?",
+    "askWhatsApp": "Preguntar por WhatsApp"
+  },
+  "legend": {
+    "label": "Leyenda",
+    "on": "Hay viaje: salidas fijas ese mes",
+    "off": "Sin salidas: fuera de temporada, monzón o cierre de parques"
+  }
+}

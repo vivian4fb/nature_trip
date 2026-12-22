@@ -1,0 +1,311 @@
+{
+ "common-indian-toad": {
+  "name": "Schwarznarbenkröte"
+ },
+ "green-frog": {
+  "name": "Grüner Frosch"
+ },
+ "painted-frog": {
+  "name": "Bunter Engmaulfrosch"
+ },
+ "bar-headed-goose": {
+  "name": "Streifengans"
+ },
+ "blue-bearded-bee-eater": {
+  "name": "Blaubartspint"
+ },
+ "blue-tailed-bee-eater": {
+  "name": "Blauschwanzspint"
+ },
+ "collared-dove": {
+  "name": "Türkentaube"
+ },
+ "dusky-eagle-owl": {
+  "name": "Koromandeluhu"
+ },
+ "himalayan-whistling-thrush": {
+  "name": "Purpurpfeifdrossel"
+ },
+ "hoopoe": {
+  "name": "Wiedehopf"
+ },
+ "indian-roller": {
+  "name": "Hinduracke"
+ },
+ "white-throated-kingfisher": {
+  "name": "Braunliest"
+ },
+ "legge-s-hawk-eagle": {
+  "name": "Ceylonhaubenadler"
+ },
+ "lesser-yellownape-woodpecker": {
+  "name": "Gelbhaubenspecht"
+ },
+ "montagu-s-harrier": {
+  "name": "Wiesenweihe"
+ },
+ "mottled-wood-owl": {
+  "name": "Mangokauz"
+ },
+ "osprey": {
+  "name": "Fischadler"
+ },
+ "indian-paradise-flycatcher": {
+  "name": "Hainparadiesschnäpper"
+ },
+ "indian-peafowl": {
+  "name": "Blauer Pfau"
+ },
+ "pied-cuckoo": {
+  "name": "Jakobinerkuckuck"
+ },
+ "plain-prinia": {
+  "name": "Schlichtprinie"
+ },
+ "purple-heron": {
+  "name": "Purpurreiher"
+ },
+ "red-whiskered-bulbul": {
+  "name": "Rotohrbülbül"
+ },
+ "indian-rock-eagle-owl": {
+  "name": "Bengalenuhu"
+ },
+ "sri-lanka-bay-owl": {
+  "name": "Sri-Lanka-Maskeneule"
+ },
+ "woolly-necked-stork": {
+  "name": "Asiatischer Wollhalsstorch"
+ },
+ "baronet": {
+  "name": "Baronet"
+ },
+ "common-map": {
+  "name": "Landkartenfalter (Cyrestis)"
+ },
+ "crimson-tip": {
+  "name": "Rotspitzen-Weißling"
+ },
+ "large-salmon-arab": {
+  "name": "Lachsfarbener Weißling"
+ },
+ "common-leopard-butterfly": {
+  "name": "Leopardenfalter"
+ },
+ "southern-birdwing": {
+  "name": "Südindischer Vogelflügler"
+ },
+ "tawny-coster": {
+  "name": "Acraea-Falter"
+ },
+ "yellow-pansy": {
+  "name": "Gelber Stiefmütterchenfalter"
+ },
+ "black-faced-langur": {
+  "name": "Hanuman-Langur"
+ },
+ "blackbuck": {
+  "name": "Hirschziegenantilope"
+ },
+ "chital-herd": {
+  "name": "Rudel Axishirsche"
+ },
+ "asian-elephant": {
+  "name": "Asiatischer Elefant"
+ },
+ "asian-elephant-tusker": {
+  "name": "Asiatischer Elefant mit Stoßzähnen"
+ },
+ "nilgiri-tahr": {
+  "name": "Nilgiri-Tahr (Männchen)"
+ },
+ "indian-gaur": {
+  "name": "Gaur"
+ },
+ "indian-giant-squirrel": {
+  "name": "Königsriesenhörnchen"
+ },
+ "indian-leopard": {
+  "name": "Indischer Leopard"
+ },
+ "lion-tailed-macaque": {
+  "name": "Bartaffe"
+ },
+ "slender-loris": {
+  "name": "Grauer Schlanklori"
+ },
+ "sloth-bear": {
+  "name": "Lippenbär"
+ },
+ "smooth-coated-otter": {
+  "name": "Indischer Fischotter"
+ },
+ "stripe-necked-mongoose": {
+  "name": "Halsstreifenmanguste"
+ },
+ "bengal-tiger-on-the-move": {
+  "name": "Königstiger unterwegs"
+ },
+ "tiger-cub-resting": {
+  "name": "Ruhender junger Tiger"
+ },
+ "tiger-cub": {
+  "name": "Tigerjunges"
+ },
+ "tigress-with-cubs": {
+  "name": "Tigerin mit Jungen"
+ },
+ "bengal-tiger": {
+  "name": "Königstiger"
+ },
+ "atlas-moth": {
+  "name": "Atlasspinner"
+ },
+ "indian-moon-moth": {
+  "name": "Indischer Mondspinner"
+ },
+ "bamboo-forest": {
+  "name": "Bambuswald"
+ },
+ "dry-deciduous-forest": {
+  "name": "Laubabwerfender Trockenwald"
+ },
+ "indian-coral-tree": {
+  "name": "Indischer Korallenbaum"
+ },
+ "evergreen-forest": {
+  "name": "Immergrüner Wald"
+ },
+ "flame-of-the-forest": {
+  "name": "Malabar-Lackbaum"
+ },
+ "glory-lily": {
+  "name": "Ruhmeskrone"
+ },
+ "grassland-shola-mosaic": {
+  "name": "Grasland-Shola-Mosaik"
+ },
+ "montane-shola-forest": {
+  "name": "Shola-Bergwald"
+ },
+ "nilgiri-rhododendron": {
+  "name": "Nilgiri-Rhododendron"
+ },
+ "bronze-backed-tree-snake": {
+  "name": "Bronzenatter"
+ },
+ "indian-chameleon": {
+  "name": "Indisches Chamäleon"
+ },
+ "common-skink": {
+  "name": "Eutropis-Skink"
+ },
+ "monitor-lizard": {
+  "name": "Waran"
+ },
+ "indian-star-tortoise": {
+  "name": "Indische Sternschildkröte"
+ },
+ "giant-wood-spider": {
+  "name": "Seidenspinne"
+ },
+ "indian-red-scorpion": {
+  "name": "Indischer Roter Skorpion"
+ },
+ "man-faced-stink-bug": {
+  "name": "Menschengesicht-Baumwanze"
+ },
+ "bronze-frog": {
+  "name": "Bronzefrosch"
+ },
+ "golden-backed-frog": {
+  "name": "Goldrückenfrosch"
+ },
+ "broad-tailed-grassbird": {
+  "name": "Rundschwanzsänger"
+ },
+ "flame-throated-bulbul": {
+  "name": "Orangekehlbülbül"
+ },
+ "great-cormorant": {
+  "name": "Kormoran"
+ },
+ "great-indian-hornbill": {
+  "name": "Doppelhornvogel"
+ },
+ "malabar-grey-hornbill": {
+  "name": "Malabartoko"
+ },
+ "malabar-parakeet": {
+  "name": "Taubensittich"
+ },
+ "malabar-trogon": {
+  "name": "Malabartrogon (Männchen)"
+ },
+ "malabar-whistling-thrush": {
+  "name": "Malabarpfeifdrossel"
+ },
+ "nilgiri-flycatcher": {
+  "name": "Nilgirischnäpper (Männchen)"
+ },
+ "nilgiri-pipit": {
+  "name": "Nilgiripieper"
+ },
+ "nilgiri-wood-pigeon": {
+  "name": "Nilgiritaube"
+ },
+ "white-bellied-treepie": {
+  "name": "Weißbauch-Baumelster"
+ },
+ "white-bellied-woodpecker": {
+  "name": "Weißbauchspecht"
+ },
+ "white-cheeked-barbet": {
+  "name": "Grünbartvogel"
+ },
+ "yellow-throated-bulbul": {
+  "name": "Goldkehlbülbül"
+ },
+ "asian-elephant-herd": {
+  "name": "Herde Asiatischer Elefanten"
+ },
+ "indian-wild-dog": {
+  "name": "Rothund (Dhole)"
+ },
+ "jungle-cat": {
+  "name": "Rohrkatze"
+ },
+ "nilgiri-tahr-female": {
+  "name": "Nilgiri-Tahr (Weibchen)"
+ },
+ "rhesus-macaque": {
+  "name": "Rhesusaffe"
+ },
+ "ruddy-mongoose": {
+  "name": "Indische Rotmanguste"
+ },
+ "anaimalai-spiny-lizard": {
+  "name": "Anaimalai-Stachelagame"
+ },
+ "forest-calotes": {
+  "name": "Wald-Schönechse"
+ },
+ "green-calotes": {
+  "name": "Sägerückenagame"
+ },
+ "hump-nosed-pit-viper": {
+  "name": "Indische Nasenotter"
+ },
+ "large-scaled-green-lizard": {
+  "name": "Großschuppige Schönechse"
+ },
+ "large-scaled-pit-viper": {
+  "name": "Großschuppige Grubenotter"
+ },
+ "malabar-pit-viper": {
+  "name": "Malabar-Grubenotter"
+ },
+ "saw-scaled-viper": {
+  "name": "Gemeine Sandrasselotter"
+ }
+}

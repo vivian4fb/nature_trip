@@ -1,0 +1,123 @@
+{
+  "siteName": "Wildora Expeditions",
+  "skipToContent": "Aller au contenu",
+  "meta": {
+    "siteName": "Wildora Expeditions",
+    "title": "Ghats occidentaux : voyages oiseaux et faune | Wildora Expeditions",
+    "description": "Voyages oiseaux et faune en petit groupe dans les Ghats occidentaux, avec des naturalistes titulaires d’un doctorat : endémiques, tahrs, macaques.",
+    "ogImageAlt": "Un jeune tigre du Bengale, avec les mots Discover Wild India (Découvrez l’Inde sauvage)"
+  },
+  "jsonLd": {
+    "areaServed": "Inde : les Ghats occidentaux, l’Inde centrale et l’Himalaya",
+    "description": "Voyages nature et faune sauvage en petit groupe, guidés par des naturalistes, en Inde et surtout dans les Ghats occidentaux, dans le sud du pays.",
+    "home": "Accueil"
+  },
+  "nav": {
+    "label": "Navigation principale",
+    "homeLabel": "Wildora Expeditions — accueil",
+    "planTrip": "Préparer un voyage",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "trips": "Voyages",
+    "tripsAll": "Voyages et départs",
+    "whenToVisit": "Quand partir",
+    "customGroups": "Groupes sur mesure",
+    "species": "Espèces",
+    "about": "À propos",
+    "aboutIndia": "L’Inde sauvage",
+    "naturalists": "Nos naturalistes",
+    "travelInfo": "Infos voyage",
+    "practical": "Infos pratiques",
+    "faq": "FAQ"
+  },
+  "footer": {
+    "tagline": "Des voyages nature en petit groupe dans les Ghats occidentaux et au-delà, guidés par des naturalistes titulaires d’un doctorat. Marcher lentement, regarder de près, voyager léger.",
+    "explore": "Explorer",
+    "beforeYouTravel": "Avant de partir",
+    "talkToUs": "Nous parler",
+    "replyHours": "Notre équipe en Inde répond aux messages (IST, UTC+5:30).",
+    "sendEnquiry": "Envoyer une demande",
+    "copyright": "© {year} Wildora Expeditions. Voyages naturalistes éthiques et à faible impact.",
+    "noGuarantee": "L’observation d’animaux sauvages n’est jamais garantie : la nature suit son propre calendrier.",
+    "legalLabel": "Informations légales",
+    "links": {
+      "trips": "Voyages et départs",
+      "naturalists": "Nos naturalistes",
+      "species": "Galerie des espèces",
+      "whenToVisit": "Quand partir",
+      "about": "L’Inde sauvage",
+      "practical": "Infos pratiques",
+      "faq": "FAQ",
+      "customGroups": "Groupes sur mesure",
+      "contact": "Contact et demandes"
+    },
+    "legal": {
+      "notice": "Mentions légales",
+      "terms": "Conditions de réservation",
+      "packageTravel": "Informations sur les voyages à forfait",
+      "privacy": "Confidentialité",
+      "cookies": "Cookies",
+      "accessibility": "Accessibilité",
+      "credits": "Crédits photos et cartes"
+    }
+  },
+  "whatsapp": {
+    "default": "Bonjour Wildora, j’aimerais en savoir plus sur vos voyages nature guidés.",
+    "footer": "Bonjour Wildora ! J’aimerais préparer un voyage nature.",
+    "floatingText": "Écrire sur WhatsApp"
+  },
+  "language": {
+    "label": "Langue",
+    "button": "Langue : {language}",
+    "switchTo": "Changer de langue : {language}",
+    "soon": "bientôt disponible"
+  },
+  "gallery": {
+    "enlarge": "Agrandir la photo : {name}",
+    "enlargeHint": "agrandir la photo",
+    "previous": "Espèce précédente",
+    "next": "Espèce suivante",
+    "carousel": "carrousel"
+  },
+  "lightbox": {
+    "hideCaptions": "Masquer les légendes",
+    "showCaptions": "Afficher les légendes",
+    "close": "Fermer",
+    "previous": "Précédente",
+    "next": "Suivante",
+    "dialog": "Visionneuse",
+    "carousel": "Carrousel",
+    "gallery": "Galerie photo",
+    "slide": "Vue",
+    "slideOf": "{index} sur {total}",
+    "caption": "Légende"
+  },
+  "facts": {
+    "size": "Taille",
+    "status": "Statut",
+    "range": "Répartition",
+    "endemicTo": "Endémisme",
+    "habitat": "Habitat",
+    "whereWeLook": "Où nous cherchons",
+    "credit": "Photo : {credit}"
+  },
+  "wildlifeDisclaimer": "L’observation de la faune sauvage dépend de la saison, de la météo et des conditions locales le jour de votre visite. Nous choisissons les itinéraires et les horaires pour vous donner les meilleures chances, mais aucune observation en particulier ne peut être garantie.",
+  "legal": {
+    "draftNotice": "Version provisoire : cette page n’a pas encore été relue par un juriste. Les mentions <tbc>[À confirmer]</tbc> attendent des précisions de {siteName}.",
+    "tbc": "[À confirmer : {hint}]",
+    "lastUpdated": "Dernière mise à jour : {date}",
+    "contents": "Sur cette page",
+    "englishOnly": "Ce document n’est pas encore disponible dans votre langue. La version anglaise est affichée ci-dessous.",
+    "seeAlso": "Voir aussi"
+  },
+  "schedule": {
+    "departureRule": "Départ le {which} {weekday} du mois en {months}",
+    "nth": {
+      "1": "premier",
+      "2": "deuxième",
+      "3": "troisième",
+      "4": "quatrième",
+      "-1": "dernier"
+    }
+  }
+}

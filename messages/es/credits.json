@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "Créditos de fotos y mapas",
+    "description": "Fotógrafos, licencias y fuentes de datos cartográficos utilizados en el sitio web de Wildora Expeditions."
+  },
+  "head": {
+    "title": "Créditos de fotos y mapas",
+    "lede": "Solo usamos imágenes y datos cartográficos que tenemos derecho a utilizar. Aquí se indica la procedencia de cada uno."
+  },
+  "wildlife": {
+    "heading": "Fotografías de fauna y hábitats",
+    "body": "Las fotografías de especies y hábitats de todo el sitio las ha facilitado el equipo de Wildora, salvo las que se acreditan a continuación. No reutilice las fotografías del equipo sin permiso.",
+    "commons": "Estas proceden de Wikimedia Commons, con licencias abiertas. Las versiones editadas se comparten con la misma licencia que el original."
+  },
+  "landscape": {
+    "heading": "Fotografías de paisaje",
+    "body": "Fotografías de paisaje de los itinerarios de las <link>páginas de los viajes</link>, procedentes de Wikimedia Commons con licencias abiertas. Las versiones editadas se comparten con la misma licencia que el original.",
+    "photo": "Foto: {author}, <sourceLink>{source}</sourceLink>, <licenceLink>{licence}</licenceLink>",
+    "changes": "Cambios: {changes}."
+  },
+  "maps": {
+    "heading": "Mapas",
+    "body": "Los mapas se han dibujado con datos de <naturalEarth>Natural Earth</naturalEarth>, que son de dominio público. Las fronteras de la India siguen el conjunto de datos de Natural Earth que refleja el punto de vista de la India. Las líneas de ruta y la posición de las paradas son aproximadas y solo orientativas. Los enlaces a lugares concretos se abren en <osm>OpenStreetMap</osm> (© colaboradores de OpenStreetMap)."
+  },
+  "typefaces": {
+    "heading": "Tipografías",
+    "body": "Hanken Grotesk, con la licencia SIL Open Font License."
+  },
+  "wrongCredit": "¿Cree que algo de lo que aparece aquí es suyo y no está bien acreditado? <link>Avísenos</link> y lo corregiremos o lo retiraremos."
+}

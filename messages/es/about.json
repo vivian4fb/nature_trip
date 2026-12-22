@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "La India salvaje",
+    "description": "Por qué existe Wildora, por dónde viajamos en la India y nuestro terreno: los Ghats occidentales, con selva, pastizales de shola y fauna única."
+  },
+  "hero": {
+    "title": "Un país, muchos mundos salvajes",
+    "lede": "La India reúne selva tropical, pastizales entre nubes, bosques de tigres y valles del Himalaya dentro de unas mismas fronteras. Organizamos viajes en tres de esos mundos, y hay uno que conocemos mejor que ninguno: los Ghats occidentales, en el sur de la India.",
+    "caption": "Bosque de shola y pastizal, el mosaico de altura del sur de los Ghats occidentales.",
+    "imageAlt": "Un grupo de un curso de campo camina en fila de a uno por el pastizal de shola, al pie de montañas cubiertas de bosque",
+    "photoNote": "En uno de nuestros cursos de campo, enero de 2012."
+  },
+  "origin": {
+    "title": "Por qué existe Wildora",
+    "paragraphs": [
+      "Mucho antes de que Wildora tuviera nombre, nuestros naturalistas ya hacían trabajo de campo: estudiaban hienas rayadas en la reserva de tigres de Sanjay Dubri, registraban mariposas en los Ghats orientales, recorrían los bosques y humedales de los Ghats occidentales para inventariarlos y enseñaban ciencias ambientales en el Bishop Heber College de Tiruchirappalli. Guiar viajes vino después. Primero fueron las horas de campo.",
+      "Creamos Wildora para ofrecer los viajes que nos gustaría hacer a nosotros: rutas planificadas por los mismos naturalistas que las guían, grupos reducidos y tiempo suficiente en cada parada para observar, en lugar de ir tachando especies de una lista."
+    ],
+    "link": "Conozca a los naturalistas"
+  },
+  "regions": {
+    "title": "Por dónde viajamos",
+    "lede": "Cada región, en la temporada que conviene a su fauna.",
+    "items": {
+      "westernGhats": {
+        "name": "Los Ghats occidentales",
+        "note": "Nuestro terreno en el sur de la India, donde nuestros naturalistas han realizado gran parte de su investigación de campo. Selva de tierras bajas, altos pastizales de shola y reservas de tigres, con fauna que no se encuentra en ningún otro lugar."
+      },
+      "centralIndia": {
+        "name": "La India central",
+        "note": "Tierra de tigres: bosques secos, riberas, praderas y zonas de amortiguación ricas en aves."
+      },
+      "himalaya": {
+        "name": "El Himalaya",
+        "note": "Faisanes, aves de alta montaña, mamíferos forestales y vistas de las cumbres."
+      }
+    }
+  },
+  "habitats": {
+    "title": "Nuestro terreno, hábitat a hábitat",
+    "intro": "Los Ghats occidentales son Patrimonio Mundial de la UNESCO y más antiguos que el Himalaya. En el viaje «{trip}», el bosque cambia por completo de un día para otro. Estos son sus hábitats, en el orden en que se recorren.",
+    "items": {
+      "lowland": {
+        "title": "Bosque de tierras bajas",
+        "places": "Santuario de aves de Thattekad y río Periyar, Kerala"
+      },
+      "shola": {
+        "title": "Bosque de shola y pastizal",
+        "places": "Pampadum Shola y Eravikulam (Rajamalai)"
+      },
+      "rainShadow": {
+        "title": "Bosque de sombra orográfica",
+        "places": "Santuario de fauna de Chinnar, en las secas laderas orientales"
+      },
+      "fragments": {
+        "title": "Fragmentos de selva y plantaciones de té",
+        "places": "Reserva de tigres de Anamalai, Valparai, Nallamudi y Sholayar"
+      },
+      "nilgiris": {
+        "title": "Montes Nilgiri",
+        "places": "Doddabetta, Wenlock Downs y Jardín Botánico del Gobierno, Ooty"
+      },
+      "tigerCountry": {
+        "title": "Tierra de tigres",
+        "places": "Reserva de tigres de Bandipur, Karnataka"
+      }
+    },
+    "link": "Siga la ruta de 10 días, día a día"
+  },
+  "endemics": {
+    "title": "En ningún otro lugar",
+    "intro": "El macaco de cola de león, el tahr de los Nilgiri y estas aves viven solo en los Ghats occidentales. Las seis son especies objetivo del viaje «{trip}».",
+    "link": "Ver la galería de campo"
+  },
+  "howWeTravel": {
+    "title": "Cómo viajamos",
+    "body": "Viajar para ver fauna solo funciona si se respetan las normas de los parques, las comunidades locales, el comportamiento de los animales y los límites de cada hábitat. Nuestra parte consiste en planificar buenas rutas, plantear expectativas honestas y ayudarle a ver el bosque sin tratar a los animales como parte del decorado.",
+    "link": "Lo que hacemos y lo que no hacemos sobre el terreno"
+  }
+}

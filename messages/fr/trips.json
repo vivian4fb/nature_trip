@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Voyages et dates de départ",
+    "description": "{count, plural, one {# voyage nature en petit groupe, guidé par un naturaliste,} other {# voyages nature en petit groupe, guidés par des naturalistes,}} en Inde, des Ghats occidentaux à l’Himalaya : itinéraires et cartes."
+  },
+  "pageNav": {
+    "label": "Sur cette page"
+  },
+  "head": {
+    "title": "Des voyages guidés, <accent>des attentes réalistes</accent>",
+    "lede": "Des voyages nature en petit groupe, guidés par des naturalistes, dans les Ghats occidentaux, en Inde centrale et dans l’Himalaya. Chaque page de voyage présente un itinéraire jour par jour et une carte. Les dates de départ seront bientôt annoncées."
+  },
+  "nav": {
+    "title": "Voyages",
+    "where": "Où nous allons",
+    "trips": "Voyages et dates",
+    "private": "Voyages privés et excursions"
+  },
+  "where": {
+    "title": "Où se déroulent nos voyages",
+    "body": "L’itinéraire Endémiques des Ghats occidentaux part de la forêt de basse altitude de Thattekad, au Kerala, traverse le pays des sholas au-dessus de Munnar et d’Ooty, et s’achève au pays du tigre, à Bandipur, au Karnataka. Choisissez une région sur la carte pour ouvrir le voyage correspondant."
+  },
+  "list": {
+    "title": "Choisissez votre voyage",
+    "intro": "En petit groupe, à dates fixes. De nouvelles dates seront bientôt annoncées."
+  },
+  "card": {
+    "duration": "Durée",
+    "difficulty": "Niveau",
+    "season": "Saison",
+    "nextDepartures": "Prochains départs",
+    "comingSoon": "Dates à venir",
+    "cta": "Itinéraire, carte et dates"
+  },
+  "private": {
+    "title": "Voyages privés et excursions à la journée",
+    "intro": "Tous ces itinéraires peuvent être réalisés en privé, aux dates qui vous conviennent.",
+    "bestFor": "Idéal pour :",
+    "plan": "Préparer un voyage privé",
+    "whatsappMessage": "Bonjour Wildora, j’aimerais préparer un voyage privé ou une excursion à la journée. Nos dates, la taille du groupe et nos centres d’intérêt : ",
+    "enquiry": "Envoyer une demande",
+    "groups": "Vous organisez un voyage pour une école, une université ou un club ?",
+    "groupsLink": "Groupes sur mesure et écoles"
+  }
+}

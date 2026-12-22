@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Viagens e datas de partida",
+    "description": "{count, plural, one {# viagem de natureza em pequeno grupo, guiada por naturalistas,} other {# viagens de natureza em pequenos grupos, guiadas por naturalistas,}} na Índia, dos Gates Ocidentais aos Himalaias: itinerários e mapas dos percursos."
+  },
+  "pageNav": {
+    "label": "Nesta página"
+  },
+  "head": {
+    "title": "Viagens guiadas, <accent>expectativas honestas</accent>",
+    "lede": "Viagens de natureza em pequenos grupos, guiadas por naturalistas, nos Gates Ocidentais, na Índia Central e nos Himalaias. A página de cada viagem tem um itinerário dia a dia e um mapa. As datas de partida serão anunciadas em breve."
+  },
+  "nav": {
+    "title": "Viagens",
+    "where": "Para onde vamos",
+    "trips": "Viagens e datas",
+    "private": "Viagens privadas e saídas de um dia"
+  },
+  "where": {
+    "title": "Onde decorrem as viagens",
+    "body": "O percurso Endemismos dos Gates Ocidentais vai da floresta de baixa altitude de Thattekad, em Kerala, à terra de tigres de Bandipur, em Karnataka, passando pelas sholas acima de Munnar e Ooty. Selecione uma região no mapa para abrir a respetiva viagem."
+  },
+  "list": {
+    "title": "Escolha a sua viagem",
+    "intro": "Pequenos grupos em datas marcadas. Novas datas em breve."
+  },
+  "card": {
+    "duration": "Duração",
+    "difficulty": "Dificuldade",
+    "season": "Época",
+    "nextDepartures": "Próximas partidas",
+    "comingSoon": "Em breve",
+    "cta": "Itinerário, mapa e datas"
+  },
+  "private": {
+    "title": "Viagens privadas e saídas de um dia",
+    "intro": "Qualquer destes percursos pode ser feito em privado, nas datas que lhe convierem.",
+    "bestFor": "Ideal para:",
+    "plan": "Planear uma viagem privada",
+    "whatsappMessage": "Olá, Wildora. Gostaria de planear uma viagem privada ou uma saída de um dia. As nossas datas, número de pessoas e interesses são: ",
+    "enquiry": "Pedir informações",
+    "groups": "Está a planear para uma escola, universidade ou clube?",
+    "groupsLink": "Grupos à medida e escolas"
+  }
+}

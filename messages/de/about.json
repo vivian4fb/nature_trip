@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Indiens Wildnis",
+    "description": "Warum es Wildora gibt, wohin wir in Indien reisen und was die Westghats ausmacht: Regenwald, Shola-Grasland und Tiere, die nirgendwo sonst leben."
+  },
+  "hero": {
+    "title": "Ein Land, viele wilde Welten",
+    "lede": "Regenwald, Grasland in den Wolken, Tigerwald und Himalaya-Täler: Indien vereint all das innerhalb seiner Grenzen. In drei dieser Welten bieten wir Reisen an, und eine kennen wir am besten: die Westghats in Südindien.",
+    "caption": "Shola-Wald und Grasland, das Mosaik der Hochlagen in den südlichen Westghats.",
+    "imageAlt": "Eine Feldkursgruppe wandert im Gänsemarsch durch Shola-Grasland unterhalb bewaldeter Berge",
+    "photoNote": "Auf einem unserer Feldkurse, Januar 2012."
+  },
+  "origin": {
+    "title": "Warum es Wildora gibt",
+    "paragraphs": [
+      "Lange bevor Wildora einen Namen hatte, waren unsere Naturkundigen schon im Feld unterwegs: Sie erforschten Streifenhyänen im Tigerreservat Sanjay Dubri, erfassten Schmetterlinge in den Ostghats, untersuchten die Wälder und Feuchtgebiete der Westghats und lehrten Umweltwissenschaften am Bishop Heber College in Tiruchirappalli. Das Führen von Gästen kam später. Zuerst war die Feldarbeit.",
+      "Wir haben Wildora gegründet, um die Reisen anzubieten, die wir selbst gern machen würden: Routen, geplant von den Naturkundigen, die sie auch leiten, kleine Gruppen und an jeder Station genug Zeit, um zu beobachten, statt Listen abzuhaken."
+    ],
+    "link": "Unsere Naturkundigen kennenlernen"
+  },
+  "regions": {
+    "title": "Wohin wir reisen",
+    "lede": "Jede Region in der Jahreszeit, die zu ihrer Tierwelt passt.",
+    "items": {
+      "westernGhats": {
+        "name": "Die Westghats",
+        "note": "Unser Heimatrevier in Südindien, wo unsere Naturkundigen einen großen Teil ihrer Feldforschung betrieben haben. Tieflandregenwald, hoch gelegenes Shola-Grasland und Tigerreservate mit Tieren, die nirgendwo sonst vorkommen."
+      },
+      "centralIndia": {
+        "name": "Zentralindien",
+        "note": "Tigerland: Trockenwälder, Flussufer, Wiesen und vogelreiche Pufferzonen."
+      },
+      "himalaya": {
+        "name": "Der Himalaya",
+        "note": "Fasane, Vögel des Hochgebirges, Waldsäugetiere und Bergpanoramen."
+      }
+    }
+  },
+  "habitats": {
+    "title": "Unser Heimatrevier, Lebensraum für Lebensraum",
+    "intro": "Die Westghats sind UNESCO-Welterbe und älter als der Himalaya. Auf der Reise „{trip}“ ändert sich der Wald von einem Tag auf den anderen vollkommen. Hier sind die Lebensräume in der Reihenfolge, in der Sie sie kennenlernen.",
+    "items": {
+      "lowland": {
+        "title": "Tieflandwald",
+        "places": "Vogelschutzgebiet Thattekad und der Fluss Periyar, Kerala"
+      },
+      "shola": {
+        "title": "Shola-Wald und Grasland",
+        "places": "Pampadum Shola und Eravikulam (Rajamalai)"
+      },
+      "rainShadow": {
+        "title": "Wald im Regenschatten",
+        "places": "Wildschutzgebiet Chinnar an den trockenen Osthängen"
+      },
+      "fragments": {
+        "title": "Regenwaldfragmente und Teeplantagen",
+        "places": "Tigerreservat Anamalai, Valparai, Nallamudi und Sholayar"
+      },
+      "nilgiris": {
+        "title": "Nilgiri-Berge",
+        "places": "Doddabetta, Wenlock Downs und der Government Botanical Garden in Ooty"
+      },
+      "tigerCountry": {
+        "title": "Tigerland",
+        "places": "Tigerreservat Bandipur, Karnataka"
+      }
+    },
+    "link": "Der 10-Tage-Route Tag für Tag folgen"
+  },
+  "endemics": {
+    "title": "Nirgendwo sonst zu finden",
+    "intro": "Der Bartaffe, der Nilgiri-Tahr und diese Vögel leben ausschließlich in den Westghats. Alle sechs gehören zu den Zielarten der Reise „{trip}“.",
+    "link": "Feldgalerie ansehen"
+  },
+  "howWeTravel": {
+    "title": "Wie wir reisen",
+    "body": "Wildtierreisen funktionieren nur, wenn sie Parkregeln, die Menschen vor Ort, das Verhalten der Tiere und die Grenzen jedes Lebensraums achten. Unsere Aufgabe ist es, gute Routen zu planen, ehrlich zu sagen, was Sie erwarten können, und Ihnen den Wald zu zeigen, ohne Tiere zur Kulisse zu machen.",
+    "link": "Was wir im Feld tun und was nicht"
+  }
+}

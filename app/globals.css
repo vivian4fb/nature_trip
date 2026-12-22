@@ -334,6 +334,13 @@ button.photo-tile:active { transform: scale(0.98); }
 .wd-appear { transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
 @starting-style { .wd-appear { opacity: 0; transform: translateY(4px); } }
 
+/* Long compounds and species names in translations: hyphenate where the browser knows the language,
+   else break the word rather than spill out of a narrow card or column. */
+:where(h1, h2, h3, h4, dt, figcaption, .photo-tile__caption, .day-band__slot, li, main button) { overflow-wrap: break-word; }
+html:not(:lang(en)) :where(h1, h2, h3, h4, dt, figcaption, .photo-tile__caption, .day-band__slot) { hyphens: auto; hyphenate-limit-chars: 10 4 4; }
+html:not(:lang(en)) main :where(.grid > *, .trail__head, .trail__body) { min-width: 0; }
+html:not(:lang(en)) main :where(button span, .day-band__slot) { overflow-wrap: anywhere; }
+
 /* ── Navigation ────────────────────────────────────────────────────────────── */
 .brand-mark { width: 2.95rem; color: var(--wd-lime); flex: none; }
 .brand-name { font: 700 1.75rem/.95 var(--font-space), sans-serif; letter-spacing: -0.055em; }
@@ -373,6 +380,7 @@ button.photo-tile:active { transform: scale(0.98); }
 .nav-drop--end { left: auto; right: 0; transform: translateY(-4px) scale(0.97); transform-origin: top right; }
 .nav-drop--end[data-open] { transform: none; }
 /* A language not published yet: listed, but not a link. */
+.nav-drop__link--lang { display: flex; align-items: center; gap: 0.75rem; }
 .nav-drop__link--off { display: flex; justify-content: space-between; gap: 1.25rem; color: var(--wd-faint); pointer-events: none; }
 /* Phone menu: stays mounted so it can leave the way it came (down-and-in to open, quicker up-and-out
    to close); the burger and the cross swap with a small turn. */
@@ -385,7 +393,8 @@ button.photo-tile:active { transform: scale(0.98); }
 .menu-icon[data-open] .menu-icon__close { opacity: 1; transform: none; }
 /* Footer language switcher; renders only once a second language is published. */
 .lang-switch { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.8rem; }
-.lang-switch a { color: var(--wd-muted); transition: color 150ms ease; }
+.flag { width: 1.3125rem; height: 0.875rem; flex: none; border-radius: 2px; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.18); }
+.lang-switch a { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--wd-muted); transition: color 150ms ease; }
 .lang-switch a[aria-current] { color: var(--wd-ink); font-weight: 600; }
 @media (hover: hover) and (pointer: fine) { .lang-switch a:hover { color: var(--wd-ink); } }
 .mobile-menu__heading { margin-bottom: 0.35rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--wd-faint); }

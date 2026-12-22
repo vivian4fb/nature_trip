@@ -1,0 +1,18 @@
+{
+ "Travel medical insurance is essential": {
+  "title": "Podróżne ubezpieczenie medyczne jest konieczne",
+  "detail": "Każdy gość musi mieć kompleksowe podróżne ubezpieczenie medyczne na cały czas wyprawy, obejmujące leczenie, pobyt w szpitalu i ewakuację ratunkową z odległych terenów. Prosimy sprawdzić, czy polisa obejmuje aktywności przewidziane w programie, a jeśli to Państwa dotyczy, także osoby w Państwa wieku i choroby istniejące przed jej zawarciem."
+ },
+ "Tell us about any allergies": {
+  "title": "Prosimy poinformować nas o alergiach",
+  "detail": "Przy rezerwacji prosimy powiedzieć nam o każdej alergii: na pokarmy, użądlenia owadów lub leki. Informacje o alergiach pokarmowych przekazujemy każdej kuchni na trasie. Osoby, które noszą przy sobie autostrzykawkę z adrenaliną lub leki przeciwhistaminowe, prosimy o zabranie zapasu i pokazanie przewodnikowi, gdzie je przechowują."
+ },
+ "Declare medical conditions before you book": {
+  "title": "Schorzenia trzeba zgłosić przed rezerwacją",
+  "detail": "Przed rezerwacją prosimy powiedzieć nam o wszelkich schorzeniach, niepełnosprawności, ciąży lub ograniczeniach ruchowych oraz o regularnie przyjmowanych lekach. Poprosimy o wypełnienie krótkiego formularza zdrowotnego, aby ocenić, czy wyprawa jest odpowiednia, zaplanować tempo i właściwie zareagować w nagłym wypadku."
+ },
+ "Remote places, distant hospitals": {
+  "title": "Odległe miejsca, daleko do szpitala",
+  "detail": "Wiele naszych tras prowadzi przez odległe tereny. Do najbliższego szpitala może być kilka godzin drogi, a zasięg telefonii może być słaby lub żaden. Dlatego ubezpieczenie i rzetelna informacja o stanie zdrowia są tak ważne."
+ }
+}

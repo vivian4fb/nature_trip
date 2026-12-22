@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "Unsere Naturkundigen",
+    "description": "Lernen Sie die Naturkundigen kennen, die Wildora-Reisen leiten: aus Forschung und Lehre zu Vögeln, Schmetterlingen, Säugetieren und tropischen Ökosystemen."
+  },
+  "hero": {
+    "title": "Geführt von Menschen, die <accent>diese Wälder erforschen</accent>",
+    "lede": "Unsere Guides kommen aus Naturkunde, Forschung und Lehre und beschäftigen sich seit Jahren mit den Vögeln, Schmetterlingen, Säugetieren und Wäldern Indiens. Dieses Wissen aus dem Feld bringen sie auf ihren Reisen ein und gestalten dabei jeden Tag entspannt, praxisnah und angenehm."
+  },
+  "card": {
+    "portraitAlt": "Porträt: {name}",
+    "specialism": "Fachgebiet",
+    "experience": "Erfahrung"
+  },
+  "why": {
+    "title": "Warum naturkundliche Guides wichtig sind",
+    "items": [
+      {
+        "title": "Finden und bestimmen",
+        "body": "Sie helfen Ihnen, Tiere zu entdecken und nach Aussehen und Stimme zu bestimmen, und erklären ihre Lebensweise, vom Hornvogel über Ihnen bis zum Frosch am Bach."
+      },
+      {
+        "title": "Für alle verständlich",
+        "body": "Klare Erklärungen direkt im Feld, für Neulinge ebenso wie für erfahrene Naturkundige, und in einem Tempo, das Zeit zum Schauen und Lauschen lässt."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Fragen zu einer Art oder Route?",
+    "lede": "Schreiben Sie uns, was Sie gern sehen möchten und wann Sie reisen können. Wir sagen Ihnen ehrlich, was wahrscheinlich ist und welche Reise passt.",
+    "whatsappMessage": "Hallo Wildora, ich habe eine Frage an Ihr naturkundliches Team.",
+    "askWhatsApp": "Per WhatsApp fragen",
+    "trips": "Reisen & Termine ansehen"
+  }
+}

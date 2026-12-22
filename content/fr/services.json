@@ -1,0 +1,26 @@
+{
+  "guided-day-tours": {
+    "title": "Excursions guidées à la journée",
+    "tagline": "Oiseaux, safaris, sentiers et zones humides",
+    "description": "Accompagnement à la demi-journée ou à la journée pour les voyageurs déjà dans la région, avec des itinéraires adaptés à la saison, à la faune locale et à votre rythme.",
+    "forWho": "Voyageurs, clients des hôtels, familles"
+  },
+  "private-custom": {
+    "title": "Voyages privés et sur mesure",
+    "tagline": "Vos dates, votre rythme, votre niveau de confort",
+    "description": "Un itinéraire privé construit selon vos centres d’intérêt, votre forme physique, les espèces dont vous rêvez, l’hébergement que vous préférez et vos disponibilités.",
+    "forWho": "Couples, amis, voyageurs seuls"
+  },
+  "target-species": {
+    "title": "Itinéraires par espèces recherchées",
+    "tagline": "La faune avec un objectif précis",
+    "description": "Des itinéraires conçus autour des espèces que vous voulez chercher en priorité : endémiques des Ghats occidentaux, calaos, tigres, léopards, éléphants, grenouilles, papillons et bien d’autres. Nous visons les meilleures chances, jamais une garantie.",
+    "forWho": "Ornithologues amateurs, naturalistes, photographes"
+  },
+  "custom-groups": {
+    "title": "Programmes pour groupes sur mesure",
+    "tagline": "Conçus pour votre groupe",
+    "description": "Des programmes souples pour les groupes privés, clubs, entreprises, familles, écoles, universités et groupes de voyageurs étrangers.",
+    "forWho": "Groupes de 6 personnes ou plus"
+  }
+}

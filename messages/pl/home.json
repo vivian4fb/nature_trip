@@ -1,0 +1,181 @@
+{
+  "journeyCta": "Zobacz 10-dniową trasę",
+  "hero": {
+    "label": "Wyprawy z przyrodnikami",
+    "title": "Odkryj <accent>dzikie Indie.</accent>",
+    "lede": "Lasy deszczowe, górskie murawy i kraina tygrysów w Ghatach Zachodnich: w małych grupach, z miejscowymi przyrodnikami.",
+    "tripsCta": "Zobacz wyprawy",
+    "routeCta": "Trasa 10-dniowa",
+    "photos": {
+      "tiger-cub-resting": "Młody tygrys bengalski leży na leśnym podłożu i patrzy prosto w obiektyw",
+      "white-throated-kingfisher": "Łowiec krasnodzioby o jaskrawoniebieskich skrzydłach siedzi na pniaku",
+      "asian-elephant": "Słoń indyjski na nasłonecznionej leśnej ścieżce",
+      "indian-leopard": "Lampart indyjski odpoczywa na gałęzi drzewa"
+    }
+  },
+  "stats": {
+    "label": "Wildora w liczbach",
+    "years": {
+      "label": "Lata pracy w terenie",
+      "note": "Badania ptaków, motyli, ssaków i lasów tropikalnych, w dużej części w Ghatach."
+    },
+    "species": {
+      "label": "Odnotowane gatunki",
+      "note": "Ptaki, motyle, ssaki, gady i żaby."
+    },
+    "groupSize": {
+      "label": "Maks. wielkość grupy",
+      "note": "Każdy ma czas popatrzeć przez lunetę, a tempo dopasowujemy do grupy."
+    }
+  },
+  "species": {
+    "title": "Kto mieszka w tych górach",
+    "lede": "Wiele z tych gatunków żyje wyłącznie w Ghatach Zachodnich. Po wybraniu zdjęcia wyświetlą się notatki terenowe.",
+    "all": "Wszystkie gatunki i zdjęcia z terenu",
+    "items": {
+      "nilgiri-tahr": {
+        "name": "Nilgiritar",
+        "where": "Eravikulam, „Endemity”, dzień 4"
+      },
+      "malabar-trogon": {
+        "name": "Sędzioł malabarski",
+        "where": "Thattekad, „Endemity”, dzień 1"
+      },
+      "malabar-pit-viper": {
+        "name": "Trwożnica malabarska",
+        "where": "Monsunowe noce w lesie deszczowym"
+      },
+      "nilgiri-flycatcher": {
+        "name": "Modrówka turkusowa",
+        "where": "Eravikulam i Ooty, „Endemity”, dni 4 i 8"
+      },
+      "indian-giant-squirrel": {
+        "name": "Wiewióra dekańska",
+        "where": "Góry Anamalai, „Endemity”, dzień 6"
+      },
+      "large-scaled-pit-viper": {
+        "name": "Trwożnica wielkołuska",
+        "where": "Monsunowe noce w lesie deszczowym"
+      },
+      "malabar-parakeet": {
+        "name": "Aleksandretta seledynowa",
+        "where": "Trasa „Endemity”"
+      },
+      "golden-backed-frog": {
+        "name": "Żaba złotogrzbieta",
+        "where": "Monsunowe noce w lesie deszczowym"
+      }
+    }
+  },
+  "speciesIndex": {
+    "filterLabel": "Filtruj gatunki",
+    "endemic": "Endemit",
+    "groups": {
+      "all": "Wszystkie",
+      "birds": "Ptaki",
+      "mammals": "Ssaki",
+      "reptilesFrogs": "Gady i żaby"
+    }
+  },
+  "guides": {
+    "title": "Państwa przewodnicy",
+    "lede": "Dziesiątki lat badań terenowych w Ghatach Zachodnich i wiedza, którą dzielimy się na leśnej ścieżce, w Państwa tempie.",
+    "cta": "Poznaj przyrodników"
+  },
+  "field": {
+    "title": "Na długo przed Wildorą",
+    "lede": "Od lat prowadzimy grupy po tych lasach. Wraz z Heber Au Sable Institute of Environmental Studies przy Bishop Heber College organizowaliśmy kursy terenowe dla studentów ze Stanów Zjednoczonych i Wielkiej Brytanii; prowadzony przez instytut kurs Ecology of Indian Tropics odbywa się od 1995 roku. Te zdjęcia pochodzą z naszych kursów z lat 2010 i 2012.",
+    "link": "Kursy terenowe dla szkół i uczelni",
+    "photos": {
+      "roadside-birding": {
+        "alt": "Grupa z kursu terenowego obserwuje ptaki przy drodze pod wysokimi drzewami; obok luneta na statywie",
+        "caption": "Obserwacja ptaków przy drodze o świcie, styczeń 2012"
+      },
+      "forest-notes": {
+        "alt": "Studenci na leśnej drodze zapisują notatki terenowe wokół prowadzącego",
+        "caption": "Notatki terenowe na leśnej drodze, styczeń 2010"
+      },
+      "mangrove-boat": {
+        "alt": "Łódź ze studentami, odpychana żerdzią, płynie przez namorzyny",
+        "caption": "Łodzią przez namorzyny, styczeń 2012"
+      },
+      "lake-birding": {
+        "alt": "Przyrodnik wypatruje ptaków na jeziorze przez lornetkę, a studenci robią notatki obok lunety",
+        "caption": "Obserwacja ptaków nad jeziorem, styczeń 2012"
+      },
+      "shared-lunch": {
+        "alt": "Studenci i przyrodnicy jedzą przy długim stole południowoindyjski obiad",
+        "caption": "Obiad w trasie, styczeń 2012"
+      }
+    }
+  },
+  "trips": {
+    "title": "Wybierz wyprawę",
+    "lede": "Małe grupy w stałych terminach albo te same trasy prywatnie, w terminie wybranym przez Państwa.",
+    "days": "{count, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
+    "nextDepartures": "Najbliższe wyjazdy",
+    "comingSoon": "Wkrótce",
+    "difficulty": {
+      "Easy": "Łatwa",
+      "Moderate": "Umiarkowana",
+      "Challenging": "Wymagająca"
+    },
+    "all": "Wszystkie wyprawy i terminy"
+  },
+  "seasons": {
+    "title": "Kiedy jechać",
+    "lede": "Każda wyprawa ma swój sezon. Kalendarz ustalają zamknięcia parków i monsun, nie my.",
+    "caption": "Miesiące, w których odbywają się poszczególne wyprawy",
+    "trip": "Wyprawa",
+    "monthInitials": [
+      "S",
+      "L",
+      "M",
+      "K",
+      "M",
+      "C",
+      "L",
+      "S",
+      "W",
+      "P",
+      "L",
+      "G"
+    ],
+    "months": [
+      "Styczeń",
+      "Luty",
+      "Marzec",
+      "Kwiecień",
+      "Maj",
+      "Czerwiec",
+      "Lipiec",
+      "Sierpień",
+      "Wrzesień",
+      "Październik",
+      "Listopad",
+      "Grudzień"
+    ],
+    "runs": "{month}: są wyjazdy",
+    "noDepartures": "{month}: brak wyjazdów",
+    "cta": "Dlaczego te miesiące",
+    "shortTitles": {
+      "western-ghats-endemics": "Endemity Ghatów Zachodnich",
+      "monsoon-rainforest-nights": "Monsunowe noce w lesie deszczowym",
+      "central-india-big-cats": "Wielkie koty Indii Środkowych",
+      "himalaya-birds-mountain-wildlife": "Ptaki Himalajów"
+    }
+  },
+  "contact": {
+    "title": "Co chcieliby Państwo zobaczyć?",
+    "lede": "Przyrodnik odpowie osobiście: poda terminy, zaproponuje trasę i uczciwie napisze, co mają Państwo szansę spotkać.",
+    "plan": "Zaplanuj wyprawę",
+    "whatsappMessage": "Dzień dobry! Prosimy o pomoc w zaplanowaniu wyprawy przyrodniczej z Wildorą.",
+    "whatsapp": "Napisz na WhatsApp"
+  },
+  "reviews": {
+    "title": "Co mówią nasi goście",
+    "lede": "Opinie z uniwersyteckich kursów terenowych, które nasz zespół prowadził w południowych Indiach, zanim powstała Wildora.",
+    "preview": "Podgląd roboczy: to przykłady układu, a nie prawdziwe opinie. Na działającej stronie ta sekcja pozostaje ukryta, dopóki w lib/data.ts nie pojawią się prawdziwe opinie gości.",
+    "rated": "Ocena: {rating} na 5"
+  }
+}

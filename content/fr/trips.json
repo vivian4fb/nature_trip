@@ -1,0 +1,348 @@
+{
+  "central-india-big-cats": {
+    "title": "Grands félins d’Inde centrale et safari en forêt",
+    "description": "Des vacances naturalistes au pays du tigre, entre forêts sèches, bords de rivière, clairières herbeuses et zones tampons riches en oiseaux.",
+    "duration": "7 jours / 6 nuits",
+    "season": "D’octobre à mai",
+    "seasonNote": "Les zones centrales des réserves de tigres ferment pour la mousson du 1er juillet au 30 septembre, et certaines réserves dès la mi-juin. Nous nous arrêtons fin mai, quand les températures maximales en Inde centrale peuvent dépasser 40 °C en journée.",
+    "groupSize": "10 participants maximum",
+    "price": "Prix sur demande",
+    "startPoint": "Confirmé à la réservation",
+    "endPoint": "Confirmé à la réservation",
+    "targetSpecies": "Tigres, léopards, dholes, chouettes et hiboux, rapaces",
+    "region": "Forêts de l’Inde centrale",
+    "highlights": [
+      "Safaris en jeep dans les meilleurs habitats du tigre et du léopard",
+      "Observation des oiseaux et promenades nature dans le parc du lodge et les forêts de la zone tampon",
+      "Observation des oiseaux en soirée dans le parc du lodge, hors de la réserve, pour les chouettes, les hiboux, les engoulevents et les sons de la forêt (le tourisme nocturne n’est pas autorisé dans les réserves de tigres)",
+      "Lodges confortables, cuisine locale et temps libre entre les sorties",
+      "Observation éthique avec des guides qui connaissent le comportement des animaux et les règles des parcs"
+    ],
+    "sceneryHighlights": [
+      "Mosaïques de forêt sèche, de clairières et de prairies",
+      "Bords de rivière et points d’eau",
+      "Lisières de forêt rocheuses",
+      "Promenades facultatives au village et au bord de la rivière le jour 4, plus tranquille"
+    ],
+    "itinerary": [
+      {
+        "title": "Arrivée au pays du tigre",
+        "description": "Arrivée, installation au lodge, rencontre avec votre naturaliste et courte promenade ornithologique à proximité."
+      },
+      {
+        "title": "Premières sorties en safari",
+        "description": "Safaris en jeep le matin et l’après-midi, consacrés aux empreintes, aux cris, aux indices de présence et à l’observation patiente des grands félins."
+      },
+      {
+        "title": "Oiseaux, clairières et points d’eau",
+        "description": "Exploration de différentes zones de safari, avec du temps pour les rapaces, les oiseaux forestiers, les cervidés, les sangliers et d’éventuels passages de prédateurs près de l’eau."
+      },
+      {
+        "title": "Journée nature tranquille",
+        "description": "Une journée plus légère, avec, entre les safaris, des sorties ornithologiques facultatives au village, à la rivière ou dans le parc du lodge."
+      },
+      {
+        "title": "Léopards et lisières",
+        "description": "Recherche des léopards, des ours lippus, des chouettes et hiboux et des petits mammifères dans les zones rocheuses, la forêt sèche et les mosaïques de prairies."
+      },
+      {
+        "title": "Dernière journée complète de safari",
+        "description": "Cette dernière journée complète permet de retourner dans les habitats les plus productifs et d’affiner la liste d’espèces du groupe."
+      },
+      {
+        "title": "Bilan au petit-déjeuner et départ",
+        "description": "Retour sur les observations, les photos et les notes d’itinéraire, puis départ après le petit-déjeuner."
+      }
+    ],
+    "included": [
+      "Hébergement en lodge",
+      "Tous les repas, avec des options adaptées aux végétariens",
+      "Guide naturaliste expert pendant tout le voyage",
+      "Coordination des véhicules de safari lorsqu’elle est prévue au programme",
+      "Transport pendant le voyage",
+      "Conseils sur l’entrée des parcs et les autorisations"
+    ],
+    "toBring": [
+      "Vêtements confortables de couleurs neutres",
+      "Veste légère pour les sorties du petit matin",
+      "Chapeau, lunettes de soleil et crème solaire",
+      "Médicaments personnels",
+      "Jumelles si vous en avez",
+      "Appareil photo ou téléphone pour les photos"
+    ],
+    "learningOutcomes": [
+      "Profiter d’une observation éthique des grands félins dans des habitats forestiers variés",
+      "Comprendre les empreintes, les cris d’alarme et les techniques de terrain du safari",
+      "Repartir avec votre liste d’espèces personnelle et des notes d’itinéraire",
+      "Équilibrer l’intensité des safaris avec le repos, la table et un voyage confortable",
+      "Voir l’Inde au-delà d’un seul habitat ou d’une seule espèce"
+    ],
+    "suitableFor": [
+      "Visiteurs étrangers",
+      "Familles",
+      "Premiers safaris",
+      "Photographes",
+      "Passionnés de faune sauvage"
+    ]
+  },
+  "monsoon-rainforest-nights": {
+    "title": "Nuits de mousson en forêt tropicale et espèces endémiques",
+    "description": "Une découverte guidée de la forêt tropicale humide, à la recherche de grenouilles, de reptiles, d’oiseaux endémiques et de papillons, avec cascades, pays des épices et nuits en forêt.",
+    "duration": "5 jours / 4 nuits",
+    "season": "De juin à septembre (mousson)",
+    "seasonNote": "Il a lieu pendant la mousson du sud-ouest, quand les grenouilles et les reptiles sont le plus actifs et la forêt la plus verte.",
+    "groupSize": "12 participants maximum",
+    "price": "Prix sur demande",
+    "startPoint": "Confirmé à la réservation",
+    "endPoint": "Confirmé à la réservation",
+    "targetSpecies": "Grenouilles, geckos, vipères à fossettes, calaos, papillons forestiers",
+    "region": "Forêts tropicales humides de l’Inde",
+    "highlights": [
+      "Marches nocturnes guidées sur des domaines privés et des terrains d’hébergements chez l’habitant, hors des aires protégées, à la recherche de grenouilles, geckos, serpents, chouettes, hiboux et papillons de nuit, et à l’écoute de la forêt tropicale",
+      "Visites de ruisseaux et de lisières au plus fort de l’activité des amphibiens",
+      "Arrêts à une cascade, à un point de vue et dans des plantations, notamment d’épices, entre les sorties naturalistes",
+      "Observation sûre des serpents, à distance respectueuse",
+      "Conseils photo pour la mousson : faible lumière, pluie et sujets macro"
+    ],
+    "sceneryHighlights": [
+      "Visite d’une cascade ou d’un point de vue le jour 3",
+      "Pays des épices et arrêts dans des plantations",
+      "Ruisseaux de la forêt tropicale et lisières sous la mousson"
+    ],
+    "itinerary": [
+      {
+        "title": "Arrivée et premiers pas en forêt tropicale",
+        "description": "Arrivée, installation, rencontre avec votre guide et courte promenade en soirée si la météo le permet."
+      },
+      {
+        "title": "Ruisseaux de la forêt à la nuit tombée",
+        "description": "Matinée plus calme, exploration des lisières après le déjeuner, puis marche nocturne guidée le long de ruisseaux riches en grenouilles, sur un terrain privé hors de l’aire protégée."
+      },
+      {
+        "title": "Reptiles, cascades et points de vue",
+        "description": "Recherche de lézards et d’oiseaux forestiers en journée, puis visite d’une cascade ou d’un point de vue et nouvelle sortie nocturne facultative."
+      },
+      {
+        "title": "Priorité aux espèces endémiques",
+        "description": "Recherche des grenouilles, oiseaux, papillons et reptiles propres à la région, puis bilan détendu de la liste d’espèces en soirée."
+      },
+      {
+        "title": "Bilan au petit-déjeuner et départ",
+        "description": "Retour sur les observations et les meilleures photos au petit-déjeuner, puis départ après le déjeuner."
+      }
+    ],
+    "included": [
+      "Hébergement",
+      "Tous les repas",
+      "Guide naturaliste expert",
+      "Lampes et ouvrages de terrain à partager",
+      "Transport pendant le voyage",
+      "Autorisations et coordination locale"
+    ],
+    "toBring": [
+      "Chaussures montantes solides et imperméables",
+      "Vêtements de pluie fiables",
+      "Lampe frontale",
+      "Pantalons longs et chemises à manches longues",
+      "Répulsif contre les insectes",
+      "Sac étanche pour les appareils électroniques"
+    ],
+    "learningOutcomes": [
+      "Vivre la forêt tropicale humide au moment où elle est la plus vivante",
+      "Observer grenouilles, reptiles, oiseaux et insectes en sécurité, avec un guide spécialisé",
+      "Constituer votre propre liste d’espèces et de sujets photo de la mousson",
+      "Comprendre la forêt tropicale en la parcourant, en l’écoutant et en l’observant à la nuit tombée",
+      "Équilibrer l’aventure des marches nocturnes et un repos suffisant entre les sorties"
+    ],
+    "suitableFor": [
+      "Passionnés de faune sauvage",
+      "Voyageurs en quête d’aventure",
+      "Photographes",
+      "Naturalistes confirmés",
+      "Petits groupes privés"
+    ]
+  },
+  "himalaya-birds-mountain-wildlife": {
+    "title": "Oiseaux de l’Himalaya et faune de montagne",
+    "description": "Une escapade nature dans les paysages de l’Himalaya : faisans, oiseaux de haute altitude, mammifères forestiers, villages et panoramas de montagne.",
+    "duration": "6 jours / 5 nuits",
+    "season": "De mars à mai et d’octobre à novembre",
+    "groupSize": "10 participants maximum",
+    "price": "Prix sur demande",
+    "startPoint": "Confirmé à la réservation",
+    "endPoint": "Confirmé à la réservation",
+    "targetSpecies": "Faisans, garrulaxes, pics, cervidés, martres",
+    "region": "Himalaya indien",
+    "highlights": [
+      "Recherche à l’aube des oiseaux typiques de l’Himalaya, dans les forêts de chênes, de pins et de rhododendrons",
+      "Sentiers de village pittoresques, points de vue et arrêts photo en montagne",
+      "Rythme de marche souple, avec des repas chauds et des pauses prévus",
+      "Recherche de mammifères, de rapaces, de pics et de rondes d’oiseaux de plusieurs espèces",
+      "Extensions plus longues ou à plus haute altitude envisageables sur demande"
+    ],
+    "sceneryHighlights": [
+      "Panoramas de montagne et points de vue",
+      "Un bel itinéraire de crête le jour 3, avec des arrêts au village et pour le thé",
+      "Forêts de chênes, de pins et de rhododendrons",
+      "Sentiers et paysages de village",
+      "Un étage forestier plus élevé le jour 5, si les conditions le permettent"
+    ],
+    "itinerary": [
+      {
+        "title": "Arrivée dans les contreforts",
+        "description": "Arrivée, installation et courte marche d’acclimatation à la recherche des oiseaux de montagne communs."
+      },
+      {
+        "title": "Oiseaux de la forêt de chênes",
+        "description": "Marche matinale en forêt de chênes et en forêt mixte, avec du temps pour les pics, les garrulaxes, les gobemouches et les rapaces."
+      },
+      {
+        "title": "Sentiers de crête et points de vue",
+        "description": "Parcours d’un bel itinéraire de crête, avec des arrêts pour les oiseaux, les paysages, le thé et la vie des villages."
+      },
+      {
+        "title": "À la recherche des faisans et des mammifères",
+        "description": "Recherche des oiseaux forestiers discrets et des mammifères aux heures les plus actives, puis après-midi plus calme pour se reposer ou photographier."
+      },
+      {
+        "title": "Journée en forêt d’altitude",
+        "description": "Visite d’un étage forestier plus élevé si les conditions le permettent, consacrée aux rondes d’oiseaux, aux rapaces et à la flore de montagne."
+      },
+      {
+        "title": "Dernière marche et départ",
+        "description": "Courte marche matinale, bilan de la liste d’espèces et départ après le petit-déjeuner."
+      }
+    ],
+    "included": [
+      "Hébergement en lodge de montagne ou en maison d’hôtes",
+      "Repas",
+      "Guide expert des oiseaux et de la faune",
+      "Guides d’identification",
+      "Transport pendant le voyage",
+      "Coordination des accès locaux"
+    ],
+    "toBring": [
+      "Chaussures de marche confortables",
+      "Vêtements chauds",
+      "Chapeau et crème solaire",
+      "Jumelles",
+      "Appareil photo ou téléphone",
+      "Gourde"
+    ],
+    "learningOutcomes": [
+      "Profiter des oiseaux et des mammifères de l’Himalaya à un rythme de voyage confortable",
+      "Reconnaître les principaux habitats de montagne et les rythmes saisonniers de la faune",
+      "Progresser dans l’observation des oiseaux et de la faune en milieu forestier",
+      "Découvrir la culture et les paysages locaux en même temps que la faune",
+      "Rapporter chez vous une liste d’espèces personnelle et des conseils d’observation pratiques"
+    ],
+    "suitableFor": [
+      "Ornithologues amateurs",
+      "Amoureux de la nature",
+      "Couples et amis",
+      "Photographes",
+      "Adeptes du voyage lent"
+    ]
+  },
+  "western-ghats-endemics": {
+    "title": "Expédition Endémiques des Ghats occidentaux",
+    "description": "Un voyage de 10 jours à travers les Ghats occidentaux, inscrits au patrimoine mondial de l’UNESCO — sanctuaires d’oiseaux en forêt tropicale, prairies à sholas et pays du tigre —, consacré aux espèces que l’on ne trouve nulle part ailleurs sur Terre.",
+    "duration": "10 jours / 9 nuits",
+    "season": "D’octobre à janvier (après la mousson)",
+    "seasonNote": "Nous ne proposons pas ce voyage en février et mars : le parc national d’Eravikulam (jour 4) ferme chaque année pendant la saison des naissances du tahr des Nilgiri, en général du 1er février au 31 mars. D’octobre à décembre, la mousson du nord-est peut apporter des averses.",
+    "groupSize": "10 participants maximum",
+    "price": "Prix sur demande",
+    "startPoint": "Sanctuaire d’oiseaux de Thattekad, Kerala. Aéroport le plus proche : Kochi (COK), à environ 40–50 km par la route.",
+    "endPoint": "Réserve de tigres de Bandipur, Karnataka. Villes d’accès les plus proches : Mysuru (environ 80 km par la route) et Bengaluru (BLR).",
+    "targetSpecies": "Macaque à queue de lion, tahr des Nilgiri, calao gris, podarge de Ceylan",
+    "region": "Ghats occidentaux (Kerala, Tamil Nadu et Karnataka)",
+    "highlights": [
+      "Explorer un site du patrimoine mondial de l’UNESCO, l’un des huit plus importants « points chauds » de la biodiversité mondiale, riche en plantes et en animaux que l’on ne trouve nulle part ailleurs sur Terre",
+      "Rechercher plus de 20 oiseaux endémiques possibles, dont le calao gris, le podarge de Ceylan, le garrulaxe des Nilgiri et les sholakilis",
+      "Chercher des mammifères endémiques : macaque à queue de lion, tahr des Nilgiri, langur des Nilgiri et écureuil géant de l’Inde",
+      "Marcher dans les mosaïques de sholas et de prairies, les forêts de montagne et la forêt tropicale humide de basse altitude, à travers le Kerala, le Tamil Nadu et le Karnataka",
+      "Terminer dans la réserve de tigres de Bandipur, avec une chance de voir le tigre du Bengale, l’éléphant d’Asie, le léopard et le dhole"
+    ],
+    "sceneryHighlights": [
+      "La rivière Periyar à Thattekad (jour 1)",
+      "Forêt de shola et prairie à Pampadum Shola et dans la région de Vattavada (jour 3)",
+      "Rajamalai, dans le parc national d’Eravikulam (jour 4)",
+      "Forêt en zone d’ombre pluviométrique à Chinnar (jour 5)",
+      "Fragments de forêt tropicale et lisières des plantations de thé autour de Valparai, Nallamudi et Sholayar (jours 6–7)",
+      "Doddabetta, Wenlock Downs et le jardin botanique (Government Botanical Garden) à Ooty (jour 8)",
+      "Forêt sèche décidue dans la réserve de tigres de Bandipur (jour 9)"
+    ],
+    "itinerary": [
+      {
+        "title": "Arrivée au sanctuaire d’oiseaux de Thattekad (Kerala)",
+        "description": "Visite du centre d’interprétation Salim Ali (Salim Ali Bird Interpretation Centre), du sanctuaire d’oiseaux de Thattekad et de la rivière Periyar. Espèces recherchées : calao gris, podarge de Ceylan, trogon de Malabar, témia à ventre blanc et cratérope roussâtre. Nuit à Thattekad."
+      },
+      {
+        "title": "Sanctuaire d’oiseaux de Thattekad",
+        "description": "Une journée entière consacrée aux oiseaux endémiques des Ghats occidentaux, dans l’une des plus riches forêts de basse altitude du sud de l’Inde. Papillon à chercher : Idea malabarica, un grand planeur pâle des forêts. Nuit à Thattekad."
+      },
+      {
+        "title": "Parc national de Pampadum Shola",
+        "description": "Exploration du parc national de Pampadum Shola et de la région de Vattavada, à la recherche du pipit des Nilgiri, du pigeon d’Elphinstone, d’orchidées endémiques, de rhododendrons — et, avec de la chance, de l’insaisissable martre de l’Inde du Sud. Nuit à Munnar."
+      },
+      {
+        "title": "Parc national d’Eravikulam",
+        "description": "Visite de Rajamalai et du centre d’interprétation, au cœur du territoire du tahr des Nilgiri. À guetter aussi : pipit des Nilgiri, gobemouche orange et noir et gobemouche des Nilgiri. Papillon à chercher : le nacré des Palni, que l’on ne trouve que dans ces montagnes du sud. Nuit à Munnar."
+      },
+      {
+        "title": "Sanctuaire de faune de Chinnar",
+        "description": "Passage dans les forêts en zone d’ombre pluviométrique de Chinnar, à la recherche de l’écureuil géant gris, de la tortue étoilée d’Inde, du crocodile des marais et de l’écureuil volant géant de l’Inde. Papillon à chercher : le minuscule azuré de l’héliotrope, l’un des plus petits de l’Inde. Nuit à Chinnar."
+      },
+      {
+        "title": "Réserve de tigres d’Anamalai (Top Slip – Valparai)",
+        "description": "Route par Top Slip et la limite de Parambikulam, puis jusqu’à Valparai. Espèces recherchées : macaque à queue de lion, langur des Nilgiri, écureuil géant de l’Inde et calao bicorne. Nuit à Valparai."
+      },
+      {
+        "title": "Forêts tropicales de Valparai",
+        "description": "Exploration de Nallamudi, de Sholayar et des lisières des plantations de thé, où des fragments de forêt tropicale abritent le macaque à queue de lion et le langur des Nilgiri, aux côtés de l’éléphant d’Asie et du gaur. Nuit à Valparai."
+      },
+      {
+        "title": "Réserve de biosphère des Nilgiri (Ooty)",
+        "description": "Visite du jardin botanique (Government Botanical Garden), de Doddabetta et de Wenlock Downs, à la recherche du garrulaxe des Nilgiri, du gobemouche des Nilgiri et de la végétation typique des sholas. Nuit à Ooty."
+      },
+      {
+        "title": "Réserve de tigres de Bandipur (Karnataka)",
+        "description": "Un final dans le parc national de Bandipur et son centre d’interprétation. Chances de voir le tigre du Bengale, l’éléphant d’Asie, le léopard, le dhole, le gaur, le sambar et l’aigle huppé. Nuit à Bandipur."
+      },
+      {
+        "title": "Départ",
+        "description": "Départ de Bandipur vers Mysuru (environ 80 km par la route) ou Bengaluru (BLR)."
+      }
+    ],
+    "included": [
+      "Hébergement pendant tout le voyage (lodges et maisons d’hôtes)",
+      "Repas",
+      "Guide naturaliste expert",
+      "Droits d’entrée des parcs et coordination des accès",
+      "Transport pendant le voyage",
+      "Guides d’identification et listes d’espèces"
+    ],
+    "toBring": [
+      "Chaussures de marche confortables",
+      "Vêtements chauds pour les matinées en altitude",
+      "Protection contre la pluie",
+      "Jumelles",
+      "Appareil photo ou téléphone",
+      "Gourde"
+    ],
+    "learningOutcomes": [
+      "Comprendre pourquoi les Ghats occidentaux abritent un endémisme aussi extraordinaire",
+      "Identifier sur le terrain les principaux oiseaux, mammifères et plantes endémiques",
+      "Reconnaître les habitats de shola et de prairie, de montagne et de forêt tropicale humide de basse altitude",
+      "Découvrir comment la mousson du sud-ouest façonne ces écosystèmes",
+      "Rapporter chez vous une liste d’espèces personnelle d’un « point chaud » mondial de la biodiversité"
+    ],
+    "suitableFor": [
+      "Ornithologues amateurs",
+      "Observateurs de mammifères",
+      "Photographes",
+      "Amoureux de la nature",
+      "Passionnés d’espèces endémiques"
+    ]
+  }
+}

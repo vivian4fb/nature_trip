@@ -1,0 +1,348 @@
+{
+ "central-india-big-cats": {
+  "title": "Wielkie koty Indii Środkowych i leśne safari",
+  "description": "Wakacje wśród przyrody w krainie tygrysów: suche lasy, brzegi rzek, łąki i strefy buforowe pełne ptaków.",
+  "duration": "7 dni / 6 nocy",
+  "season": "Od października do maja",
+  "seasonNote": "Strefy rdzeniowe rezerwatów tygrysów są zamknięte na czas monsunu od 1 lipca do 30 września, a część rezerwatów zamyka się już w połowie czerwca. Kończymy sezon z końcem maja, gdy temperatura w ciągu dnia może w Indiach Środkowych przekraczać 40 °C.",
+  "groupSize": "Maks. 10 osób",
+  "price": "Cena na zapytanie",
+  "startPoint": "Potwierdzane przy rezerwacji",
+  "endPoint": "Potwierdzane przy rezerwacji",
+  "targetSpecies": "Tygrysy, lamparty, cyjony, sowy, ptaki drapieżne",
+  "region": "Lasy Indii Środkowych",
+  "highlights": [
+   "Safari jeepem w najlepszych siedliskach tygrysów i lampartów",
+   "Obserwacja ptaków i spacery przyrodnicze na terenie ośrodka i w lasach strefy buforowej",
+   "Wieczorne wypatrywanie ptaków na terenie ośrodka, poza rezerwatem: sowy, lelki i odgłosy lasu (nocna turystyka w rezerwatach tygrysów jest niedozwolona)",
+   "Wygodne ośrodki, lokalna kuchnia i spokojny odpoczynek między przejazdami",
+   "Etyczna obserwacja z przewodnikami, którzy znają zachowanie zwierząt i przepisy parków"
+  ],
+  "sceneryHighlights": [
+   "Suchy las, otwarte łąki i mozaika terenów trawiastych",
+   "Brzegi rzek i wodopoje",
+   "Skaliste skraje lasu",
+   "Opcjonalne spacery po wsi i nad rzeką w spokojniejszym dniu 4"
+  ],
+  "itinerary": [
+   {
+    "title": "Przyjazd do krainy tygrysów",
+    "description": "Przyjazd, zakwaterowanie w ośrodku, spotkanie z przyrodnikiem i krótki spacer w okolicy z obserwacją ptaków."
+   },
+   {
+    "title": "Pierwsze przejazdy safari",
+    "description": "Poranne i popołudniowe safari jeepem: tropy, głosy, ślady obecności zwierząt i cierpliwe wypatrywanie wielkich kotów."
+   },
+   {
+    "title": "Ptaki, łąki i wodopoje",
+    "description": "Poznajemy inne strefy safari, z czasem na ptaki drapieżne, ptaki leśne, jelenie i dziki, a w pobliżu wody także na wypatrywanie ewentualnych ruchów drapieżników."
+   },
+   {
+    "title": "Spokojny dzień z przyrodą",
+    "description": "Lżejszy dzień: między przejazdami safari opcjonalna obserwacja ptaków we wsi, nad rzeką lub na terenie ośrodka."
+   },
+   {
+    "title": "Lamparty i skraje lasu",
+    "description": "Na skalistych skrajach, w suchym lesie i mozaice terenów trawiastych szukamy lampartów, wargaczy leniwych, sów i mniejszych ssaków."
+   },
+   {
+    "title": "Ostatni pełny dzień safari",
+    "description": "Ostatni pełny dzień wykorzystujemy, by wrócić do najbardziej obiecujących siedlisk i dopracować listę gatunków grupy."
+   },
+   {
+    "title": "Podsumowanie przy śniadaniu i wyjazd",
+    "description": "Przegląd obserwacji, zdjęć i notatek z trasy, a po śniadaniu wyjazd."
+   }
+  ],
+  "included": [
+   "Noclegi w ośrodku przyrodniczym",
+   "Wszystkie posiłki, z opcjami wegetariańskimi",
+   "Doświadczony przyrodnik jako przewodnik przez cały czas",
+   "Organizacja pojazdów safari, jeśli przewiduje to plan",
+   "Transport podczas wyprawy",
+   "Pomoc w sprawie wstępu do parków i zezwoleń"
+  ],
+  "toBring": [
+   "Wygodna odzież w stonowanych kolorach",
+   "Lekka kurtka na wczesne poranne przejazdy",
+   "Nakrycie głowy, okulary przeciwsłoneczne i krem z filtrem",
+   "Własne leki",
+   "Lornetka, jeśli ją Państwo mają",
+   "Aparat lub telefon do zdjęć"
+  ],
+  "learningOutcomes": [
+   "Etyczna obserwacja wielkich kotów w różnych siedliskach leśnych",
+   "Znajomość tropów, głosów alarmowych i sztuki obserwacji na safari",
+   "Własna lista zaobserwowanych gatunków i notatki z trasy",
+   "Równowaga między intensywnym safari a odpoczynkiem, dobrym jedzeniem i wygodną podróżą",
+   "Obraz Indii szerszy niż jedno siedlisko czy jeden gatunek"
+  ],
+  "suitableFor": [
+   "Goście z zagranicy",
+   "Rodziny",
+   "Osoby jadące na safari po raz pierwszy",
+   "Fotografowie",
+   "Miłośnicy dzikich zwierząt"
+  ]
+ },
+ "monsoon-rainforest-nights": {
+  "title": "Monsunowe noce w lesie deszczowym i endemity",
+  "description": "Las deszczowy z przewodnikiem: żaby, gady, endemiczne ptaki, motyle, wodospady, kraina przypraw i leśne noce.",
+  "duration": "5 dni / 4 noce",
+  "season": "Od czerwca do września (monsun)",
+  "seasonNote": "Wyprawa odbywa się podczas monsunu południowo-zachodniego, kiedy żaby i gady są najbardziej aktywne, a las najbardziej zielony.",
+  "groupSize": "Maks. 12 osób",
+  "price": "Cena na zapytanie",
+  "startPoint": "Potwierdzane przy rezerwacji",
+  "endPoint": "Potwierdzane przy rezerwacji",
+  "targetSpecies": "Żaby, gekony, trwożnice, dzioborożce, motyle leśne",
+  "region": "Indyjskie lasy deszczowe",
+  "highlights": [
+   "Nocne spacery z przewodnikiem na terenie prywatnych plantacji i kwater u gospodarzy, poza obszarami chronionymi: żaby, gekony, węże, sowy, ćmy i odgłosy lasu deszczowego",
+   "Wyjścia nad strumienie i na skraj lasu w szczycie aktywności płazów",
+   "Wodospady, punkty widokowe, uprawy przypraw i plantacje między obserwacjami",
+   "Bezpieczna obserwacja węży z odpowiedniej odległości",
+   "Pomoc w fotografowaniu podczas monsunu: słabe światło, deszcz i makro"
+  ],
+  "sceneryHighlights": [
+   "Wodospad lub punkt widokowy w dniu 3",
+   "Kraina przypraw i przystanki na plantacjach",
+   "Strumienie lasu deszczowego i skraje lasu w czasie monsunu"
+  ],
+  "itinerary": [
+   {
+    "title": "Przyjazd i powitanie z lasem deszczowym",
+    "description": "Przyjazd, zakwaterowanie, spotkanie z przewodnikiem i krótki wieczorny spacer, jeśli pozwoli pogoda."
+   },
+   {
+    "title": "Strumienie lasu deszczowego po zmroku",
+    "description": "Spokojniejszy poranek, po obiedzie skraj lasu, a po zmroku spacer z przewodnikiem wzdłuż strumieni pełnych żab, na terenie prywatnym poza obszarem chronionym."
+   },
+   {
+    "title": "Gady, wodospady i punkty widokowe",
+    "description": "Za dnia szukamy jaszczurek i leśnych ptaków, potem odwiedzamy wodospad lub punkt widokowy; wieczorem kolejne opcjonalne wyjście nocne."
+   },
+   {
+    "title": "W poszukiwaniu endemitów",
+    "description": "Szukamy żab, ptaków, motyli i gadów charakterystycznych dla tej okolicy, a wieczorem bez pośpiechu uzupełniamy listę gatunków."
+   },
+   {
+    "title": "Podsumowanie przy śniadaniu i wyjazd",
+    "description": "Przy śniadaniu przegląd obserwacji i najlepszych zdjęć, wyjazd po obiedzie."
+   }
+  ],
+  "included": [
+   "Noclegi",
+   "Wszystkie posiłki",
+   "Doświadczony przyrodnik jako przewodnik",
+   "Wspólne latarki i przewodniki do oznaczania gatunków",
+   "Transport podczas wyprawy",
+   "Zezwolenia i organizacja na miejscu"
+  ],
+  "toBring": [
+   "Mocne, wodoszczelne buty",
+   "Niezawodna odzież przeciwdeszczowa",
+   "Czołówka",
+   "Długie spodnie i koszule z długim rękawem",
+   "Środek odstraszający owady",
+   "Wodoszczelny worek na elektronikę"
+  ],
+  "learningOutcomes": [
+   "Tropikalny las deszczowy w pełni życia",
+   "Bezpieczna obserwacja żab, gadów, ptaków i owadów z wyspecjalizowanym przewodnikiem",
+   "Własna lista monsunowych gatunków i tematów na zdjęcia",
+   "Zrozumienie lasu deszczowego dzięki chodzeniu po nim, słuchaniu go i obserwowaniu po zmroku",
+   "Równowaga między nocną przygodą a odpoczynkiem między wyjściami"
+  ],
+  "suitableFor": [
+   "Miłośnicy dzikich zwierząt",
+   "Osoby lubiące przygodę",
+   "Fotografowie",
+   "Zaawansowani przyrodnicy",
+   "Małe grupy prywatne"
+  ]
+ },
+ "himalaya-birds-mountain-wildlife": {
+  "title": "Ptaki i dzika przyroda Himalajów",
+  "description": "Wśród himalajskich krajobrazów: bażanty, ptaki wysokogórskie, leśne ssaki, wiejskie pejzaże i widoki na góry.",
+  "duration": "6 dni / 5 nocy",
+  "season": "Od marca do maja oraz październik i listopad",
+  "groupSize": "Maks. 10 osób",
+  "price": "Cena na zapytanie",
+  "startPoint": "Potwierdzane przy rezerwacji",
+  "endPoint": "Potwierdzane przy rezerwacji",
+  "targetSpecies": "Bażanty, sójkowniki, dzięcioły, jelenie, kuny",
+  "region": "Himalaje Indyjskie",
+  "highlights": [
+   "Obserwacja ptaków o świcie: himalajskie osobliwości w lasach dębowych, sosnowych i różanecznikowych",
+   "Malownicze wiejskie ścieżki, punkty widokowe i postoje na zdjęcia gór",
+   "Elastyczne tempo marszu, ciepłe posiłki i przerwy na odpoczynek w planie",
+   "Szukanie ssaków, ptaków drapieżnych, dzięciołów i mieszanych stad żerujących ptaków",
+   "Na życzenie możemy omówić dłuższy program lub trasę na większej wysokości"
+  ],
+  "sceneryHighlights": [
+   "Widoki na góry i punkty widokowe",
+   "Malownicza trasa grzbietem w dniu 3, z przystankami we wsi i na herbatę",
+   "Lasy dębowe, sosnowe i różanecznikowe",
+   "Wiejskie ścieżki i krajobrazy",
+   "Wyższe piętro lasu w dniu 5, jeśli pozwolą warunki"
+  ],
+  "itinerary": [
+   {
+    "title": "Przyjazd na pogórze",
+    "description": "Przyjazd, zakwaterowanie i krótki spacer aklimatyzacyjny wśród pospolitych ptaków górskich."
+   },
+   {
+    "title": "Ptaki dębowego lasu",
+    "description": "Wczesny spacer przez las dębowy i mieszany, z czasem na dzięcioły, sójkowniki, muchołówki i ptaki drapieżne."
+   },
+   {
+    "title": "Grzbietem od widoku do widoku",
+    "description": "Malownicza trasa grzbietem z przystankami na ptaki, krajobrazy, herbatę i życie miejscowej wsi."
+   },
+   {
+    "title": "W poszukiwaniu bażantów i ssaków",
+    "description": "W godzinach największej aktywności wypatrujemy płochliwych leśnych ptaków i ssaków, a spokojniejsze popołudnie zostawiamy na odpoczynek lub fotografię."
+   },
+   {
+    "title": "Dzień w wysoko położonym lesie",
+    "description": "Jeśli pozwolą warunki, odwiedzamy wyższe piętro lasu: mieszane stada ptaków, ptaki drapieżne i górskie rośliny."
+   },
+   {
+    "title": "Ostatni spacer i wyjazd",
+    "description": "Krótki poranny spacer, przegląd listy gatunków i wyjazd po śniadaniu."
+   }
+  ],
+  "included": [
+   "Noclegi w górskim ośrodku lub pensjonacie",
+   "Posiłki",
+   "Doświadczony przewodnik, znawca ptaków i dzikiej przyrody",
+   "Przewodniki do oznaczania gatunków",
+   "Transport podczas wyprawy",
+   "Organizacja dostępu na miejscu"
+  ],
+  "toBring": [
+   "Wygodne buty do chodzenia",
+   "Ciepłe warstwy odzieży",
+   "Nakrycie głowy i krem z filtrem",
+   "Lornetka",
+   "Aparat lub telefon",
+   "Butelka na wodę"
+  ],
+  "learningOutcomes": [
+   "Himalajskie ptaki i ssaki w wygodnym tempie podróży",
+   "Rozpoznawanie głównych siedlisk górskich i sezonowego rytmu przyrody",
+   "Większa wprawa w obserwacji ptaków i innych zwierząt w terenie leśnym",
+   "Lokalna kultura i krajobrazy obok przyrody",
+   "Własna lista gatunków i praktyczne wskazówki, jak obserwować"
+  ],
+  "suitableFor": [
+   "Obserwatorzy ptaków",
+   "Miłośnicy przyrody",
+   "Pary i przyjaciele",
+   "Fotografowie",
+   "Osoby podróżujące bez pośpiechu"
+  ]
+ },
+ "western-ghats-endemics": {
+  "title": "Endemity Ghatów Zachodnich",
+  "description": "10-dniowa podróż przez Ghaty Zachodnie z listy UNESCO — rezerwaty ptaków w lesie deszczowym, murawy i lasy shola oraz kraina tygrysów — śladem gatunków, których nie ma nigdzie indziej na Ziemi.",
+  "duration": "10 dni / 9 nocy",
+  "season": "Od października do stycznia (po monsunie)",
+  "seasonNote": "Nie organizujemy tej wyprawy w lutym i marcu: Park Narodowy Eravikulam (dzień 4) jest co roku zamykany na okres wykotów nilgiritarów, zwykle od 1 lutego do 31 marca. Od października do grudnia możliwe są przelotne deszcze monsunu północno-wschodniego.",
+  "groupSize": "Maks. 10 osób",
+  "price": "Cena na zapytanie",
+  "startPoint": "Rezerwat Ptaków Thattekad, Kerala. Najbliższe lotnisko: Koczin (COK), około 40–50 km drogą.",
+  "endPoint": "Rezerwat Tygrysów Bandipur, Karnataka. Najbliższe węzły komunikacyjne: Mysuru (około 80 km drogą) i Bengaluru (BLR).",
+  "targetSpecies": "Makak lwi, nilgiritar, dzioborożec szary, gębal cejloński",
+  "region": "Ghaty Zachodnie (Kerala, Tamil Nadu i Karnataka)",
+  "highlights": [
+   "Obszar światowego dziedzictwa UNESCO i jedno z ośmiu najważniejszych ognisk bioróżnorodności na świecie, bogate w rośliny i zwierzęta niespotykane nigdzie indziej na Ziemi",
+   "Szukanie ptaków endemicznych: w grę wchodzi co najmniej 20 gatunków, m.in. dzioborożec szary, gębal cejloński, malabarosójkownik rdzawouchy i ptaki z rodzaju Sholicola",
+   "Wypatrywanie endemicznych ssaków: makaka lwiego, nilgiritara, lutunga nilgiryjskiego i wiewióry dekańskiej",
+   "Wędrówki przez mozaikę muraw i lasów shola, lasy górskie i nizinny las deszczowy w Kerali, Tamil Nadu i Karnatace",
+   "Finał w Rezerwacie Tygrysów Bandipur, z szansą na tygrysa bengalskiego, słonia indyjskiego, lamparta i cyjona"
+  ],
+  "sceneryHighlights": [
+   "Rzeka Periyar w Thattekad (dzień 1)",
+   "Lasy shola i murawy w Pampadum Shola i okolicach Vattavady (dzień 3)",
+   "Rajamalai w Parku Narodowym Eravikulam (dzień 4)",
+   "Las w cieniu opadowym w Chinnar (dzień 5)",
+   "Płaty lasu deszczowego i skraje plantacji herbaty wokół Valparai, Nallamudi i Sholayar (dni 6–7)",
+   "Doddabetta, Wenlock Downs i rządowy ogród botaniczny w Ooty (dzień 8)",
+   "Suchy las zrzucający liście w Rezerwacie Tygrysów Bandipur (dzień 9)"
+  ],
+  "itinerary": [
+   {
+    "title": "Przyjazd do Rezerwatu Ptaków Thattekad (Kerala)",
+    "description": "Odwiedzamy centrum edukacji ornitologicznej Salim Ali Bird Interpretation Centre, Rezerwat Ptaków Thattekad i rzekę Periyar. Poszukiwane gatunki: dzioborożec szary, gębal cejloński, sędzioł malabarski, srokówka białobrzucha i dżunglotymal rudogrzbiety. Nocleg: Thattekad."
+   },
+   {
+    "title": "Rezerwat Ptaków Thattekad",
+    "description": "Cały dzień poświęcony endemicznym ptakom Ghatów Zachodnich w jednym z najbogatszych lasów nizinnych południowych Indii. Motyl do wypatrzenia: malabarska nimfa drzewna (Idea malabarica), duży, jasny motyl szybujący w lesie. Nocleg: Thattekad."
+   },
+   {
+    "title": "Park Narodowy Pampadum Shola",
+    "description": "W Parku Narodowym Pampadum Shola i okolicach Vattavady szukamy świergotka samotnego, gołębia brązowogrzbietego, endemicznych storczyków, różaneczników — a przy odrobinie szczęścia także skrytej kuny tamilskiej. Nocleg: Munnar."
+   },
+   {
+    "title": "Park Narodowy Eravikulam",
+    "description": "Rajamalai i centrum edukacyjne w samym sercu ostoi nilgiritara. Wypatrujemy też świergotka samotnego, muchołówki czarnogłowej i modrówki turkusowej. Motyl do wypatrzenia: perłowiec Argynnis castetsi, spotykany tylko w tych południowych górach. Nocleg: Munnar."
+   },
+   {
+    "title": "Rezerwat Dzikiej Przyrody Chinnar",
+    "description": "Przejeżdżamy do lasów w cieniu opadowym, by szukać wiewióry cejlońskiej, żółwia gwiaździstego, krokodyla błotnego i wielkolota orientalnego. Motyl do wypatrzenia: maleńki modraszek z rodzaju Freyeria, jeden z najmniejszych motyli Indii. Nocleg: Chinnar."
+   },
+   {
+    "title": "Rezerwat Tygrysów Anamalai (Top Slip – Valparai)",
+    "description": "Trasa prowadzi przez Top Slip i pogranicze Parambikulam do Valparai. Poszukiwane gatunki: makak lwi, lutung nilgiryjski, wiewióra dekańska i dzioborożec wielki. Nocleg: Valparai."
+   },
+   {
+    "title": "Lasy deszczowe Valparai",
+    "description": "Nallamudi, Sholayar i skraje plantacji herbaty, gdzie w płatach lasu deszczowego żyją makaki lwie i lutungi nilgiryjskie, a obok nich słonie indyjskie i gaury. Nocleg: Valparai."
+   },
+   {
+    "title": "Rezerwat Biosfery Nilgiri (Ooty)",
+    "description": "W rządowym ogrodzie botanicznym, na Doddabetcie i w Wenlock Downs szukamy malabarosójkownika rdzawouchego i modrówki turkusowej wśród typowej roślinności shola. Nocleg: Ooty."
+   },
+   {
+    "title": "Rezerwat Tygrysów Bandipur (Karnataka)",
+    "description": "Finał w Parku Narodowym Bandipur i jego centrum edukacyjnym. Szansa na tygrysa bengalskiego, słonia indyjskiego, lamparta, cyjona, gaura, sambara i wojownika indyjskiego. Nocleg: Bandipur."
+   },
+   {
+    "title": "Wyjazd",
+    "description": "Wyjazd z Bandipur do Mysuru (około 80 km drogą) lub Bengaluru (BLR)."
+   }
+  ],
+  "included": [
+   "Wszystkie noclegi (ośrodki i pensjonaty)",
+   "Posiłki",
+   "Doświadczony przyrodnik jako przewodnik",
+   "Opłaty za wstęp do parków i organizacja dostępu",
+   "Transport podczas wyprawy",
+   "Przewodniki do oznaczania i listy gatunków"
+  ],
+  "toBring": [
+   "Wygodne buty do chodzenia",
+   "Ciepłe warstwy na poranki na dużej wysokości",
+   "Ochrona przed deszczem",
+   "Lornetka",
+   "Aparat lub telefon",
+   "Butelka na wodę"
+  ],
+  "learningOutcomes": [
+   "Zrozumienie, skąd w Ghatach Zachodnich tak niezwykła liczba endemitów",
+   "Rozpoznawanie w terenie najważniejszych endemicznych ptaków, ssaków i roślin",
+   "Rozróżnianie siedlisk: mozaiki muraw i lasów shola, lasu górskiego i nizinnego lasu deszczowego",
+   "Wiedza o tym, jak monsun południowo-zachodni kształtuje te ekosystemy",
+   "Własna lista gatunków ze światowego ogniska bioróżnorodności"
+  ],
+  "suitableFor": [
+   "Obserwatorzy ptaków",
+   "Obserwatorzy ssaków",
+   "Fotografowie",
+   "Miłośnicy przyrody",
+   "Pasjonaci gatunków endemicznych"
+  ]
+ }
+}

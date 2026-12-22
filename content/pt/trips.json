@@ -1,0 +1,348 @@
+{
+ "central-india-big-cats": {
+  "title": "Grandes felinos da Índia Central e safari florestal",
+  "description": "Umas férias de natureza por terras de tigres, florestas secas, margens de rios, prados e zonas-tampão ricas em aves.",
+  "duration": "7 dias / 6 noites",
+  "season": "Outubro a maio",
+  "seasonNote": "As zonas centrais das reservas de tigres encerram durante a monção, de 1 de julho a 30 de setembro, e algumas reservas encerram a partir de meados de junho. Terminamos no fim de maio, quando as máximas diurnas na Índia Central podem ultrapassar os 40 °C.",
+  "groupSize": "Máx. 10 participantes",
+  "price": "Preço sob consulta",
+  "startPoint": "Confirmado no momento da reserva",
+  "endPoint": "Confirmado no momento da reserva",
+  "targetSpecies": "Tigres, leopardos, cães-selvagens-asiáticos, corujas, aves de rapina",
+  "region": "Florestas da Índia Central",
+  "highlights": [
+   "Safaris de jipe em habitat de eleição para tigres e leopardos",
+   "Observação de aves e caminhadas na natureza nos terrenos do lodge e nas florestas da zona-tampão",
+   "Observação de aves ao fim do dia nos terrenos do lodge, fora da reserva, à procura de corujas, noitibós e sons da floresta (o turismo noturno dentro das reservas de tigres não é permitido)",
+   "Lodges confortáveis, comida local e tempo de descanso entre safaris",
+   "Observação ética com guias que conhecem o comportamento dos animais e as regras dos parques"
+  ],
+  "sceneryHighlights": [
+   "Floresta seca, prados abertos e mosaicos de pradaria",
+   "Margens de rios e charcas",
+   "Orlas de floresta rochosas",
+   "Passeios opcionais por aldeias e à beira-rio no Dia 4, mais calmo"
+  ],
+  "itinerary": [
+   {
+    "title": "Chegada à terra dos tigres",
+    "description": "Chegada, instalação no lodge, encontro com o naturalista e uma curta caminhada para observar aves perto do alojamento."
+   },
+   {
+    "title": "Primeiros safaris",
+    "description": "Safaris de jipe de manhã e à tarde, com atenção às pegadas, aos sons, aos sinais no habitat e à observação paciente de grandes felinos."
+   },
+   {
+    "title": "Aves, prados e charcas",
+    "description": "Exploração de diferentes zonas de safari, com tempo para aves de rapina, aves de bosque, veados, javalis e possíveis movimentos de predadores junto à água."
+   },
+   {
+    "title": "Um dia mais calmo",
+    "description": "Um dia mais leve, com observação de aves opcional na aldeia, no rio ou nos terrenos do lodge, entre sessões de safari."
+   },
+   {
+    "title": "Leopardos e orlas da floresta",
+    "description": "Procura de leopardos, ursos-beiçudos, corujas e mamíferos mais pequenos em orlas rochosas, floresta seca e mosaicos de pradaria."
+   },
+   {
+    "title": "Último dia completo de safari",
+    "description": "O último dia completo serve para voltar aos habitats mais produtivos e afinar a lista de espécies do grupo."
+   },
+   {
+    "title": "Balanço ao pequeno-almoço e partida",
+    "description": "Revisão dos avistamentos, das fotografias e das notas do percurso antes da partida, após o pequeno-almoço."
+   }
+  ],
+  "included": [
+   "Alojamento em lodge de natureza",
+   "Todas as refeições, com opções vegetarianas",
+   "Guia naturalista especializado durante toda a viagem",
+   "Coordenação dos veículos de safari, quando incluídos no plano",
+   "Transporte durante a viagem",
+   "Orientação sobre entradas nos parques e autorizações"
+  ],
+  "toBring": [
+   "Roupa confortável em cores neutras",
+   "Casaco leve para os safaris ao início da manhã",
+   "Chapéu, óculos de sol e protetor solar",
+   "Medicação pessoal",
+   "Binóculos, se tiver",
+   "Máquina fotográfica ou telemóvel para fotografar"
+  ],
+  "learningOutcomes": [
+   "Desfrutar da observação ética de grandes felinos em habitats florestais variados",
+   "Compreender pegadas, gritos de alarme e técnicas de campo em safari",
+   "Regressar com uma lista pessoal de espécies e notas do percurso",
+   "Equilibrar a intensidade dos safaris com descanso, refeições e viagens confortáveis",
+   "Ver a Índia para lá de um único habitat ou espécie"
+  ],
+  "suitableFor": [
+   "Visitantes estrangeiros",
+   "Famílias",
+   "Quem faz um safari pela primeira vez",
+   "Fotógrafos",
+   "Entusiastas da vida selvagem"
+  ]
+ },
+ "monsoon-rainforest-nights": {
+  "title": "Noites de monção na floresta tropical e endemismos",
+  "description": "Uma experiência guiada na floresta tropical: rãs, répteis, aves endémicas, borboletas, cascatas, terras de especiarias e noites na floresta.",
+  "duration": "5 dias / 4 noites",
+  "season": "Junho a setembro (monção)",
+  "seasonNote": "Realiza-se durante a monção de sudoeste, quando as rãs e os répteis estão mais ativos e a floresta está mais verde.",
+  "groupSize": "Máx. 12 participantes",
+  "price": "Preço sob consulta",
+  "startPoint": "Confirmado no momento da reserva",
+  "endPoint": "Confirmado no momento da reserva",
+  "targetSpecies": "Rãs, osgas, víboras-de-fossetas, calaus, borboletas da floresta",
+  "region": "Florestas tropicais da Índia",
+  "highlights": [
+   "Passeios noturnos guiados em terrenos privados de plantações e alojamentos familiares, fora das áreas protegidas, para procurar rãs, osgas, cobras, corujas e traças e ouvir os sons da floresta tropical",
+   "Visitas a ribeiros e orlas da floresta no pico de atividade dos anfíbios",
+   "Paragens em cascatas, miradouros e plantações, incluindo de especiarias, entre as sessões de observação",
+   "Observação segura de cobras, a distâncias respeitosas",
+   "Apoio à fotografia na monção: pouca luz, chuva e macro"
+  ],
+  "sceneryHighlights": [
+   "Visita a uma cascata ou miradouro no Dia 3",
+   "Paragens em terras de especiarias e plantações",
+   "Ribeiros e orlas da floresta tropical durante a monção"
+  ],
+  "itinerary": [
+   {
+    "title": "Chegada e boas-vindas à floresta tropical",
+    "description": "Chegada, instalação, encontro com o guia e uma curta caminhada ao fim do dia, se o tempo o permitir."
+   },
+   {
+    "title": "Ribeiros da floresta depois de anoitecer",
+    "description": "Uma manhã mais calma, exploração da orla da floresta depois do almoço e um passeio noturno guiado ao longo de ribeiros ricos em rãs, em terrenos privados fora da área protegida."
+   },
+   {
+    "title": "Répteis, cascatas e miradouros",
+    "description": "Procura diurna de lagartos e aves da floresta, seguida da visita a uma cascata ou miradouro e de outra sessão noturna opcional."
+   },
+   {
+    "title": "Dia dedicado aos endemismos",
+    "description": "Procura de rãs, aves, borboletas e répteis próprios da região, com uma sessão descontraída de lista de espécies ao serão."
+   },
+   {
+    "title": "Balanço ao pequeno-almoço e partida",
+    "description": "Revisão dos avistamentos e das melhores fotografias ao pequeno-almoço, antes da partida após o almoço."
+   }
+  ],
+  "included": [
+   "Alojamento",
+   "Todas as refeições",
+   "Guia naturalista especializado",
+   "Lanternas e obras de referência partilhadas",
+   "Transporte durante a viagem",
+   "Autorizações e coordenação local"
+  ],
+  "toBring": [
+   "Botas resistentes e impermeáveis",
+   "Equipamento de chuva fiável",
+   "Lanterna frontal",
+   "Calças compridas e camisas de manga comprida",
+   "Repelente de insetos",
+   "Saco estanque para o equipamento eletrónico"
+  ],
+  "learningOutcomes": [
+   "Viver a floresta tropical na sua época mais exuberante",
+   "Observar rãs, répteis, aves e insetos em segurança, com um guia especializado",
+   "Criar uma lista pessoal de espécies da monção e de temas fotográficos",
+   "Compreender a floresta tropical caminhando, escutando e observando-a depois de anoitecer",
+   "Equilibrar passeios noturnos de aventura com descanso suficiente entre sessões"
+  ],
+  "suitableFor": [
+   "Entusiastas da vida selvagem",
+   "Viajantes de aventura",
+   "Fotógrafos",
+   "Naturalistas experientes",
+   "Pequenos grupos privados"
+  ]
+ },
+ "himalaya-birds-mountain-wildlife": {
+  "title": "Aves e fauna de montanha dos Himalaias",
+  "description": "Uma escapadinha de natureza nos Himalaias que junta faisões, aves de altitude, mamíferos florestais, paisagens de aldeia e vistas de montanha.",
+  "duration": "6 dias / 5 noites",
+  "season": "Março a maio e outubro a novembro",
+  "groupSize": "Máx. 10 participantes",
+  "price": "Preço sob consulta",
+  "startPoint": "Confirmado no momento da reserva",
+  "endPoint": "Confirmado no momento da reserva",
+  "targetSpecies": "Faisões, zaragateiros, pica-paus, veados, martas",
+  "region": "Himalaias indianos",
+  "highlights": [
+   "Observação ao amanhecer das aves características dos Himalaias, em florestas de carvalhos, pinheiros e rododendros",
+   "Trilhos de aldeia pitorescos, miradouros e paragens para fotografia de montanha",
+   "Ritmo de caminhada flexível, com refeições quentes e pausas previstas",
+   "Procura de mamíferos, aves de rapina, pica-paus e bandos mistos em busca de alimento",
+   "Extensões mais longas ou a maior altitude podem ser discutidas a pedido"
+  ],
+  "sceneryHighlights": [
+   "Vistas de montanha e miradouros",
+   "Um percurso panorâmico de crista no Dia 3, com paragens em aldeias e para o chá",
+   "Florestas de carvalhos, pinheiros e rododendros",
+   "Trilhos e paisagens de aldeia",
+   "Uma faixa de floresta a maior altitude no Dia 5, se as condições o permitirem"
+  ],
+  "itinerary": [
+   {
+    "title": "Chegada ao sopé dos Himalaias",
+    "description": "Chegada, instalação e uma curta caminhada de aclimatação à procura das aves de montanha mais comuns."
+   },
+   {
+    "title": "Aves da floresta de carvalhos",
+    "description": "Caminhada matinal por floresta de carvalhos e floresta mista, com tempo para pica-paus, zaragateiros, papa-moscas e aves de rapina."
+   },
+   {
+    "title": "Trilhos de crista e miradouros",
+    "description": "Um percurso panorâmico de crista, com paragens para observar aves, apreciar paisagens, tomar chá e conhecer a vida das aldeias."
+   },
+   {
+    "title": "À procura de faisões e mamíferos",
+    "description": "Procura de aves e mamíferos esquivos da floresta nas horas de maior atividade, com uma tarde mais calma para descansar ou fotografar."
+   },
+   {
+    "title": "Dia na floresta de altitude",
+    "description": "Visita a uma faixa de floresta a maior altitude, se as condições o permitirem, com atenção aos bandos mistos, às aves de rapina e à flora de montanha."
+   },
+   {
+    "title": "Última caminhada e partida",
+    "description": "Curta caminhada matinal, revisão da lista de espécies e partida após o pequeno-almoço."
+   }
+  ],
+  "included": [
+   "Alojamento em lodge de montanha ou casa de hóspedes",
+   "Refeições",
+   "Guia especializado em aves e fauna",
+   "Guias de campo",
+   "Transporte durante a viagem",
+   "Coordenação dos acessos locais"
+  ],
+  "toBring": [
+   "Calçado de caminhada confortável",
+   "Camadas quentes",
+   "Chapéu e protetor solar",
+   "Binóculos",
+   "Máquina fotográfica ou telemóvel",
+   "Garrafa de água"
+  ],
+  "learningOutcomes": [
+   "Desfrutar das aves e dos mamíferos dos Himalaias a um ritmo de viagem confortável",
+   "Reconhecer os principais habitats de montanha e os padrões sazonais da fauna",
+   "Melhorar a observação de aves e de fauna em terreno florestal",
+   "Conhecer a cultura e as paisagens locais a par da vida selvagem",
+   "Levar para casa uma lista pessoal de espécies e conselhos práticos de observação"
+  ],
+  "suitableFor": [
+   "Observadores de aves",
+   "Amantes da natureza",
+   "Casais e amigos",
+   "Fotógrafos",
+   "Adeptos de viagens sem pressa"
+  ]
+ },
+ "western-ghats-endemics": {
+  "title": "Expedição aos endemismos dos Gates Ocidentais",
+  "description": "Uma viagem de 10 dias pelos Gates Ocidentais, Património Mundial da UNESCO: santuários de aves na floresta tropical, pradarias shola e terras de tigres, com destaque para espécies que não existem em mais nenhum lugar da Terra.",
+  "duration": "10 dias / 9 noites",
+  "season": "Outubro a janeiro (pós-monção)",
+  "seasonNote": "Não realizamos esta viagem em fevereiro e março: o Parque Nacional de Eravikulam (Dia 4) encerra todos os anos durante a época de nascimentos do tahr-dos-nilgiris, normalmente de 1 de fevereiro a 31 de março. De outubro a dezembro pode haver aguaceiros da monção de nordeste.",
+  "groupSize": "Máx. 10 participantes",
+  "price": "Preço sob consulta",
+  "startPoint": "Santuário de Aves de Thattekad, Kerala. Aeroporto mais próximo: Cochim (Kochi, COK), a cerca de 40–50 km por estrada.",
+  "endPoint": "Reserva de Tigres de Bandipur, Karnataka. Cidades de ligação mais próximas: Mysuru (a cerca de 80 km por estrada) e Bengaluru (BLR).",
+  "targetSpecies": "Macaco-de-cauda-de-leão, tahr-dos-nilgiris, calau-malabar, boca-de-sapo-do-ceilão",
+  "region": "Gates Ocidentais (Kerala, Tamil Nadu e Karnataka)",
+  "highlights": [
+   "Explorar um sítio do Património Mundial da UNESCO e um dos oito pontos quentes de biodiversidade mais importantes do mundo, rico em plantas e animais que não existem em mais nenhum lugar da Terra",
+   "Procurar aves endémicas, com mais de 20 espécies possíveis, incluindo calau-malabar, boca-de-sapo-do-ceilão, zaragateiro-dos-nilgiris e sholakilis (Sholicola)",
+   "Procurar mamíferos endémicos: macaco-de-cauda-de-leão, tahr-dos-nilgiris, langur-dos-nilgiris e esquilo-gigante-indiano",
+   "Caminhar por mosaicos de shola e pradaria, florestas de montanha e floresta tropical de baixa altitude em Kerala, Tamil Nadu e Karnataka",
+   "Terminar na Reserva de Tigres de Bandipur, com possibilidade de ver tigre-de-bengala, elefante-asiático, leopardo e cão-selvagem-asiático"
+  ],
+  "sceneryHighlights": [
+   "O rio Periyar em Thattekad (Dia 1)",
+   "Floresta shola e pradaria em Pampadum Shola e na região de Vattavada (Dia 3)",
+   "Rajamalai, no Parque Nacional de Eravikulam (Dia 4)",
+   "Floresta de sombra pluviométrica em Chinnar (Dia 5)",
+   "Fragmentos de floresta tropical e orlas de plantações de chá em redor de Valparai, Nallamudi e Sholayar (Dias 6–7)",
+   "Doddabetta, Wenlock Downs e Jardim Botânico Governamental, em Ooty (Dia 8)",
+   "Floresta caducifólia seca na Reserva de Tigres de Bandipur (Dia 9)"
+  ],
+  "itinerary": [
+   {
+    "title": "Chegada ao Santuário de Aves de Thattekad (Kerala)",
+    "description": "Visita ao centro de interpretação de aves Salim Ali, ao Santuário de Aves de Thattekad e ao rio Periyar. Espécies-alvo: calau-malabar, boca-de-sapo-do-ceilão, republicano-malabar, pega-de-barriga-branca e zaragateiro-ruivo. Noite em Thattekad."
+   },
+   {
+    "title": "Santuário de Aves de Thattekad",
+    "description": "Um dia inteiro dedicado às aves endémicas dos Gates Ocidentais, numa das florestas de baixa altitude mais ricas do Sul da Índia. Borboleta a procurar: a ninfa-das-árvores-do-malabar (Idea malabarica), grande e pálida, que plana pela floresta. Noite em Thattekad."
+   },
+   {
+    "title": "Parque Nacional de Pampadum Shola",
+    "description": "Exploração do Parque Nacional de Pampadum Shola e da região de Vattavada à procura de petinha-dos-nilgiris, pombo-dos-nilgiris, orquídeas endémicas, rododendros e, com sorte, da esquiva marta-dos-nilgiris. Noite em Munnar."
+   },
+   {
+    "title": "Parque Nacional de Eravikulam",
+    "description": "Visita a Rajamalai e ao centro de interpretação, no coração do território do tahr-dos-nilgiris. Atenção também à petinha-dos-nilgiris, ao papa-moscas-dos-gates e ao papa-moscas-dos-nilgiris. Borboleta a procurar: a fritilária-de-palni (Argynnis castetsi), que só existe nestas montanhas do sul. Noite em Munnar."
+   },
+   {
+    "title": "Santuário de Vida Selvagem de Chinnar",
+    "description": "Passagem para as florestas de sombra pluviométrica de Chinnar, à procura de esquilo-gigante-grisalho, tartaruga-estrelada-indiana, crocodilo-persa e esquilo-voador-gigante-indiano. Borboleta a procurar: a minúscula Freyeria, uma das mais pequenas da Índia. Noite em Chinnar."
+   },
+   {
+    "title": "Reserva de Tigres de Anamalai (Top Slip – Valparai)",
+    "description": "Viagem por Top Slip e pelo limite de Parambikulam até Valparai. Espécies-alvo: macaco-de-cauda-de-leão, langur-dos-nilgiris, esquilo-gigante-indiano e calau-bicórnio. Noite em Valparai."
+   },
+   {
+    "title": "Florestas tropicais de Valparai",
+    "description": "Exploração de Nallamudi, Sholayar e das orlas das plantações de chá, onde os fragmentos de floresta tropical abrigam macaco-de-cauda-de-leão e langur-dos-nilgiris, a par de elefante-asiático e gauro. Noite em Valparai."
+   },
+   {
+    "title": "Reserva da Biosfera dos Nilgiris (Ooty)",
+    "description": "Visita ao Jardim Botânico Governamental, a Doddabetta e a Wenlock Downs à procura de zaragateiro-dos-nilgiris, papa-moscas-dos-nilgiris e vegetação shola típica. Noite em Ooty."
+   },
+   {
+    "title": "Reserva de Tigres de Bandipur (Karnataka)",
+    "description": "Final no Parque Nacional de Bandipur, com o seu centro de interpretação. Possibilidade de ver tigre-de-bengala, elefante-asiático, leopardo, cão-selvagem-asiático, gauro, sambar e águia-gavião-variável. Noite em Bandipur."
+   },
+   {
+    "title": "Partida",
+    "description": "Partida de Bandipur para Mysuru (a cerca de 80 km por estrada) ou Bengaluru (BLR)."
+   }
+  ],
+  "included": [
+   "Alojamento durante toda a viagem (lodges e casas de hóspedes)",
+   "Refeições",
+   "Guia naturalista especializado",
+   "Entradas nos parques e coordenação de acessos",
+   "Transporte durante a viagem",
+   "Guias de campo e listas de espécies"
+  ],
+  "toBring": [
+   "Calçado de caminhada confortável",
+   "Camadas quentes para as manhãs de altitude",
+   "Proteção contra a chuva",
+   "Binóculos",
+   "Máquina fotográfica ou telemóvel",
+   "Garrafa de água"
+  ],
+  "learningOutcomes": [
+   "Compreender porque têm os Gates Ocidentais um endemismo tão extraordinário",
+   "Identificar no terreno as principais espécies endémicas de aves, mamíferos e plantas",
+   "Reconhecer os habitats de shola e pradaria, de montanha e de floresta tropical de baixa altitude",
+   "Perceber como a monção de sudoeste molda estes ecossistemas",
+   "Levar para casa uma lista pessoal de espécies de um ponto quente mundial de biodiversidade"
+  ],
+  "suitableFor": [
+   "Observadores de aves",
+   "Observadores de mamíferos",
+   "Fotógrafos",
+   "Amantes da natureza",
+   "Entusiastas de espécies endémicas"
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Informacje praktyczne",
+    "description": "Co przygotować i zabrać, ubezpieczenie, dane o zdrowiu i alergiach, stopnie trudności, lista rzeczy do spakowania i co obejmuje każda wyprawa."
+  },
+  "head": {
+    "title": "Przed podróżą",
+    "lede": "Co zrobić na każdym etapie, od wyboru wyprawy w odpowiednim tempie po spakowanie plecaka, oraz jakich informacji o zdrowiu i ubezpieczeniu potrzebujemy od każdego gościa."
+  },
+  "essentials": {
+    "title": "Trzy rzeczy, których potrzebujemy od każdego gościa",
+    "link": "Przeczytaj szczegóły"
+  },
+  "nav": {
+    "title": "Informacje praktyczne",
+    "enquire": "Przy zapytaniu",
+    "book": "Przy rezerwacji",
+    "leave": "Przed wyjazdem z domu",
+    "trip": "Na wyprawie",
+    "faq": "Więcej pytań"
+  },
+  "stages": {
+    "enquire": {
+      "title": "Przy zapytaniu",
+      "intro": "Warto wybrać wyprawę w odpowiadającym Państwu tempie. Na wyjeździe prywatnym możemy dostosować tempo do Państwa grupy."
+    },
+    "book": {
+      "title": "Przy rezerwacji",
+      "intro": "Trzy warunki rezerwacji obowiązujące każdego gościa. Wiele naszych tras prowadzi przez odległe tereny, a do najbliższego szpitala może być kilka godzin drogi, dlatego tempo i postępowanie w nagłych wypadkach planujemy na podstawie informacji od Państwa."
+    },
+    "leave": {
+      "title": "Przed wyjazdem z domu",
+      "intro": "O to trzeba zadbać we własnym zakresie. Na stronie każdej wyprawy podajemy, co jest wliczone między jej początkiem a końcem."
+    },
+    "trip": {
+      "title": "Na wyprawie",
+      "intro": "Nocujemy w ośrodkach przyrodniczych, pensjonatach i kwaterach blisko natury, wybieranych ze względu na wygodę i bliskość terenu. Posiłki są wliczone w każdą wyprawę; o alergiach i potrzebach żywieniowych prosimy poinformować nas przy rezerwacji."
+    }
+  },
+  "health": {
+    "required": "Wymagane przy rezerwacji",
+    "notSure": "Nie mają Państwo pewności, czy wyprawa będzie odpowiednia przy danym schorzeniu, alergii lub ograniczonej sprawności ruchowej? Prosimy zapytać nas przed rezerwacją.",
+    "ask": "Zapytaj o kwestie zdrowotne",
+    "whatsappMessage": "Dzień dobry, przed rezerwacją wyprawy mam pytanie dotyczące zdrowia: "
+  },
+  "difficulty": {
+    "title": "Państwa tempo",
+    "none": "Żaden z obecnych stałych wyjazdów nie ma stopnia trudności „{grade}”. Na życzenie możemy ułożyć taką trasę prywatną."
+  },
+  "packing": {
+    "title": "Co spakować",
+    "intro": "Ogólna lista na wszystkie nasze trasy. Na każdej <link>stronie wyprawy</link> jest też osobna lista „Co zabrać”, dopasowana do sezonu i terenu.",
+    "hint": "Spakowane rzeczy można odhaczać. Zaznaczenia znikają po opuszczeniu strony.",
+    "essential": {
+      "title": "Niezbędne wyposażenie",
+      "items": [
+        "Solidne, rozchodzone buty turystyczne lub trekkingowe z dobrą przyczepnością",
+        "Kurtka przeciwdeszczowa: wodoszczelna, a nie tylko odporna na zachlapanie",
+        "Długie spodnie i koszule z długim rękawem w stonowanych kolorach",
+        "Ciepła warstwa na wczesne poranki i wyższe partie gór",
+        "Nakrycie głowy, okulary przeciwsłoneczne i krem z filtrem",
+        "Środek odstraszający owady",
+        "Butelka wielokrotnego użytku na wodę",
+        "Czołówka lub latarka z zapasowymi bateriami"
+      ]
+    },
+    "extras": {
+      "title": "Przydatne dodatki",
+      "items": [
+        "Lornetka (8× lub 10×)",
+        "Aparat z teleobiektywem lub obiektywem makro, zapasowe baterie i karty pamięci",
+        "Notes terenowy i długopis",
+        "Własny przewodnik do oznaczania gatunków (mamy też wspólne materiały)",
+        "Wodoszczelne worki na elektronikę",
+        "Mały plecak na dzień",
+        "Powerbank i adapter do indyjskich gniazdek (typy C, D i M; 230 V): w odległych ośrodkach mogą zdarzać się przerwy w dostawie prądu",
+        "Worki na mokre ubrania",
+        "Chusteczki higieniczne, płyn do dezynfekcji rąk i chusteczki nawilżane na drogę"
+      ]
+    }
+  },
+  "included": {
+    "title": "Co zapewniamy",
+    "seeTrip": "Zobacz wyprawę",
+    "notIncluded": "Czego nie obejmuje żadna wyprawa",
+    "notIncludedBody": "Podróżnego ubezpieczenia medycznego oraz wszystkiego, co wymieniamy w części <link>Przed wyjazdem z domu</link>."
+  },
+  "faq": {
+    "title": "Więcej pytań",
+    "intro": "Na <link>stronie FAQ</link> znajdą Państwo {answers, plural, one {# odpowiedź} few {# odpowiedzi} many {# odpowiedzi} other {# odpowiedzi}} w {topics, plural, one {# dziale} few {# działach} many {# działach} other {# działu}}."
+  }
+}

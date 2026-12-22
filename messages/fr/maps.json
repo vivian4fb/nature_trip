@@ -1,0 +1,49 @@
+{
+  "route": {
+    "day": "Jour {days}",
+    "days": "Jours {days}",
+    "stopDetail": "{days} · {stay}",
+    "arrival": "Arrivée",
+    "departureOption": "Option de départ",
+    "srStop": "{days} : {name}. {stay}.",
+    "srBase": "{name}. {stay}.",
+    "srArrival": "Arrivée : {name}, vers {stop}.",
+    "srDeparture": "Option de départ : {name}, depuis {stop}."
+  },
+  "stopList": {
+    "label": "Étapes sur OpenStreetMap",
+    "open": "Ouvrir dans OpenStreetMap",
+    "openLabel": "Ouvrir dans OpenStreetMap : {name} (nouvel onglet)"
+  },
+  "key": {
+    "label": "Légende de la carte",
+    "dayNumber": "Numéro du jour",
+    "overnight": "Nuit sur place",
+    "route": "Itinéraire",
+    "dayTrip": "Excursion",
+    "transfer": "Transfert"
+  },
+  "attribution": "Données cartographiques : <link>Natural Earth</link> (domaine public)",
+  "trips": {
+    "western-ghats-endemics": {
+      "ariaLabel": "Carte du sud de l’Inde montrant l’itinéraire de 10 jours Endémiques des Ghats occidentaux : Thattekad, Munnar avec des visites à la journée à Pampadum Shola et Eravikulam, Chinnar, Top Slip, Valparai, Ooty et Bandipur. Arrivée par l’aéroport de Kochi ; départ par Mysuru ou l’aéroport de Bengaluru.",
+      "note": "Les lignes droites indiquent l’ordre du voyage, pas les routes. Bande ombrée : les Ghats occidentaux."
+    },
+    "monsoon-rainforest-nights": {
+      "ariaLabel": "Carte de l’ouest de l’Inde péninsulaire, avec la ceinture de forêt tropicale humide des Ghats occidentaux ombrée. Le lieu de séjour exact est fixé à la réservation.",
+      "note": "Région approximative : la ceinture de forêt tropicale humide des Ghats occidentaux. Le lieu de séjour exact et les sites des marches nocturnes sont fixés à la réservation."
+    },
+    "central-india-big-cats": {
+      "ariaLabel": "Carte de l’Inde centrale, avec une zone ombrée approximative pour les réserves de tigres du centre du pays. Les parcs exacts sont fixés à la réservation.",
+      "note": "Région approximative : les réserves de tigres de l’Inde centrale. Les parcs et zones de safari exacts sont fixés à la réservation."
+    },
+    "himalaya-birds-mountain-wildlife": {
+      "ariaLabel": "Carte du nord de l’Inde, avec l’Himalaya indien ombré. L’itinéraire et le lieu de séjour exacts sont fixés à la réservation.",
+      "note": "Région approximative : l’Himalaya indien. L’itinéraire, le lieu de séjour et l’altitude exacts sont fixés à la réservation."
+    }
+  },
+  "overview": {
+    "ariaLabel": "Carte de l’Inde indiquant quatre régions de voyage : l’itinéraire Endémiques des Ghats occidentaux à l’extrême sud-ouest, la ceinture de forêt tropicale de mousson le long des Ghats occidentaux, les réserves de tigres de l’Inde centrale et l’Himalaya indien.",
+    "note": "Les zones ombrées sont approximatives ; les parcs et lieux de séjour exacts sont fixés à la réservation."
+  }
+}

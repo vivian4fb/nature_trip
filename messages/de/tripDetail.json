@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "notFoundTitle": "Reise nicht gefunden"
+  },
+  "difficulty": {
+    "Easy": "Leicht",
+    "Moderate": "Mittel",
+    "Challenging": "Anspruchsvoll"
+  },
+  "breadcrumb": {
+    "label": "Navigationspfad",
+    "trips": "Reisen"
+  },
+  "hero": {
+    "summaryLabel": "Reise im Überblick",
+    "nextDeparture": "Nächster Termin:",
+    "seeDates": "Termine & Anfrage",
+    "print": "Verlauf drucken / speichern"
+  },
+  "glance": {
+    "title": "Auf einen Blick",
+    "duration": "Dauer",
+    "season": "Saison",
+    "groupSize": "Gruppengröße",
+    "price": "Preis",
+    "starts": "Start",
+    "ends": "Ende",
+    "confirmedAtBooking": "Wird bei der Buchung bestätigt"
+  },
+  "wildlife": {
+    "title": "Wonach wir suchen",
+    "intro": "Die Lebensräume und Arten, auf die diese Route ausgerichtet ist.",
+    "highlights": "Höhepunkte",
+    "species": "Arten, nach denen wir suchen",
+    "takeHome": "Was Ihnen bleibt",
+    "mightSee": "Was Sie vielleicht sehen",
+    "stripLabel": "Tierwelt auf der Reise „{trip}“"
+  },
+  "photoStrip": {
+    "previous": "Vorherige Fotos",
+    "next": "Nächste Fotos"
+  },
+  "fit": {
+    "title": "Passt diese Reise zu Ihnen?",
+    "pace": "Tempo",
+    "terrain": "Gelände",
+    "rhythm": "Tagesablauf & Wetter",
+    "loveIt": "Für wen sie ideal ist",
+    "mayNotSuit": "Für wen sie weniger geeignet ist",
+    "weighUp": "Das sollten Sie vor der Buchung bedenken:",
+    "otherPace": "Suchen Sie ein anderes Tempo?",
+    "faqLink": "Alter, Fitness und Zugänglichkeit: FAQ",
+    "gradingLink": "So stufen wir die Schwierigkeit ein"
+  },
+  "fitNotes": {
+    "grades": {
+      "Easy": "Überwiegend Safaris im Fahrzeug, Spaziergänge auf dem Lodgegelände und leichte Wege. Für die meisten Fitnessstufen geeignet, auch für Familien.",
+      "Moderate": "Mehr Gehstrecken auf unebenen Waldpfaden, einige Anstiege, frühes Aufstehen und mehr Regen, Hitze oder Kälte. Sie sollten eine Grundfitness mitbringen und sich im Freien wohlfühlen.",
+      "Challenging": "Längere Wanderungen, größere Höhen, steile Pfade, abgelegene Lebensräume oder lange Stunden im Feld. Setzt gute Fitness und Ausdauer voraus."
+    },
+    "westernGhatsEndemics": {
+      "pace": "Mittel, mit häufigem Ortswechsel: {bases, plural, =3 {drei Standorte} =4 {vier Standorte} =5 {fünf Standorte} =6 {sechs Standorte} =7 {sieben Standorte} =8 {acht Standorte} =9 {neun Standorte} =10 {zehn Standorte} =11 {elf Standorte} =12 {zwölf Standorte} one {# Standort} other {# Standorte}} in {days, plural, =3 {drei Tagen} =4 {vier Tagen} =5 {fünf Tagen} =6 {sechs Tagen} =7 {sieben Tagen} =8 {acht Tagen} =9 {neun Tagen} =10 {zehn Tagen} =11 {elf Tagen} =12 {zwölf Tagen} one {# Tag} other {# Tagen}} ({places}). Sie packen also {moves, plural, =2 {zweimal} =3 {dreimal} =4 {viermal} =5 {fünfmal} =6 {sechsmal} =7 {siebenmal} =8 {achtmal} =9 {neunmal} =10 {zehnmal} =11 {elfmal} =12 {zwölfmal} one {#-mal} other {#-mal}} und ziehen weiter.",
+      "terrain": "Tieflandwald bei Thattekad, Shola-Wald und Grasland in den Hochlagen von Pampadum Shola, das Reich der Nilgiri-Tahre in Eravikulam, Wald im Regenschatten bei Chinnar und Tigerland in Bandipur.",
+      "rhythm": "Kühle bis kalte Morgen in den Hochlagen um Munnar und Ooty; zwischen Oktober und Dezember sind Schauer durch den Nordostmonsun möglich.",
+      "mayNotSuit": {
+        "roads": "Zeit auf der Straße: Die Route führt durch Kerala, Tamil Nadu und Karnataka, mit Transfers auf Bergstraßen zwischen den Standorten. Wenn Sie lieber nur einmal auspacken, fragen Sie nach einer Privatreise mit weniger Standorten.",
+        "footing": "Unebenes Gelände auf den Wanderungen im hohen Shola-Grasland; dafür brauchen Sie Trittsicherheit und eine Grundfitness."
+      }
+    },
+    "monsoonRainforestNights": {
+      "pace": "Mittel, mit den wichtigsten Exkursionen nach Einbruch der Dunkelheit: geführte Nachtwanderungen zu Fröschen, Geckos, Schlangen, Eulen und Nachtfaltern. Tag {day} beginnt mit einem ruhigeren Vormittag.",
+      "terrain": "Waldränder und Bachufer im Monsunregen, oft im Dunkeln mit Stirnlampe begangen. Feste, wasserdichte Stiefel sind hier wichtig.",
+      "rhythm": "Regen gehört zu dieser Reise: Im Monsun sind Amphibien am aktivsten. Bringen Sie zuverlässige Regenkleidung und einen wasserdichten Beutel für Elektronik mit.",
+      "mayNotSuit": {
+        "leeches": "Blutegel sind im Monsun auf nassen Waldwegen häufig. Lange Hosen und feste Stiefel helfen.",
+        "snakes": "Schlangen gehören zu den Tieren, nach denen wir suchen. Wir beobachten sie nur aus sicherer Entfernung und mit Guide; wenn Ihnen Schlangen jedoch Angst machen, ist diese Reise vielleicht nicht das Richtige für Sie.",
+        "footing": "Späte Abende auf unebenem, nassem Boden im Dunkeln; dafür brauchen Sie Trittsicherheit."
+      }
+    },
+    "centralIndiaBigCats": {
+      "pace": "Leicht. Die meisten Tiere beobachten Sie vom Safari-Jeep aus, Spaziergänge bleiben auf dem Lodgegelände und im Wald der Pufferzone, und zwischen den Fahrten ist Zeit zum Ausruhen. Tag {day} ist ein leichterer Tag.",
+      "terrain": "Trockenwald, Wiesen, Wasserstellen und felsige Waldränder, überwiegend vom Fahrzeug aus gesehen.",
+      "rhythm": "An Safaritagen gibt es eine Fahrt am Morgen und eine am Nachmittag. Frühmorgens kann es im Jeep kühl sein, nehmen Sie daher eine leichte Jacke mit.",
+      "mayNotSuit": {
+        "patience": "Großkatzen zu beobachten braucht Geduld: lange, stille Phasen im Jeep, ohne Gewähr, dass sich ein Tiger zeigt.",
+        "heat": "Hitze gegen Ende der Saison: Die Tageshöchstwerte in Zentralindien können bis Ende Mai über 40 °C steigen.",
+        "nightDrives": "Keine Nachtfahrten: Nachttourismus ist in Tigerreservaten nicht erlaubt. Vogelbeobachtung nach Einbruch der Dunkelheit findet deshalb auf dem Lodgegelände außerhalb des Reservats statt."
+      }
+    },
+    "himalayaBirdsMountainWildlife": {
+      "pace": "Mittel, mit flexiblem Gehtempo, eingeplanten warmen Mahlzeiten und Pausen und einem ruhigeren Nachmittag an Tag {day}.",
+      "terrain": "Waldpfade durch Eichen, Kiefern und Rhododendren, eine Gratroute mit Aussichtspunkten und Dorfwege.",
+      "rhythm": "Aufbruch zur Vogelbeobachtung bei Tagesanbruch und kalte Morgen in den Bergen: Bringen Sie warme Kleidung für mehrere Schichten mit.",
+      "mayNotSuit": {
+        "altitude": "Größere Höhe: Tag {day} führt in einen höher gelegenen Waldgürtel. Wenn Sie eine Herz- oder Atemwegserkrankung haben, sagen Sie uns das bitte vor der Buchung.",
+        "conditions": "Ein Plan, der sich nach den Bergen richtet: Der Tag im Hochwald findet nur statt, wenn die Bedingungen es zulassen."
+      }
+    }
+  },
+  "itinerary": {
+    "title": "Der Reiseverlauf",
+    "intro": "Tag 1 ist der Tag des Reisebeginns.",
+    "dayTitle": "<sr>Tag {day}: </sr>{title}",
+    "day": "Tag {day}",
+    "photographedAt": "Aufnahmeort: {where}.",
+    "credit": "Foto: {credit}",
+    "photoNote": "Ortsaufnahmen von Wikimedia Commons, verwendet unter den jeweiligen offenen Lizenzen. <link>Vollständige Nachweise und Lizenzen</link>",
+    "where": {
+      "kanha": "Tigerreservat Kanha, Madhya Pradesh",
+      "sondarLake": "Sondar-See, Tigerreservat Kanha",
+      "bandhavgarh": "Tigerreservat Bandhavgarh, Madhya Pradesh",
+      "kanhaVillage": "Dorf in der Pufferzone von Kanha",
+      "jogFalls": "Jog-Wasserfälle, Karnataka, im Juli",
+      "cardamomHills": "Kardamomberge, Kerala",
+      "wayanad": "Wayanad, Kerala",
+      "kausani": "Kausani, Uttarakhand",
+      "cranksRidge": "Crank’s Ridge bei Almora, Uttarakhand",
+      "sandakphu": "Sandakphu-Weg, Darjeeling-Berge",
+      "binsar": "Wildschutzgebiet Binsar, Uttarakhand",
+      "singalila": "Nationalpark Singalila, Darjeeling-Berge"
+    }
+  },
+  "map": {
+    "route": "Der Route folgen",
+    "region": "Die Region"
+  },
+  "arrange": {
+    "title": "Wir organisieren, Sie organisieren",
+    "intro": "Was zwischen Start- und Endpunkt enthalten ist und was Sie selbst organisieren und mitbringen.",
+    "weArrange": "Wir organisieren",
+    "youArrange": "Sie organisieren",
+    "toBring": "Was Sie mitbringen",
+    "packingLink": "Vollständige Packliste"
+  },
+  "health": {
+    "title": "Gesundheit & Versicherung",
+    "detailsLink": "Alles zu Gesundheit & Versicherung",
+    "required": "<strong>Von allen Gästen spätestens bei der Buchung erforderlich:</strong> eine Auslandsreisekrankenversicherung für die gesamte Reise sowie Angaben zu Allergien und Erkrankungen.",
+    "ask": "Gesundheitsfrage stellen",
+    "whatsappMessage": "Hallo Wildora, ich habe eine Gesundheitsfrage zur Reise „{trip}“: "
+  },
+  "dates": {
+    "title": "Kommende Termine",
+    "intro": "{rule}. Privatreisen zu Ihrem Wunschtermin sind möglich.",
+    "comingSoon": "Demnächst",
+    "tellUs": "Nennen Sie uns Ihren Wunschtermin, die Gruppengröße und besondere Bedürfnisse bei Ernährung oder Gesundheit.",
+    "enquire": "Per WhatsApp anfragen",
+    "enquireMessage": "Hallo Wildora, ich interessiere mich für die Reise „{trip}“. Können Sie mir mehr dazu sagen?",
+    "privateDates": "Privattermin anfragen",
+    "privateMessage": "Hallo Wildora, ich möchte die Reise „{trip}“ als Privatreise zu unserem eigenen Termin anfragen.",
+    "form": "Anfrageformular senden",
+    "whyMonths": "Warum diese Monate"
+  },
+  "seo": {
+    "western-ghats-endemics": {
+      "title": "Westghats: 10 Tage Vogel- und Wildtierreise",
+      "description": "Zehn Tage naturkundlich geführt durch das UNESCO-Welterbe Westghats: endemische Vögel, Nilgiri-Tahre, Bartaffen und Shola-Grasland."
+    },
+    "monsoon-rainforest-nights": {
+      "title": "Frösche & Reptilien im Monsun: 5 Tage Regenwald bei Nacht",
+      "description": "Fünf Monsuntage in Indiens Regenwäldern: Frösche, Geckos und Grubenottern auf geführten Nachtwanderungen, dazu Hornvögel und Schmetterlinge."
+    },
+    "central-india-big-cats": {
+      "title": "Tiger-Safari Zentralindien: 7 Tage Großkatzen-Reise",
+      "description": "Sieben Tage naturkundlich geführt durch Zentralindiens Tigerland: Tiger, Leoparden und Rothunde, dazu Eulen, Greifvögel und Vögel des Trockenwalds."
+    },
+    "himalaya-birds-mountain-wildlife": {
+      "title": "Vogelreise Himalaya: 6 Tage Vögel & Wildtiere",
+      "description": "Sechs Tage Vogelbeobachtung im Himalaya: Fasane, Häherlinge und Spechte, Waldsäugetiere, Bergdörfer und Ausblicke, naturkundlich geführt."
+    }
+  },
+  "print": {
+    "contact": "{siteName} · WhatsApp {whatsapp} · {url}"
+  }
+}

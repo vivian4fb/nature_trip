@@ -1,0 +1,22 @@
+{
+ "bengal-tiger": {
+  "commonName": "Königstiger",
+  "habitat": "Wälder, Grasland, Mangroven und Flusslandschaften",
+  "fieldNote": "Am besten auf geduldigen Safarifahrten zu beobachten, beim Lesen von Fährten und mit offenem Ohr für Warnrufe."
+ },
+ "great-hornbill": {
+  "commonName": "Doppelhornvogel",
+  "habitat": "Alte immergrüne und feuchte Wälder",
+  "fieldNote": "Achten Sie auf schwere Flügelschläge und behalten Sie am frühen Morgen fruchttragende Bäume im Auge."
+ },
+ "southern-birdwing": {
+  "commonName": "Südindischer Vogelflügler",
+  "habitat": "Waldränder und Lichtungen",
+  "fieldNote": "Einer der beiden größten Schmetterlinge Indiens, oft hoch über Waldrändern fliegend zu sehen."
+ },
+ "rhododendron": {
+  "commonName": "Rhododendron",
+  "habitat": "Wälder des Himalaya und anderer Hochlagen",
+  "fieldNote": "Die spektakuläre Blüte im Frühjahr zieht Vögel, Insekten und Fotobegeisterte an."
+ }
+}

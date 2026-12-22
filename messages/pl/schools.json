@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Programy dla grup",
+    "description": "Programy przyrodnicze z przewodnikiem w Indiach, na miarę: dla rodzin, przyjaciół, grup prywatnych, klubów, firm, gości z zagranicy, szkół i uczelni."
+  },
+  "actions": {
+    "whatsapp": "Zaplanuj na WhatsApp",
+    "whatsappMessage": "Dzień dobry, chcę zaplanować z Wildorą wyprawę na zamówienie dla naszej grupy.\nRodzaj grupy: \nLiczba osób: \nWiek: \nPreferowany termin: \nZainteresowania: ",
+    "enquiry": "Wyślij zapytanie"
+  },
+  "hero": {
+    "title": "Wyprawa ułożona pod Państwa grupę",
+    "lede": "Prosimy napisać, kto jedzie i co chcieliby Państwo przeżyć, a przygotujemy program z przewodnikiem dopasowany do terminu, tempa, zainteresowań i oczekiwanego komfortu."
+  },
+  "groupTypes": {
+    "title": "Każdy rodzaj grupy",
+    "intro": "Standardowo proponujemy dobrze prowadzone wakacje przyrodnicze, a nie kurs terenowy z wykładami.",
+    "academicLink": "Programy edukacyjne",
+    "items": {
+      "families": {
+        "title": "Rodziny",
+        "body": "Dni wśród przyrody w spokojnym tempie: safari, krótkie spacery, obserwacja ptaków, punkty widokowe, lokalna kuchnia i dość czasu na odpoczynek dla osób w różnym wieku.",
+        "photo": {
+          "alt": "Grupa w drewnianej łodzi, odpychanej żerdzią, płynie powoli przez namorzyny",
+          "caption": "Łodzią przez namorzyny, styczeń 2012"
+        }
+      },
+      "friends": {
+        "title": "Przyjaciele i grupy prywatne",
+        "body": "Osobny wyjazd w Państwa terminie, z przewodnikiem tylko dla grupy, trasą ułożoną według zainteresowań i rytmem dnia, który sami Państwo wybierają.",
+        "photo": {
+          "alt": "Grupa przy długim stole je południowoindyjski obiad podany na liściach bananowca",
+          "caption": "Obiad w trasie, styczeń 2012"
+        }
+      },
+      "clubs": {
+        "title": "Kluby i stowarzyszenia",
+        "body": "Grupy ornitologiczne, fotograficzne i przyrodnicze: wybrane ptaki, ssaki, motyle lub tematy makro, sesje w półmroku lasu deszczowego i cierpliwe wsparcie w terenie.",
+        "photo": {
+          "alt": "Obserwatorzy ptaków z lornetkami, lunetą i notesami przy murku nad jeziorem",
+          "caption": "Obserwacja ptaków nad jeziorem, styczeń 2012"
+        }
+      },
+      "companies": {
+        "title": "Firmy i wyjazdy integracyjne",
+        "body": "Czas blisko natury, dni zespołowe, obserwacja zwierząt z bazą w ośrodku, szlaki krajobrazowe i leśne spacery z przewodnikiem, zaplanowane według Państwa harmonogramu.",
+        "photo": {
+          "alt": "Grupa idzie trawiastym grzbietem powyżej lasu shola, w tle góry",
+          "caption": "Spacer powyżej lasu shola, styczeń 2012"
+        }
+      },
+      "international": {
+        "title": "Goście z zagranicy",
+        "body": "Informacje o trasie, planowanie pod kątem wygody i obserwacja przyrody z przewodnikiem dopasowana do godzin Państwa lotów.",
+        "photo": {
+          "alt": "Goście z zagranicy o świcie obserwują ptaki ze spokojnej leśnej drogi, z przewodnikiem i lunetą",
+          "caption": "Obserwacja ptaków przy drodze o świcie, styczeń 2012"
+        }
+      },
+      "schools": {
+        "title": "Szkoły i uczelnie",
+        "body": "Krótkie moduły, kursy terenowe i obozy młodzieżowe prowadzone przez przyrodników, którzy uczyli nauk o środowisku.",
+        "photo": {
+          "alt": "Studenci siedzą i stoją na leśnej drodze, robiąc z prowadzącymi notatki terenowe",
+          "caption": "Notatki terenowe na leśnej drodze, styczeń 2010"
+        }
+      }
+    }
+  },
+  "sampleDay": {
+    "title": "Przykładowy dzień grupy",
+    "lede": "To tylko przykład. Rytm dnia zależy od pory roku, pogody, zezwoleń, wieku uczestników i energii grupy.",
+    "caption": "Przykładowy dzień programu dla grupy",
+    "rows": [
+      {
+        "time": "06:00–09:00",
+        "what": "Safari z przewodnikiem, obserwacja ptaków, spacer po mokradłach lub w lesie, gdy zwierzęta są najbardziej aktywne"
+      },
+      {
+        "time": "09:00–11:00",
+        "what": "Śniadanie, uzupełnianie listy gatunków i czas wolny"
+      },
+      {
+        "time": "11:00–13:00",
+        "what": "W zależności od regionu: wieś, ciekawy krajobraz, rzeka, las, plantacja herbaty lub przypraw albo punkt widokowy"
+      },
+      {
+        "time": "13:00–15:30",
+        "what": "Obiad i odpoczynek w najgorętszej lub najbardziej deszczowej części dnia"
+      },
+      {
+        "time": "15:30–18:00",
+        "what": "Spacer skrajem lasu, przejazd safari, sesja fotograficzna, wizyta na mokradłach lub przejażdżka widokowa"
+      },
+      {
+        "time": "Po kolacji",
+        "what": "Opcjonalny nocny spacer: żaby, gady, sowy, ćmy i odgłosy lasu deszczowego, tam gdzie pozwalają na to przepisy"
+      }
+    ]
+  },
+  "customise": {
+    "title": "Co można dopasować",
+    "intro": "Każdy program na zamówienie planujemy z uwzględnieniem wielkości grupy, wieku i sprawności uczestników, pogody, dostępu do lasu, czasu przejazdów, potrzeb żywieniowych i bezpiecznej obserwacji zwierząt.",
+    "options": [
+      {
+        "term": "Poszukiwane gatunki",
+        "items": [
+          "Tygrysy",
+          "Lamparty",
+          "Słonie",
+          "Dzioborożce",
+          "Endemity Ghatów Zachodnich",
+          "Bażanty",
+          "Żaby i gady",
+          "Motyle",
+          "Storczyki",
+          "Inne osobliwości danego siedliska"
+        ],
+        "note": "Planujemy tak, by szanse były jak największe, ale nigdy nie dajemy gwarancji."
+      },
+      {
+        "term": "Styl wyprawy",
+        "items": [
+          "Spokojne wakacje",
+          "Nastawiona na safari",
+          "Nastawiona na fotografię",
+          "Monsunowa przygoda",
+          "Przyjazna rodzinom",
+          "Edukacyjna"
+        ]
+      },
+      {
+        "term": "Zajęcia",
+        "items": [
+          "Safari jeepem",
+          "Obserwacja ptaków",
+          "Nocne spacery, tam gdzie pozwalają na to przepisy",
+          "Wizyty na mokradłach",
+          "Przystanki przy wodospadach",
+          "Górskie szlaki",
+          "Lokalne targi",
+          "Wspólne uzupełnianie listy gatunków"
+        ]
+      },
+      {
+        "term": "Komfort",
+        "items": [
+          "Kategoria ośrodka",
+          "Intensywność safari",
+          "Trudność spacerów",
+          "Preferencje dotyczące pokoi",
+          "Potrzeby żywieniowe"
+        ]
+      },
+      {
+        "term": "Długość",
+        "items": [
+          "Pół dnia z przewodnikiem",
+          "Wyjazdy weekendowe",
+          "Wyprawy 4–7-dniowe",
+          "Dłuższe trasy przez kilka regionów"
+        ]
+      },
+      {
+        "term": "Co możemy zorganizować",
+        "items": [
+          "Odbiór z lotniska lub dworca, jeśli to możliwe",
+          "Transport między miejscami obserwacji",
+          "Noclegi dobrane do oczekiwanego komfortu i budżetu",
+          "Uwzględnienie potrzeb żywieniowych, w tym posiłki odpowiednie dla wegetarian",
+          "Zezwolenia na wstęp do parków i koordynacja dostępu",
+          "Informacje o trasie, wskazówki dotyczące pakowania i listy poszukiwanych gatunków"
+        ]
+      }
+    ]
+  },
+  "academic": {
+    "title": "Programy edukacyjne, gdy są potrzebne",
+    "intro": "Wśród naszych przyrodników są obecni i dawni wykładowcy nauk o środowisku w Bishop Heber College w Tiruchirappalli, z doświadczeniem w prowadzeniu obozów przyrodniczych i zajęć terenowych dla szkół i uczelni. <link>Poznaj przyrodników</link>",
+    "items": [
+      {
+        "title": "Krótkie moduły",
+        "body": "Programy trwające od trzech do pięciu dni, które przez pracę w terenie wprowadzają w ekologię tropików, obserwację gatunków i ochronę przyrody."
+      },
+      {
+        "title": "Kursy terenowe",
+        "body": "Dłuższe programy dla uczelni: metody terenowe, zapis danych, projekty studenckie i sesje podsumowujące."
+      },
+      {
+        "title": "Obozy młodzieżowe",
+        "body": "Obozy o ustalonym planie, ze spacerami przyrodniczymi dostosowanymi do wieku, zajęciami, nauką obserwacji i wspólną refleksją pod kierunkiem prowadzących."
+      }
+    ],
+    "photos": {
+      "lecture": {
+        "alt": "Studenci i kadra na wykładzie podczas kursu terenowego",
+        "caption": "Wykład podczas kursu terenowego, styczeń 2012"
+      },
+      "shore-notes": {
+        "alt": "Studenci na nadmorskim murze zapisują notatki o ptakach na brzegu",
+        "caption": "Notatki terenowe na wybrzeżu, styczeń 2010"
+      }
+    }
+  },
+  "cta": {
+    "title": "Czego oczekuje Państwa grupa?",
+    "lede": "Prosimy podać termin, liczbę osób, wiek uczestników, zainteresowania, orientacyjny budżet i oczekiwany komfort. Zaproponujemy trasę i program z przewodnikiem.",
+    "healthTitle": "Zdrowie i ubezpieczenie",
+    "healthRequired": "Wymagane od każdego gościa",
+    "healthBody": "Każdy członek grupy, także studenci, uczniowie i kadra, musi mieć kompleksowe podróżne ubezpieczenie medyczne i przed rezerwacją poinformować nas o wszelkich schorzeniach i alergiach.",
+    "healthLink": "Zdrowie, ubezpieczenie i informacje medyczne"
+  }
+}

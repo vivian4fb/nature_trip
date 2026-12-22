@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "Crédits photos et cartes",
+    "description": "Photographes, licences et sources des données cartographiques utilisées sur le site de Wildora Expeditions."
+  },
+  "head": {
+    "title": "Crédits photos et cartes",
+    "lede": "Nous n’utilisons que des images et des données cartographiques dont nous avons le droit de nous servir. Voici d’où vient chacune d’elles."
+  },
+  "wildlife": {
+    "heading": "Photos de faune, de flore et d’habitats",
+    "body": "Les photos d’espèces et d’habitats de ce site ont été fournies par l’équipe Wildora, à l’exception de celles créditées ci-dessous. Merci de ne pas réutiliser les photos de l’équipe sans autorisation.",
+    "commons": "Celles-ci proviennent de Wikimedia Commons, sous licences libres. Les versions modifiées sont partagées sous la même licence que l’original."
+  },
+  "landscape": {
+    "heading": "Photos de paysages",
+    "body": "Photos de paysages des itinéraires présentés sur les <link>pages de voyage</link>, issues de Wikimedia Commons sous licences libres. Les versions modifiées sont partagées sous la même licence que l’original.",
+    "photo": "Photo : {author}, <sourceLink>{source}</sourceLink>, <licenceLink>{licence}</licenceLink>",
+    "changes": "Modifications : {changes}."
+  },
+  "maps": {
+    "heading": "Cartes",
+    "body": "Les cartes sont dessinées à partir des données <naturalEarth>Natural Earth</naturalEarth>, qui sont dans le domaine public. Les frontières de l’Inde suivent le jeu de données de Natural Earth établi selon le point de vue de l’Inde. Les tracés d’itinéraires et la position des étapes sont approximatifs et donnés à titre indicatif seulement. Les liens vers les différents lieux s’ouvrent dans <osm>OpenStreetMap</osm> (© les contributeurs d’OpenStreetMap)."
+  },
+  "typefaces": {
+    "heading": "Polices de caractères",
+    "body": "Hanken Grotesk, sous licence SIL Open Font License."
+  },
+  "wrongCredit": "Vous pensez qu’un élément présenté ici vous appartient et qu’il est mal crédité ? <link>Dites-le-nous</link> et nous le corrigerons ou le retirerons."
+}

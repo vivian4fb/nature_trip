@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Arten & Feldgalerie",
+    "description": "Die Tiere, nach denen unsere Naturkundigen suchen: Endemiten der Westghats, Frösche im Monsun und Großkatzen der Tigerreservate, mit Feldaufnahmen."
+  },
+  "hero": {
+    "title": "Die Tiere, <accent>nach denen wir suchen</accent>",
+    "lede": "Endemische Vögel und Säugetiere der Westghats, Frösche und Reptilien der Monsunzeit, Tag- und Nachtfalter, Waldpflanzen und die großen Säugetiere der Tigerreservate. Wählen Sie eine Gruppe, um {count} {count, plural, one {Feldaufnahme} other {Feldaufnahmen}} zu filtern."
+  },
+  "credits": "Feldaufnahmen vom Wildora-Team. <link>Bildnachweise</link>",
+  "filter": {
+    "label": "Nach Gruppe filtern"
+  },
+  "tabs": {
+    "All": "Alle",
+    "Birds": "Vögel",
+    "Mammals": "Säugetiere",
+    "Reptiles": "Reptilien",
+    "Amphibians": "Amphibien",
+    "Butterflies & Moths": "Tag- & Nachtfalter",
+    "Invertebrates": "Wirbellose",
+    "Flora": "Pflanzen"
+  },
+  "categories": {
+    "Birds": "Vögel",
+    "Mammals": "Säugetiere",
+    "Reptiles": "Reptilien",
+    "Amphibians": "Amphibien",
+    "Butterflies": "Schmetterlinge",
+    "Flora": "Pflanzen"
+  },
+  "focus": {
+    "title": "Arten im Fokus",
+    "endemic": "Endemisch",
+    "threatened": "Bedroht",
+    "habitat": "Lebensraum",
+    "fieldNote": "Feldnotiz",
+    "show": "{name} anzeigen",
+    "pause": "Automatische Wiedergabe anhalten",
+    "resume": "Automatische Wiedergabe fortsetzen"
+  },
+  "gallery": {
+    "allTitle": "Feldaufnahmen",
+    "count": "{count} {count, plural, one {Aufnahme} other {Aufnahmen}}. Wählen Sie eine aus, um sie zu vergrößern."
+  },
+  "why": {
+    "title": "Warum regionale Besonderheiten zählen",
+    "paragraphs": [
+      "Manche Arten sind weit verbreitete Symboltiere, andere an eine einzige Region, einen Lebensraum, eine Höhenlage oder eine Jahreszeit gebunden. Der Bartaffe und der Nilgiri-Tahr leben in den Westghats und nirgendwo sonst auf der Erde.",
+      "Endemische und bedrohte Arten sind besonders wichtig, weil sie auf bestimmte Lebensräume angewiesen sind. Werden diese Lebensräume geschädigt, gibt es anderswo vielleicht keine zweite Chance.",
+      "Auf unseren Reisen suchen wir nach den endemischen und regional besonderen Arten, die je nach Route und Jahreszeit wahrscheinlich sind, und beobachten sie rücksichtsvoll und naturschonend."
+    ]
+  },
+  "ethics": {
+    "title": "Verantwortungsvolle Wildtierbeobachtung",
+    "doTitle": "Das tun wir",
+    "do": [
+      "Sicheren, respektvollen Abstand zu Wildtieren halten",
+      "Rücksichtsvoll fotografieren, ohne Tiere für ein Bild zu bedrängen",
+      "Vermitteln, wie man Arten nach Aussehen und Stimme bestimmt",
+      "Das Verhalten der Tiere und ihre Lebensräume achten",
+      "Parkregeln zu Fahrzeugen, Routen und Zeiten einhalten"
+    ],
+    "dontTitle": "Das tun wir nicht",
+    "dont": [
+      "Vögel mit abgespielten Vogelstimmen anlocken",
+      "Tiere beim Nisten oder bei der Fortpflanzung stören",
+      "Wildtiere anfassen, anfüttern oder bedrängen",
+      "Tiere, Pflanzen oder Eier sammeln",
+      "Für Fotos die Vegetation zertreten"
+    ]
+  },
+  "cta": {
+    "title": "Suchen Sie etwas Bestimmtes?",
+    "lede": "Sagen Sie uns, welche Arten Sie am liebsten sehen möchten. Wir sagen Ihnen, welche Reise und welche Jahreszeit die besten Chancen bieten.",
+    "browseTrips": "Reisen ansehen",
+    "askWhatsApp": "Per WhatsApp fragen",
+    "whatsappMessage": "Hallo Wildora, ich hoffe, eine bestimmte Art zu sehen. Welche Reise würde passen?"
+  },
+  "index": {
+    "summary": "Alle {count} fotografierten Arten und Lebensräume: Namen, Status und Verbreitung",
+    "intro": "Die Notizen zu allen Fotos oben in einer Liste. Der Status folgt der Roten Liste der IUCN, sofern dort ein Eintrag besteht."
+  }
+}

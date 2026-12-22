@@ -1,0 +1,155 @@
+{
+  "journeyCta": "Der 10-Tage-Route folgen",
+  "hero": {
+    "label": "Naturkundlich geführte Expeditionen",
+    "title": "Entdecken Sie <accent>Indiens Wildnis.</accent>",
+    "lede": "Erkunden Sie in kleinen Gruppen und mit einheimischen Naturkundigen die Regenwälder, das Berggrasland und das Tigerland der Westghats.",
+    "tripsCta": "Reisen entdecken",
+    "routeCta": "10-Tage-Route",
+    "photos": {
+      "tiger-cub-resting": "Ein junger Königstiger liegt auf dem Waldboden und blickt direkt in die Kamera",
+      "white-throated-kingfisher": "Ein Braunliest mit leuchtend blauen Flügeln sitzt auf einem Baumstumpf",
+      "asian-elephant": "Ein Asiatischer Elefant auf einem sonnigen Waldweg",
+      "indian-leopard": "Ein Indischer Leopard ruht auf einem Ast"
+    }
+  },
+  "stats": {
+    "label": "Wildora in Zahlen",
+    "years": {
+      "label": "Jahre im Feld",
+      "note": "Forschung zu Vögeln, Schmetterlingen, Säugetieren und Tropenwäldern, ein großer Teil davon in den Ghats."
+    },
+    "species": {
+      "label": "Erfasste Arten",
+      "note": "Vögel, Schmetterlinge, Säugetiere, Reptilien und Frösche."
+    },
+    "groupSize": {
+      "label": "Maximale Gruppengröße",
+      "note": "Alle kommen am Spektiv an die Reihe, und das Tempo passt zur Gruppe."
+    }
+  },
+  "species": {
+    "title": "Was in diesen Bergen lebt",
+    "lede": "Viele dieser Arten gibt es nur in den Westghats. Wählen Sie ein Foto, um die Feldnotizen zu lesen.",
+    "all": "Alle Arten und Feldaufnahmen",
+    "items": {
+      "nilgiri-tahr": {
+        "name": "Nilgiri-Tahr",
+        "where": "Eravikulam, Endemiten-Reise, Tag 4"
+      },
+      "malabar-trogon": {
+        "name": "Malabartrogon",
+        "where": "Thattekad, Endemiten-Reise, Tag 1"
+      },
+      "malabar-pit-viper": {
+        "name": "Malabar-Grubenotter",
+        "where": "Regenwaldnächte im Monsun"
+      },
+      "nilgiri-flycatcher": {
+        "name": "Nilgirischnäpper",
+        "where": "Eravikulam und Ooty, Endemiten-Reise, Tage 4 und 8"
+      },
+      "indian-giant-squirrel": {
+        "name": "Königsriesenhörnchen",
+        "where": "Anamalai-Berge, Endemiten-Reise, Tag 6"
+      },
+      "large-scaled-pit-viper": {
+        "name": "Großschuppige Grubenotter",
+        "where": "Regenwaldnächte im Monsun"
+      },
+      "malabar-parakeet": {
+        "name": "Taubensittich",
+        "where": "Route der Endemiten-Reise"
+      },
+      "golden-backed-frog": {
+        "name": "Goldrückenfrosch",
+        "where": "Regenwaldnächte im Monsun"
+      }
+    }
+  },
+  "speciesIndex": {
+    "filterLabel": "Arten filtern",
+    "endemic": "Endemisch",
+    "groups": {
+      "all": "Alle",
+      "birds": "Vögel",
+      "mammals": "Säugetiere",
+      "reptilesFrogs": "Reptilien & Frösche"
+    }
+  },
+  "guides": {
+    "title": "Ihre Guides",
+    "lede": "Jahrzehnte der Feldforschung in den Westghats, weitergegeben auf einem Waldpfad und in Ihrem Tempo.",
+    "cta": "Unsere Naturkundigen kennenlernen"
+  },
+  "field": {
+    "title": "Lange vor Wildora",
+    "lede": "Seit Jahren führen wir Gruppen in diese Wälder. Mit dem Heber Au Sable Institute of Environmental Studies am Bishop Heber College haben wir Feldkurse für Studierende aus den USA und Großbritannien geleitet; der Kurs „Ecology of Indian Tropics“ des Instituts findet seit 1995 statt. Diese Fotos stammen aus unseren Kursen von 2010 und 2012.",
+    "link": "Feldkurse für Schulen und Universitäten",
+    "photos": {
+      "roadside-birding": {
+        "alt": "Eine Feldkursgruppe beobachtet am Straßenrand unter hohen Bäumen Vögel, neben ihr ein Spektiv auf dem Stativ",
+        "caption": "Vogelbeobachtung an der Straße bei Tagesanbruch, Januar 2012"
+      },
+      "forest-notes": {
+        "alt": "Studierende stehen auf einem Waldweg um ihre Lehrkraft und schreiben Feldnotizen",
+        "caption": "Feldnotizen auf einem Waldweg, Januar 2010"
+      },
+      "mangrove-boat": {
+        "alt": "Ein Boot mit Studierenden wird durch die Mangroven gestakt",
+        "caption": "Mit dem Boot durch die Mangroven, Januar 2012"
+      },
+      "lake-birding": {
+        "alt": "Ein Guide sucht mit dem Fernglas einen See ab, während Studierende neben einem Spektiv Notizen machen",
+        "caption": "Vogelbeobachtung an einem See, Januar 2012"
+      },
+      "shared-lunch": {
+        "alt": "Studierende und Naturkundige essen gemeinsam an einem langen Tisch südindisch zu Mittag",
+        "caption": "Mittagessen unterwegs, Januar 2012"
+      }
+    }
+  },
+  "trips": {
+    "title": "Wählen Sie Ihre Expedition",
+    "lede": "In kleinen Gruppen zu festen Terminen oder auf denselben Routen privat zu Ihrem Wunschtermin.",
+    "days": "{count, plural, one {# Tag} other {# Tage}}",
+    "nextDepartures": "Nächste Termine",
+    "comingSoon": "Demnächst",
+    "difficulty": {
+      "Easy": "Leicht",
+      "Moderate": "Mittel",
+      "Challenging": "Anspruchsvoll"
+    },
+    "all": "Alle Reisen & Termine"
+  },
+  "seasons": {
+    "title": "Wann reisen?",
+    "lede": "Jede Reise folgt ihrer Saison. Den Kalender bestimmen die Schließzeiten der Parks und der Monsun, nicht wir.",
+    "caption": "Monate, in denen die einzelnen Reisen stattfinden",
+    "trip": "Reise",
+    "monthInitials": ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"],
+    "months": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
+    "runs": "{month}: findet statt",
+    "noDepartures": "{month}: keine Termine",
+    "cta": "Warum diese Monate",
+    "shortTitles": {
+      "western-ghats-endemics": "Endemiten der Westghats",
+      "monsoon-rainforest-nights": "Regenwaldnächte im Monsun",
+      "central-india-big-cats": "Großkatzen Zentralindiens",
+      "himalaya-birds-mountain-wildlife": "Vögel des Himalaya"
+    }
+  },
+  "contact": {
+    "title": "Erzählen Sie uns, was Sie gern sehen möchten.",
+    "lede": "Sie erhalten eine persönliche Antwort aus unserem naturkundlichen Team, mit Terminen, einem Routenvorschlag und einer ehrlichen Einschätzung, was Sie wahrscheinlich antreffen.",
+    "plan": "Reise planen",
+    "whatsappMessage": "Hallo Wildora! Wir hätten gern Hilfe bei der Planung einer Naturreise.",
+    "whatsapp": "Per WhatsApp schreiben"
+  },
+  "reviews": {
+    "title": "Was unsere Gäste sagen",
+    "lede": "Stimmen zu den universitären Feldkursen, die unser Team vor Wildora in Südindien geleitet hat.",
+    "preview": "Entwicklungsvorschau: Dies sind Layoutbeispiele, keine echten Bewertungen. Auf der Live-Website bleibt dieser Abschnitt ausgeblendet, bis echte Gästebewertungen in lib/data.ts eingetragen sind.",
+    "rated": "Bewertung: {rating} von 5"
+  }
+}

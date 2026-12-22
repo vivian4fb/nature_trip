@@ -1,0 +1,718 @@
+{
+ "common-indian-toad": {
+  "name": "Ropucha azjatycka",
+  "about": "Ropucha ogrodów, pól i miast. Rozmnaża się podczas monsunu, gdy jej czarne kijanki wypełniają kałuże i sadzawki. Pod koniec deszczów masowo pojawiają się młode ropuchy.",
+  "status": "Najmniejszej troski (IUCN, 2023)",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "green-frog": {
+  "name": "Zielona żaba wodna",
+  "about": "Żaba prowadząca głównie wodny tryb życia, w stawach, zbiornikach i na polach ryżowych; rzadko spotykana z dala od wody.",
+  "range": "Azja Południowa"
+ },
+ "painted-frog": {
+  "name": "Żaba malowana",
+  "about": "Pękata, ryjąca żaba, która w dzień kryje się w glebie lub ściółce i żywi się mrówkami oraz termitami. Takie żaby rozmnażają się na początku pory deszczowej, gdy samce odzywają się z rozlewisk.",
+  "range": "Azja Południowa"
+ },
+ "bar-headed-goose": {
+  "name": "Gęś tybetańska",
+  "about": "Gniazduje nad górskimi jeziorami Azji Środkowej i przelatuje nad Himalajami, by zimować w Indiach, gdzie często żeruje na polach uprawnych. Jej krew wyjątkowo sprawnie przenosi tlen, co pomaga w locie na dużych wysokościach.",
+  "size": "Długość 71–76 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Gniazduje w Azji Środkowej; zimuje w Azji Południowej, na południe po Półwysep Indyjski"
+ },
+ "blue-bearded-bee-eater": {
+  "name": "Żołna brodata",
+  "about": "Duża żołna, która woli śródleśne polany na wzgórzach niż otwarte tereny. Długie niebieskie pióra na gardle potrafi nastroszyć w brodę, od której pochodzi jej nazwa.",
+  "size": "Długość 31–35 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Subkontynent indyjski i część Azji Południowo-Wschodniej"
+ },
+ "blue-tailed-bee-eater": {
+  "name": "Żołna modrosterna",
+  "about": "Zwykle widuje się ją w pobliżu wody, gdy chwyta w locie pszczoły, osy i ważki, a przed połknięciem uderza nimi o gałąź. Gniazduje w koloniach, w norach wykopanych w piaszczystych brzegach rzek.",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "collared-dove": {
+  "name": "Sierpówka",
+  "about": "Ta sama sierpówka, która w XX wieku rozprzestrzeniła się w Europie i w 1952 roku dotarła do Wielkiej Brytanii. Jej łacińska nazwa decaocto, po grecku „osiemnaście”, naśladuje trójsylabowe gruchanie.",
+  "size": "Długość około 32 cm; rozpiętość skrzydeł 47–55 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Europa, Afryka Północna i Azja; introdukowana w Ameryce Północnej"
+ },
+ "dusky-eagle-owl": {
+  "name": "Puchacz brunatny",
+  "about": "Duża, szarobrązowa sowa z „uszami” z piór, często spotykana na starych drzewach w pobliżu wody, wsi i w przydrożnych alejach. Zajmuje stare gniazda z gałęzi zbudowane przez inne duże ptaki.",
+  "size": "Długość 48–53 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Od Pakistanu i Indii na wschód po Azję Południowo-Wschodnią"
+ },
+ "himalayan-whistling-thrush": {
+  "name": "Gwizdokos fioletowy",
+  "about": "Ciemny, fioletowoniebieski ptak z jaśniejszymi niebieskimi cętkami, żyjący nad górskimi strumieniami, gdzie zjada ślimaki, kraby i owady. Jego głośną, gwizdaną pieśń, podobną do ludzkiego gwizdu, słychać o świcie i o zmierzchu.",
+  "size": "Długość 29–35 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Góry Azji Środkowej i Południowej, w tym Himalaje, po Chiny i Azję Południowo-Wschodnią"
+ },
+ "hoopoe": {
+  "name": "Dudek",
+  "about": "Kroczy po otwartym terenie i co chwila przystaje, by sondować glebę na całą długość swojego długiego, zakrzywionego dzioba. Od jego miękkiego „up-up-up” pochodzi prawdopodobnie łacińska nazwa Upupa.",
+  "size": "Długość 25–32 cm; rozpiętość skrzydeł 44–48 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Europa, Azja i Afryka"
+ },
+ "indian-roller": {
+  "name": "Kraska orientalna",
+  "about": "Często przesiaduje na przydrożnych przewodach i drzewach w otwartym krajobrazie; błękit jej skrzydeł w spoczynku jest matowy, ale w locie intensywny. Jest ptakiem stanowym trzech indyjskich stanów.",
+  "size": "Długość 30–34 cm; rozpiętość skrzydeł 65–74 cm",
+  "status": "Bliski zagrożenia (IUCN)",
+  "range": "Od Azji Zachodniej po subkontynent indyjski"
+ },
+ "white-throated-kingfisher": {
+  "name": "Łowiec krasnodzioby",
+  "about": "Często poluje daleko od wody, chwytając kraby, jaszczurki, żaby, gryzonie, a nawet małe ptaki. W sezonie lęgowym samce wczesnym rankiem głośno odzywają się z dachów, przewodów i innych wysokich miejsc.",
+  "size": "Długość 27–28 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Od Synaju na wschód przez subkontynent indyjski po Chiny i Indonezję"
+ },
+ "legge-s-hawk-eagle": {
+  "name": "Wojownik jarzębaty",
+  "about": "Duży, czubaty orzeł leśny z południowo-zachodnich Indii i Sri Lanki, dawniej uznawany za podgatunek wojownika górskiego. Potrafi upolować zdobycz tak ciężką jak paw indyjski.",
+  "size": "Długość 67–86 cm; samice większe od samców",
+  "range": "Południowo-zachodnie Indie i Sri Lanka",
+  "endemicTo": "Ghaty Zachodnie i Sri Lanka"
+ },
+ "lesser-yellownape-woodpecker": {
+  "name": "Dzięcioł żółtoczuby",
+  "about": "Nazwę zawdzięcza jaskrawożółtemu czubowi na karku; samce mają też czerwień nad okiem i czerwony „wąs”. Długim językiem potrafi błyskawicznie chwytać owady.",
+  "size": "Długość około 27 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Subkontynent indyjski i Azja Południowo-Wschodnia"
+ },
+ "montagu-s-harrier": {
+  "name": "Błotniak łąkowy",
+  "about": "Jego angielska nazwa, Montagu’s harrier, upamiętnia brytyjskiego przyrodnika George’a Montagu. Ptaki ze wschodniej części areału lęgowego zimują w Indiach, polując nisko i lekkim lotem nad trawami i uprawami, wzdłuż stałych tras.",
+  "size": "Długość 43–47 cm; rozpiętość skrzydeł 97–115 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Gniazduje w Europie i Azji Środkowej; zimuje w Afryce i na subkontynencie indyjskim"
+ },
+ "mottled-wood-owl": {
+  "name": "Puszczyk falisty",
+  "about": "Duża sowa bez „uszu” z piór, z delikatnym koncentrycznym prążkowaniem na twarzy. Pary są najgłośniejsze o świcie i o zmierzchu, gdy samiec i samica odzywają się w duecie.",
+  "size": "Długość 41–48 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Głównie Indie: zadrzewienia, ogrody i widne lasy"
+ },
+ "osprey": {
+  "name": "Rybołów",
+  "about": "Wyspecjalizowany łowca ryb: zawisa w powietrzu, po czym spada nogami do przodu i chwyta zdobycz, pomagając sobie odwracalnym palcem zewnętrznym. Zimuje w całej Azji Południowej; jednego ptaka z nadajnikiem założonym w Norwegii śledzono aż do zachodnich Indii.",
+  "size": "Długość 50–66 cm; rozpiętość skrzydeł 127–180 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Niemal cały świat; w Azji Południowej gość zimowy"
+ },
+ "indian-paradise-flycatcher": {
+  "name": "Muchodławka rajska",
+  "about": "Dorosłym samcom wyrastają wstęgi ogonowe długości do 30 cm; występują w odmianie rudej i białej. Samice i młode samce są rude i mają krótki ogon.",
+  "size": "Długość 19–22 cm; u dorosłych samców dodatkowo wstęgi ogonowe do 30 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Subkontynent indyjski, a populacje lęgowe na północ po Azję Środkową"
+ },
+ "indian-peafowl": {
+  "name": "Paw indyjski",
+  "about": "Ptak narodowy Indii. Słynny tren samca to nie ogon, lecz wydłużone pokrywy nadogonowe, które co roku wypadają po monsunie i odrastają mniej więcej do lutego.",
+  "size": "Samce około 1,0–1,2 m długości, z trenem 2,0–2,3 m; samice około 95 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Naturalnie na subkontynencie indyjskim; introdukowany w innych regionach"
+ },
+ "pied-cuckoo": {
+  "name": "Kukułka czarno-biała",
+  "about": "W Indiach jej przylot od dawna uważa się za zapowiedź monsunu. Jest pasożytem lęgowym: składa jaja głównie w gniazdach tymali, które wychowują pisklę.",
+  "size": "Długość około 33–34 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Afryka i południowa Azja"
+ },
+ "plain-prinia": {
+  "name": "Prinia płowa",
+  "about": "Mały ptak śpiewający o długim ogonie, który kryje się w wysokich trawach, trzcinach i zaroślach; zwykle zdradza go powtarzana pieśń „tli-tli-tli”. Zimą ma dłuższy ogon niż w sezonie lęgowym.",
+  "size": "Długość 13–14 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Od Pakistanu i Indii po południowe Chiny i Azję Południowo-Wschodnią"
+ },
+ "purple-heron": {
+  "name": "Czapla purpurowa",
+  "about": "Bardziej skryta niż czapla siwa, przemyka w trzcinowiskach i nieruchomo czeka na ryby i żaby. Dzięki długim palcom może chodzić po pływających roślinach.",
+  "size": "Długość 78–97 cm; rozpiętość skrzydeł 120–152 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Afryka, Europa i Azja"
+ },
+ "red-whiskered-bulbul": {
+  "name": "Bilbil zbroczony",
+  "about": "Czubaty bilbil z czerwoną plamą za okiem i czerwonym podogoniem, pospolity w lasach na wzgórzach i w ogrodach. Introdukowane populacje żyją nawet w Australii, na Mauritiusie i na Florydzie.",
+  "size": "Długość około 20 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Tropikalna Azja; introdukowany w kilku innych krajach"
+ },
+ "indian-rock-eagle-owl": {
+  "name": "Puchacz indyjski",
+  "about": "Duża sowa z „uszami” z piór, zamieszkująca skaliste wzgórza, wąwozy i zarośla, zwykle widywana w parach. W sezonie lęgowym o zmierzchu niesie się jej głębokie, dźwięczne, dwutonowe wołanie.",
+  "size": "Długość 50–56 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Subkontynent indyjski, na południe od Himalajów"
+ },
+ "sri-lanka-bay-owl": {
+  "name": "Puchówka cejlońska",
+  "about": "Mała, wyłącznie nocna sowa wilgotnych lasów wiecznie zielonych, o szlarze w kształcie serca. W Ghatach Zachodnich jest tak skryta, że często o jej obecności świadczy dopiero znalezienie rannego ptaka.",
+  "size": "Długość 23–27 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Ghaty Zachodnie (głównie na południe od Goa) i Sri Lanka",
+  "endemicTo": "Ghaty Zachodnie i Sri Lanka"
+ },
+ "woolly-necked-stork": {
+  "name": "Bocian białoszyi",
+  "about": "Żeruje przeważnie na polach i niechronionych mokradłach, a nie w rezerwatach. Badania wykazały, że w Azji Południowej jest znacznie liczniejszy, niż sądzono, dlatego jego status zmieniono z „narażony” na „bliski zagrożenia”.",
+  "size": "Długość 86–95 cm",
+  "status": "Bliski zagrożenia (IUCN)",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "baronet": {
+  "name": "Baronet",
+  "about": "Gąsienice tego motyla żerują na salu i na tendu (Diospyros melanoxylon), drzewie, z którego liści skręca się papierosy bidi. Zielona gąsienica ma po bokach długie, pierzaste kolce.",
+  "range": "Od niższych Himalajów po południowe Indie; Sri Lanka",
+  "endemicTo": "Subkontynent indyjski"
+ },
+ "common-map": {
+  "name": "Motyl mapowy (Cyrestis)",
+  "about": "Nazwę zawdzięcza cienkim czarnym liniom na jasnych skrzydłach, które przypominają mapę. Pije na wilgotnej ziemi, a w południowych Indiach odnotowano jego migracje.",
+  "size": "Rozpiętość skrzydeł 58–70 mm",
+  "range": "Lasy na wzgórzach od Himalajów po południowy kraniec Indii, na wschód po Chiny i Japonię; unika suchych równin"
+ },
+ "crimson-tip": {
+  "name": "Colotis karminowy",
+  "about": "Mały biały motyl z czerwoną plamą na wierzchołku każdego przedniego skrzydła, bardzo zmienny w ubarwieniu, zwłaszcza u samic. Gąsienice żerują na krzewach z rodziny kaparowatych, takich jak Capparis, Cadaba i Maerua.",
+  "size": "Rozpiętość skrzydeł 45–52 mm",
+  "range": "Od Afryki, Arabii i Iranu po zachodnie i południowe Indie oraz Sri Lankę"
+ },
+ "large-salmon-arab": {
+  "name": "Colotis łososiowy",
+  "about": "Samce są jaśniejsze na terenach pustynnych, a ciemniejsze tam, gdzie regularnie pada. W Indiach gąsienice stwierdzano na krzewach z rodziny kaparowatych, takich jak Cadaba fruticosa, w innych krajach na Capparis.",
+  "range": "Od wschodniego regionu Morza Śródziemnego i Arabii na wschód po Indie i Sri Lankę"
+ },
+ "common-leopard-butterfly": {
+  "name": "Motyl lamparci (Phalanta)",
+  "about": "Motyl lubiący słońce: wygrzewa się z szeroko rozłożonymi skrzydłami i często pije w grupach na wilgotnej ziemi. Podczas monsunu nie występuje w najbardziej deszczowych częściach Indii.",
+  "size": "Rozpiętość skrzydeł 50–55 mm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Afryka Subsaharyjska oraz Azja Południowa i Południowo-Wschodnia, w Himalajach do 3000 m"
+ },
+ "southern-birdwing": {
+  "name": "Południowy motyl ptasioskrzydły",
+  "about": "Gąsienice żerują na pnączach kokornaku (Aristolochia) i gromadzą ich toksyny, dlatego dorosłe motyle są niesmaczne dla drapieżników. Szybują wysoko nad polanami i zlatują do kwiatów, takich jak Ixora i lantana.",
+  "size": "Rozpiętość skrzydeł 140–190 mm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Ghaty Zachodnie i inne części południowych Indii",
+  "endemicTo": "Indie"
+ },
+ "tawny-coster": {
+  "name": "Akrea płowa",
+  "about": "Lata wolno i nisko, a drapieżniki ją omijają: jest niesmaczna, a zaatakowana udaje martwą i wydziela cuchnącą żółtą ciecz. Gąsienice żerują na męczennicach i innych trujących roślinach.",
+  "size": "Rozpiętość skrzydeł 53–64 mm",
+  "range": "Azja Południowa i Południowo-Wschodnia; niedawno dotarła do Australii"
+ },
+ "yellow-pansy": {
+  "name": "Junonia żółta",
+  "about": "Samce mają na każdym tylnym skrzydle lśniącą niebieską plamę w czarnym polu. Zwykle widuje się ją w otwartych zaroślach i na terenach trawiastych.",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Afryka i tropikalna Azja, w tym Indie"
+ },
+ "black-faced-langur": {
+  "name": "Hulman",
+  "about": "Hulmany żyją w stadach i żywią się głównie liśćmi, zarówno na ziemi, jak i na drzewach. Aksisy często trzymają się blisko nich, a oba gatunki reagują nawzajem na swoje głosy alarmowe.",
+  "size": "Głowa i tułów 51–79 cm, ogon dłuższy od ciała",
+  "range": "Subkontynent indyjski"
+ },
+ "blackbuck": {
+  "name": "Antylopa indyjska",
+  "about": "Antylopa otwartych trawiastych równin, zwykle widywana w stadach. Dojrzałe samce ciemnieją do barwy brunatnej lub czarnej i mają długie, spiralnie skręcone rogi; samice są płowe i zwykle bezrogie.",
+  "size": "Wysokość w kłębie 74–84 cm",
+  "status": "Najmniejszej troski (IUCN, 2017)",
+  "range": "Indie i Nepal",
+  "endemicTo": "Subkontynent indyjski"
+ },
+ "chital-herd": {
+  "name": "Aksis",
+  "about": "Stada aksisów są luźne i często zmieniają skład, a poroże noszą tylko byki. Na widok drapieżnika łanie i młode uporczywie szczekają, co często podpowiada przewodnikom, gdzie patrzeć.",
+  "size": "Wysokość w kłębie: byki 90–100 cm, łanie 65–75 cm",
+  "status": "Najmniejszej troski (IUCN, 2015)",
+  "range": "Indie, Nepal, Bhutan, Bangladesz i Sri Lanka",
+  "endemicTo": "Subkontynent indyjski"
+ },
+ "asian-elephant": {
+  "name": "Słoń indyjski",
+  "about": "Największe zwierzę lądowe Azji. Samice i młode wędrują w małych grupach spokrewnionych krów, połączonych luźnymi więziami, a dorosłe byki żyją samotnie lub w tymczasowych grupach kawalerskich.",
+  "size": "Wysokość w kłębie: byki około 2,75 m, krowy około 2,4 m",
+  "status": "Zagrożony (IUCN, 2020)",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "asian-elephant-tusker": {
+  "name": "Słoń indyjski",
+  "about": "U słoni indyjskich duże ciosy wyrastają tylko bykom. Krowy nie mają ich wcale albo mają małe, widoczne tylko przy otwartym pysku; niektóre byki, zwane makhna, również są bez ciosów.",
+  "size": "Byki ważą średnio około 4 ton",
+  "status": "Zagrożony (IUCN, 2020)",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "nilgiri-tahr": {
+  "name": "Nilgiritar",
+  "about": "Dzika górska koza z trawiastych zboczy i urwisk południowych Ghatów Zachodnich. Stada żerują rano i wieczorem, a w ciągu dnia odpoczywają na grzbietach; największa populacja żyje w Eravikulam. Dorosłe samce, takie jak ten, są ciemniejsze od samic i mają na grzbiecie jasną plamę w kształcie siodła, stąd ich angielski przydomek saddleback.",
+  "size": "Samce około 100 cm w kłębie",
+  "status": "Zagrożony (IUCN, 2008)",
+  "range": "Góry Nilgiri i Anamalai, południowe Ghaty Zachodnie",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "indian-gaur": {
+  "name": "Gaur",
+  "about": "Największy z dzikich wołów, ciemnobrązowy, z białymi lub płowymi dolnymi częściami nóg i wysokim grzbietem za łopatkami. Tam, gdzie nikt ich nie niepokoi, stada żerują w dzień pod przewodem starej krowy.",
+  "size": "Średnia wysokość w kłębie od 1,68 m (krowy) do 1,88 m (byki)",
+  "status": "Narażony (IUCN, 2016)",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "indian-giant-squirrel": {
+  "name": "Wiewióra dekańska",
+  "about": "Duża, wielobarwna wiewiórka górnych partii koron, rzadko schodząca na ziemię. Między drzewami skacze na odległość do 6 m, a gniazda buduje wysoko na dużych drzewach.",
+  "size": "Głowa i tułów 25–50 cm, ogon mniej więcej tej samej długości lub dłuższy",
+  "status": "Najmniejszej troski (IUCN, 2016)",
+  "range": "Ghaty Zachodnie, Ghaty Wschodnie i Indie Środkowe",
+  "endemicTo": "Indie"
+ },
+ "indian-leopard": {
+  "name": "Lampart indyjski",
+  "about": "Tam, gdzie żyją tygrysy, lamparty polują na mniejszą zdobycz i trzymają się pogranicza między najlepszymi siedliskami tygrysów a terenami wsi. Zwinnie się wspinają, a spotkania z nimi często trwają krótko.",
+  "size": "Samce około 50–77 kg, samice około 29–34 kg",
+  "status": "Bliski zagrożenia (IUCN, 2025)",
+  "range": "Subkontynent indyjski"
+ },
+ "lion-tailed-macaque": {
+  "name": "Makak lwi",
+  "about": "Czarny makak lasów deszczowych z szarą lub srebrną grzywą wokół twarzy i ogonem zakończonym pędzelkiem jak u lwa. Stada widuje się zwykle wysoko w koronach lasu wiecznie zielonego; są aktywne tylko w dzień.",
+  "size": "Głowa i tułów 42–61 cm; 2–10 kg",
+  "status": "Zagrożony (IUCN, 2020)",
+  "range": "Ghaty Zachodnie",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "slender-loris": {
+  "name": "Lori szary",
+  "about": "Mały, smukły ssak naczelny, aktywny tylko nocą, który powoli i rozważnie porusza się po cienkich gałęziach. W południowych Indiach często spotyka się go w zaroślach akacji i tamaryndowców w pobliżu pól.",
+  "size": "Głowa i tułów 18–26 cm",
+  "status": "Bliski zagrożenia (IUCN, 2022)",
+  "range": "Południowe Indie i Sri Lanka",
+  "endemicTo": "Indie i Sri Lanka"
+ },
+ "sloth-bear": {
+  "name": "Wargacz leniwy",
+  "about": "Kudłaty, czarny niedźwiedź, który żywi się głównie termitami i mrówkami. Nie ma górnych siekaczy, za to ma długie, ruchliwe wargi do wciągania owadów, a matki noszą małe młode na grzbiecie.",
+  "size": "Wysokość w kłębie 60–92 cm; samce 80–145 kg",
+  "status": "Narażony (IUCN, 2020)",
+  "range": "Indie, Nepal i Sri Lanka",
+  "endemicTo": "Subkontynent indyjski"
+ },
+ "smooth-coated-otter": {
+  "name": "Wydrzyca gładkowłosa",
+  "about": "Żyje w grupach liczących do 11 osobników nad rzekami, jeziorami i zbiornikami zaporowymi, żywiąc się głównie rybami. Nad rzeką Moyar u podnóża Nilgiri wybiera skaliste, wartkie odcinki z piaszczystymi brzegami.",
+  "size": "Głowa i tułów 59–64 cm; 7–11 kg",
+  "status": "Narażony (IUCN, 2021)",
+  "range": "Azja Południowa i Południowo-Wschodnia oraz izolowana populacja w Iraku"
+ },
+ "stripe-necked-mongoose": {
+  "name": "Mangusta pręgoszyja",
+  "about": "Mangusta z ciemną pręgą z boku szyi. Jest aktywna w dzień; zjada żaby, kraby, gryzonie, gady i ptaki, a czasem większą zdobycz, na przykład kanczyle i zające.",
+  "size": "Głowa i tułów 46–50 cm",
+  "status": "Najmniejszej troski (IUCN, 2024)",
+  "range": "Ghaty Zachodnie i Sri Lanka",
+  "endemicTo": "Ghaty Zachodnie i Sri Lanka"
+ },
+ "bengal-tiger-on-the-move": {
+  "name": "Tygrys bengalski",
+  "about": "Dorosłe tygrysy żyją samotnie i patrolują swoje rewiry, które znakują zapachem. Na safari pierwszym znakiem, że w pobliżu przemieszcza się tygrys, są często alarmowe szczeknięcia aksisów i głosy hulmanów.",
+  "size": "Wysokość w kłębie 90–110 cm",
+  "status": "Zagrożony (IUCN, 2022)",
+  "range": "Indie, Nepal, Bhutan i Bangladesz"
+ },
+ "tiger-cub-resting": {
+  "name": "Tygrys bengalski",
+  "about": "Młode tygrysy pozostają z matką mniej więcej do dwóch lat i uczą się polować, a potem odchodzą w poszukiwaniu własnych rewirów.",
+  "size": "Dorosłe 90–110 cm w kłębie",
+  "status": "Zagrożony (IUCN, 2022)",
+  "range": "Indie, Nepal, Bhutan i Bangladesz"
+ },
+ "tiger-cub": {
+  "name": "Tygrys bengalski",
+  "about": "Młody tygrys może po raz pierwszy sam upolować zdobycz w wieku około 11 miesięcy, ale zostaje z matką do 18.–24. miesiąca życia. Młode samce zwykle usamodzielniają się wcześniej niż samice.",
+  "size": "Dorosłe samce w Indiach Środkowych ważą średnio około 190 kg",
+  "status": "Zagrożony (IUCN, 2022)",
+  "range": "Indie, Nepal, Bhutan i Bangladesz"
+ },
+ "tigress-with-cubs": {
+  "name": "Tygrys bengalski",
+  "about": "Tygrysica wychowuje młode sama, zwykle dwa lub trzy w miocie. Zostają z nią około dwóch lat, po czym opuszczają jej rewir, by zająć własne.",
+  "size": "Dorosłe samice w Indiach Środkowych ważą średnio około 132 kg",
+  "status": "Zagrożony (IUCN, 2022)",
+  "range": "Indie, Nepal, Bhutan i Bangladesz"
+ },
+ "bengal-tiger": {
+  "name": "Tygrys bengalski",
+  "about": "Według szacunków z 2022 roku w Indiach żyje na wolności od 3167 do 3682 tygrysów, a mniejsze populacje występują w Nepalu, Bhutanie i Bangladeszu. Każdy dorosły osobnik ma własny rewir, który znakuje zapachem.",
+  "size": "Długość całkowita z ogonem: samce 2,8–3,1 m, samice 2,6–2,9 m",
+  "status": "Zagrożony (IUCN, 2022)",
+  "range": "Indie, Nepal, Bhutan i Bangladesz"
+ },
+ "atlas-moth": {
+  "name": "Pawica atlas",
+  "about": "Dorosłe osobniki nie mają sprawnego aparatu gębowego i żyją krótko, wyłącznie dzięki tłuszczowi zgromadzonemu w stadium gąsienicy. Haczykowate wierzchołki przednich skrzydeł przypominają głowy węży, a ruch skrzydeł wzmacnia to podobieństwo.",
+  "size": "Rozpiętość skrzydeł 250–300 mm",
+  "range": "Azja Południowa, Wschodnia i Południowo-Wschodnia"
+ },
+ "indian-moon-moth": {
+  "name": "Księżycówka indyjska",
+  "about": "Dorosłe osobniki nie mają sprawnego aparatu gębowego i żyją tylko około tygodnia. Gąsienice żerują na wielu drzewach i krzewach, m.in. na różaneczniku, wiśni, orzechu włoskim i ambrowcu.",
+  "range": "Od Indii na wschód po Japonię, na południe po Sri Lankę i Borneo"
+ },
+ "bamboo-forest": {
+  "name": "Las bambusowy",
+  "about": "Bambusy to olbrzymie trawy, które rosną kępami w wilgotnych i suchych lasach zrzucających liście. Wiele gatunków zakwita dopiero po dziesiątkach lat, często wszystkie rośliny naraz, a potem obumiera.",
+  "range": "Wilgotne i suche lasy zrzucające liście w całych Indiach",
+  "feature": "Bambus Dendrocalamus strictus, pospolity w suchym lesie, osiąga 6–18 m wysokości"
+ },
+ "dry-deciduous-forest": {
+  "name": "Suchy las zrzucający liście",
+  "about": "Drzewa takie jak tek, Anogeissus latifolia i kadzidla indyjska (Boswellia serrata) zrzucają liście na czas suchej zimy i wiosny. Większość deszczu spada podczas monsunu, od czerwca do września.",
+  "range": "Wyżyna Dekan i Indie Środkowe, w cieniu opadowym Ghatów Zachodnich",
+  "feature": "W Indiach Środkowych ostoja tygrysa, cyjona, wargacza leniwego i gaura"
+ },
+ "indian-coral-tree": {
+  "name": "Erytryna zmienna",
+  "about": "Cierniste drzewo zrzucające liście, które kwitnie pod koniec zimy lub wczesną wiosną, zanim pojawią się nowe liście. Ma gęste skupienia szkarłatnych kwiatów.",
+  "size": "Wysokość do 27 m",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Od Afryki Wschodniej i subkontynentu indyjskiego po północną Australię i Fidżi"
+ },
+ "evergreen-forest": {
+  "name": "Las wiecznie zielony",
+  "about": "Wysoki, wielowarstwowy las, w którym korony drzew są zielone przez cały rok. W Ghatach Zachodnich rośnie na obficie zlewanych deszczem zachodnich stokach, które przyjmują pełną siłę monsunu południowo-zachodniego.",
+  "range": "Ghaty Zachodnie, północno-wschodnie Indie oraz Andamany i Nikobary",
+  "feature": "Zwarte korony bez okresu bezlistnego; roczne opady w Ghatach Zachodnich wynoszą od około 1 do 9 m"
+ },
+ "flame-of-the-forest": {
+  "name": "Płomień lasu",
+  "about": "Kwitnie pod koniec zimy i wiosną, gdy większość liści już opadła, choć nie co roku. Z pomarańczowoczerwonych kwiatów wyrabiano dawniej barwnik na święto Holi.",
+  "size": "Wysokość do 15 m",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "glory-lily": {
+  "name": "Glorioza wspaniała",
+  "about": "Pnącze, które czepia się podpór wąsami na końcach liści i kwitnie w porze deszczowej. Jest kwiatem stanowym Tamil Nadu, a większość części rośliny jest silnie trująca.",
+  "size": "Pnące pędy do 3–4 m długości",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Afryka oraz tropikalna Azja Południowa i Południowo-Wschodnia"
+ },
+ "grassland-shola-mosaic": {
+  "name": "Mozaika muraw i lasów shola",
+  "about": "Las shola wypełnia osłonięte doliny, a murawy pokrywają zbocza. Mozaika jest ostoją nilgiritara; zagrażają jej akacje i eukaliptusy rozprzestrzeniające się z plantacji.",
+  "range": "Wysokie pasma południowych Ghatów Zachodnich, m.in. góry Nilgiri, Anamalai i Palani",
+  "endemicTo": "Ghaty Zachodnie",
+  "feature": "Pyłki z torfowisk Nilgiri sugerują, że mozaika istniała już 35 000 lat temu"
+ },
+ "montane-shola-forest": {
+  "name": "Górski las shola",
+  "about": "Płaty niskiego, skarłowaciałego lasu wiecznie zielonego w osłoniętych, wysoko położonych dolinach. Lasy shola dobrze zatrzymują wodę i dają początek wielu strumieniom i rzekom Ghatów Zachodnich.",
+  "range": "Południowe i środkowe Ghaty Zachodnie, od gór Nilgiri, Anamalai i Palani po Kudremukh",
+  "endemicTo": "Ghaty Zachodnie",
+  "feature": "Skarłowaciały las górski, przeważnie powyżej 2000 m, lokalnie już od około 1600 m"
+ },
+ "nilgiri-rhododendron": {
+  "name": "Różanecznik nilgiryjski",
+  "about": "Rośnie w rozproszeniu na otwartych, wysoko położonych murawach, gdzie znosi silne wiatry i pożary traw. Przypuszcza się, że dotarł w te góry z Himalajów w chłodnych okresach epoki lodowcowej.",
+  "size": "Drzewo do 10 m",
+  "range": "Góry Nilgiri, Anamalai i Palani",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "bronze-backed-tree-snake": {
+  "name": "Dendrelaf brązowogrzbiety",
+  "about": "Smukły wąż nadrzewny, aktywny w dzień, który wśród gałęzi poluje na gekony, jaszczurki, żaby i małe ptaki. Nie jest jadowity i nie zagraża ludziom.",
+  "size": "Długość do około 1,15 m",
+  "status": "Najmniejszej troski (IUCN, 2021)",
+  "range": "Indie, Sri Lanka, Nepal, Bangladesz i Pakistan"
+ },
+ "indian-chameleon": {
+  "name": "Kameleon indyjski",
+  "about": "Powolny, kołyszący się mieszkaniec krzewów i drzew, który chwyta owady długim, lepkim językiem. Jak inne kameleony przytrzymuje się stopami podobnymi do szczypiec i chwytnym ogonem, a każdym okiem porusza niezależnie.",
+  "size": "Tułów do około 18 cm oraz ogon do około 20 cm",
+  "status": "Najmniejszej troski (IUCN, 2014)",
+  "range": "Indie, Sri Lanka i Pakistan",
+  "endemicTo": "Subkontynent indyjski"
+ },
+ "common-skink": {
+  "name": "Scynk (Eutropis)",
+  "about": "Ciepłolubny scynk, aktywny w dzień; często widać, jak wygrzewa się lub żeruje na skałach i odsłoniętej ziemi, zanim umknie do kryjówki. W Indiach występuje kilka podobnych gatunków z rodzaju Eutropis.",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "monitor-lizard": {
+  "name": "Waran",
+  "about": "Duża jaszczurka, aktywna w dzień, która rano często wygrzewa się w słońcu na pniu drzewa lub skale. Warany mają bystry wzrok i zwykle oddalają się na długo przed tym, zanim człowiek podejdzie blisko."
+ },
+ "indian-star-tortoise": {
+  "name": "Żółw gwiaździsty",
+  "about": "Żółw lądowy suchych terenów i krzewiastych lasów, z wysokim pancerzem w gwiaździsty wzór, który pomaga mu odwrócić się z powrotem na nogi. Kłusownictwo na potrzeby handlu zwierzętami domowymi sprawiło, że w 2019 roku objęto go pełną ochroną w załączniku I CITES.",
+  "size": "Długość do około 25 cm",
+  "status": "Narażony (IUCN, 2020)",
+  "range": "Indie, Sri Lanka i Pakistan",
+  "endemicTo": "Subkontynent indyjski"
+ },
+ "giant-wood-spider": {
+  "name": "Prządka olbrzymia",
+  "about": "Samice przędą duże, pionowe sieci ze złotożółtej nici, zwykle o średnicy 0,5–1 m. Samce są przy nich maleńkie i łatwo je przeoczyć.",
+  "size": "Ciało samicy do 50 mm; samce 4–10 razy mniejsze",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Od Azji Południowej, Wschodniej i Południowo-Wschodniej po Australię"
+ },
+ "indian-red-scorpion": {
+  "name": "Indyjski skorpion czerwony",
+  "about": "Aktywny nocą, często spotykany we wsiach i wokół nich. Jego ukłucie wymaga natychmiastowej pomocy medycznej, zwłaszcza u dzieci, ale leczenie szpitalne prazosyną wyraźnie zmniejszyło liczbę zgonów.",
+  "size": "Długość ciała 50–90 mm",
+  "range": "Większość Indii, wschodni Pakistan i nizinny Nepal; niedawno stwierdzony na Sri Lance",
+  "endemicTo": "Subkontynent indyjski"
+ },
+ "man-faced-stink-bug": {
+  "name": "Tarczówka o ludzkiej twarzy",
+  "about": "Nazwę zawdzięcza wzorowi na grzbiecie, który przypomina twarz. Zbiera się w duże grupy na krzewach; w północnych Ghatach Zachodnich stwierdzano takie skupiska na krzewach Ixora i innych roślinach leśnych.",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "bronze-frog": {
+  "name": "Żaba brązowa",
+  "about": "Wszystkie podobne żaby uważano kiedyś za jeden gatunek, Indosylvirana temporalis (ang. bronzed frog). Badanie z 2014 roku podzieliło je na kilka gatunków: właściwy żyje tylko na Sri Lance, a indyjskie należą do spokrewnionych gatunków z rodzaju Indosylvirana."
+ },
+ "golden-backed-frog": {
+  "name": "Żaba złotogrzbieta",
+  "about": "Jedna z kilku bardzo podobnych do siebie żab złotogrzbietych południowych Indii i Sri Lanki, zwykle spotykana w pobliżu wody. Kilka z nich opisano dopiero w 2014 roku, a wiele trudno oznaczyć w terenie.",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "broad-tailed-grassbird": {
+  "name": "Pokrzewik szerokosterny",
+  "about": "Skryty ptak śpiewający wysokich traw w wyższych partiach gór. W sezonie lęgowym samce wzlatują w powietrze i wykonują trel podobny do skowrończego, w trzepoczącym locie, z rozłożonym ogonem.",
+  "size": "Długość około 18 cm",
+  "status": "Bliski zagrożenia (IUCN)",
+  "range": "Górskie murawy Ghatów Zachodnich",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "flame-throated-bulbul": {
+  "name": "Bilbil rubinowy",
+  "about": "Ptak stanowy Goa, z czarną głową, białym okiem i pomarańczowoczerwonym gardłem. Małe grupy żywią się jagodami i owadami w lesie wiecznie zielonym, czasem w stadach mieszanych z innymi gatunkami.",
+  "size": "Długość około 18 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Ghaty Zachodnie, od południowej Maharasztry i Goa na południe",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "great-cormorant": {
+  "name": "Kormoran zwyczajny",
+  "about": "Po nurkowaniu za rybami często siedzi z rozpostartymi skrzydłami. W sezonie lęgowym dorosłe ptaki mają białe plamy na udach i białe piórka na głowie i szyi.",
+  "size": "Długość 70–102 cm; rozpiętość skrzydeł 121–160 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Znaczna część Europy, Azji i Afryki, Australazja oraz atlantyckie wybrzeże Ameryki Północnej"
+ },
+ "great-indian-hornbill": {
+  "name": "Dzioborożec wielki",
+  "about": "Na czas lęgu samica zamurowuje się w dziupli, a samiec karmi ją przez wąską szczelinę. Ciężkie uderzenia jego skrzydeł słychać z daleka; ten dźwięk porównuje się do odgłosu parowozu.",
+  "size": "Długość 95–130 cm; rozpiętość skrzydeł około 152 cm",
+  "status": "Narażony (IUCN)",
+  "range": "Ghaty Zachodnie i pogórze Himalajów, na wschód przez Azję Południowo-Wschodnią po Sumatrę"
+ },
+ "malabar-grey-hornbill": {
+  "name": "Dzioborożec szary",
+  "about": "Mały dzioborożec bez kasku na dziobie, zwykle żerujący na figach w parach lub małych grupach. Jego głośne chichoty i rechoty są często pierwszym znakiem, że jest w lesie.",
+  "size": "Długość 45–58 cm",
+  "status": "Narażony (IUCN)",
+  "range": "Ghaty Zachodnie, mniej więcej od Nashik na południe",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "malabar-parakeet": {
+  "name": "Aleksandretta seledynowa",
+  "about": "Małe stada szybko przelatują przez leśne polany, odzywając się skrzekliwie, inaczej niż pozostałe aleksandretty. Wyróżnia się niebieskoszarym upierzeniem i długim niebieskim ogonem z żółtym końcem.",
+  "size": "Długość 36–38 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Ghaty Zachodnie i sąsiednie wzgórza południowo-zachodnich Indii",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "malabar-trogon": {
+  "name": "Sędzioł malabarski",
+  "about": "Siedzi nieruchomo pod koronami drzew, często odwrócony tyłem, dlatego łatwo go przeoczyć mimo karminowego spodu ciała samca. Żywi się wyłącznie owadami.",
+  "size": "Długość 29–31 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Ghaty Zachodnie, wzgórza Indii Środkowych, część Ghatów Wschodnich i Sri Lanka",
+  "endemicTo": "Subkontynent indyjski"
+ },
+ "malabar-whistling-thrush": {
+  "name": "Gwizdokos malabarski",
+  "about": "Nazywany „gwiżdżącym uczniakiem” ze względu na pieśń o świcie, która brzmi zupełnie jak ludzkie gwizdanie. Żeruje nad kamienistymi leśnymi strumieniami i zwykle gniazduje w zagłębieniach ich brzegów.",
+  "size": "Długość 25–30 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Ghaty Zachodnie i wzgórza Półwyspu Indyjskiego",
+  "endemicTo": "Indie"
+ },
+ "nilgiri-flycatcher": {
+  "name": "Modrówka turkusowa",
+  "about": "Ciemna, indygowoniebieska muchołówka wysoko położonych lasów shola, która siedzi wyprostowana i podczas odzywania się potrząsa ogonem. Wylatuje po owady, przeważnie z niskich gałęzi; samica jest mniej barwna.",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Wyższe partie Ghatów Zachodnich, przeważnie powyżej 1200 m",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "nilgiri-pipit": {
+  "name": "Świergotek samotny",
+  "about": "Występuje tylko na niskich górskich murawach z podmokłymi miejscami, przeważnie powyżej 1000–1500 m, w południowych Ghatach Zachodnich. Jak na świergotka jest intensywnie ubarwiony i mocno kreskowany.",
+  "status": "Narażony (IUCN)",
+  "range": "Górskie murawy południowych Ghatów Zachodnich",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "nilgiri-wood-pigeon": {
+  "name": "Gołąb brązowogrzbiety",
+  "about": "Duży, ciemny gołąb lasów shola i lasów wiecznie zielonych, najłatwiejszy do rozpoznania po czarno-białej szachownicy na karku. Żywi się głównie owocami w koronach drzew.",
+  "size": "Długość około 42 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Pasma górskie Ghatów Zachodnich",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "white-bellied-treepie": {
+  "name": "Srokówka białobrzucha",
+  "about": "Długoogoniasty ptak z rodziny krukowatych, spotykany w gęstym lesie wiecznie zielonym, często w towarzystwie stad mieszanych i dziwogonów rajskich. Gdy się odzywa, kłania się i opuszcza skrzydła.",
+  "size": "Długość około 45–48 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Ghaty Zachodnie, głównie na południe od Goa",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "white-bellied-woodpecker": {
+  "name": "Dzięcioł białobrzuchy",
+  "about": "Jeden z największych dzięciołów Azji, po angielsku zwany też great black woodpecker. Bębni i odzywa się głośniej niż mniejsze dzięcioły, a gniazda zakłada w dużych martwych drzewach.",
+  "size": "Długość 40–48 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Subkontynent indyjski i Azja Południowo-Wschodnia"
+ },
+ "white-cheeked-barbet": {
+  "name": "Pstrogłów białolicy",
+  "about": "Jego monotonne „kot-ru, kot-ru” w sezonie lęgowym staje się głośne i nieustanne. Żywi się głównie figami, a dziuplę wykuwa w martwych gałęziach.",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Ghaty Zachodnie i część Ghatów Wschodnich",
+  "endemicTo": "Indie"
+ },
+ "yellow-throated-bulbul": {
+  "name": "Bilbil żółtogardły",
+  "about": "Płochliwy bilbil stromych, skalistych, porośniętych zaroślami wzgórz, przeważnie na wschód od Ghatów Zachodnich; często zdradzają go nagłe serie skrzekliwych głosów. Części jego siedlisk zagraża wydobycie granitu.",
+  "size": "Długość około 20 cm",
+  "status": "Najmniejszej troski (IUCN)",
+  "range": "Skaliste wzgórza południowej części Półwyspu Indyjskiego",
+  "endemicTo": "Indie"
+ },
+ "asian-elephant-herd": {
+  "name": "Słoń indyjski",
+  "about": "Grupa rodzinna to zazwyczaj około trzech spokrewnionych dorosłych samic z młodymi. Słoniątka rodzą się po ciąży trwającej 18–22 miesiące i ssą mleko do trzech lat; młode byki odchodzą w okresie dojrzewania.",
+  "size": "Słoniątko waży po urodzeniu około 100 kg",
+  "status": "Zagrożony (IUCN, 2020)",
+  "range": "Azja Południowa i Południowo-Wschodnia"
+ },
+ "indian-wild-dog": {
+  "name": "Cyjon (dziki pies indyjski)",
+  "about": "Cyjony żyją w klanach i polują wspólnie, przeważnie wczesnym rankiem, a częstą zdobyczą są aksisy. Kilka samic może wychowywać szczenięta w tej samej norze.",
+  "size": "Wysokość w kłębie 42–50 cm; 10–21 kg",
+  "status": "Zagrożony (IUCN, 2015)",
+  "range": "Znaczna część Indii na południe od Gangesu; także Azja Wschodnia i Południowo-Wschodnia"
+ },
+ "jungle-cat": {
+  "name": "Kot błotny",
+  "about": "Kot bez cętek, od piaskowego po szary, z krótkimi czarnymi pędzelkami na uszach, spotykany głównie na mokradłach i w gęstej roślinności nad wodą. W odróżnieniu od większości małych kotów często poluje w dzień.",
+  "size": "Około 36 cm w kłębie; 2–16 kg",
+  "status": "Najmniejszej troski (IUCN, 2021)",
+  "range": "Od wschodniego regionu Morza Śródziemnego po Azję Południową i Południowo-Wschodnią"
+ },
+ "nilgiri-tahr-female": {
+  "name": "Nilgiritar",
+  "about": "Samice są mniejsze od samców i pozostają jaśniejsze. Obie płcie mają zakrzywione rogi, u samic długości do około 30 cm, a młode rodzą się zwykle w styczniu lub lutym.",
+  "size": "Rogi samic do około 30 cm",
+  "status": "Zagrożony (IUCN, 2008)",
+  "range": "Góry Nilgiri i Anamalai, południowe Ghaty Zachodnie",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "rhesus-macaque": {
+  "name": "Rezus",
+  "about": "Towarzyski makak żyjący w stadach liczących od 20 do 200 osobników, równie swobodny wokół świątyń i miast, jak w lesie. Trzon stada tworzą rodziny spokrewnionych samic.",
+  "size": "Głowa i tułów 47–53 cm; 5,3–7,7 kg",
+  "status": "Najmniejszej troski (IUCN, 2024)",
+  "range": "Azja Południowa, Środkowa i Południowo-Wschodnia"
+ },
+ "ruddy-mongoose": {
+  "name": "Mangusta ruda",
+  "about": "Leśna mangusta o długim ogonie z ciemnym końcem, zwykle zagiętym ku górze i widocznym z daleka. Trzyma się gęstego lasu i jego skrajów, ale czasem zapuszcza się na pola ryżowe i plantacje herbaty.",
+  "size": "Głowa i tułów 40–45 cm; ogon około 36 cm",
+  "status": "Najmniejszej troski (IUCN, 2024)",
+  "range": "Indie i Sri Lanka",
+  "endemicTo": "Indie i Sri Lanka"
+ },
+ "anaimalai-spiny-lizard": {
+  "name": "Kolczasta jaszczurka z Anamalai",
+  "about": "Jaszczurka z kolczastym grzebieniem z wysokich gór wokół Munnaru, żyjąca na wysokości około 1700–2300 m w lesie górskim oraz w krzewach, żywopłotach i ogrodach.",
+  "status": "Najmniejszej troski (IUCN, 2013)",
+  "range": "Góry Anamalai i Palani",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "forest-calotes": {
+  "name": "Zmiennogama leśna",
+  "about": "Nadrzewna jaszczurka z lasów na wzgórzach Półwyspu Indyjskiego, aktywna w dzień. W sezonie godowym głowa, kark i worek gardłowy samców przybierają barwę ceglastoczerwoną.",
+  "size": "Do 30 cm z ogonem, zwykle około 25 cm",
+  "status": "Najmniejszej troski (IUCN, 2013)",
+  "range": "Ghaty Zachodnie, Ghaty Wschodnie i wzgórza Dekanu",
+  "endemicTo": "Indie"
+ },
+ "green-calotes": {
+  "name": "Zmiennogama pospolita",
+  "about": "Duża, jaskrawozielona jaszczurka nadrzewna, zwykle z białymi, kremowymi lub ciemnozielonymi poprzecznymi pasami na tułowiu. W sezonie godowym głowa i gardło samców czerwienieją.",
+  "size": "50–65 cm z długim ogonem",
+  "status": "Najmniejszej troski (IUCN, 2021)",
+  "range": "Ghaty Zachodnie, wzgórza Shevaroy i Sri Lanka",
+  "endemicTo": "Południowe Indie i Sri Lanka"
+ },
+ "hump-nosed-pit-viper": {
+  "name": "Mokasyn indyjski",
+  "about": "Niewielki jadowity wąż z podrodziny grzechotników, o zadartym pysku, który w dzień leży ukryty w ściółce, a aktywny jest głównie nocą. Jego ukąszenie ma istotne znaczenie medyczne, dlatego obserwuje się go tylko z przewodnikiem i z odległości.",
+  "size": "Zwykle 30–45 cm długości",
+  "status": "Najmniejszej troski (IUCN, 2021)",
+  "range": "Ghaty Zachodnie i Sri Lanka",
+  "endemicTo": "Ghaty Zachodnie i Sri Lanka"
+ },
+ "large-scaled-green-lizard": {
+  "name": "Zmiennogama wielkołuska",
+  "about": "Duża jaszczurka nadrzewna z wiecznie zielonego lasu deszczowego, występująca od Agumbe na południe po góry Agasthyamalai. Jest aktywna w dzień i żywi się owadami.",
+  "size": "Od pyska do kloaki do około 13,6 cm oraz długi ogon",
+  "status": "Najmniejszej troski (IUCN, 2013)",
+  "range": "Ghaty Zachodnie, od Agumbe po Agasthyamalai",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "large-scaled-pit-viper": {
+  "name": "Trwożnica wielkołuska",
+  "about": "Powolny, wspinający się na drzewa wąż z podrodziny grzechotników, żyjący wysoko w górach, rzadko poniżej 1200 m, w lesie deszczowym oraz na plantacjach herbaty, kawy i kardamonu. Jest jadowity, dlatego obserwuje się go tylko z przewodnikiem i z odległości.",
+  "size": "Długość do 68 cm",
+  "status": "Bliski zagrożenia (IUCN, 2013)",
+  "range": "Południowe Ghaty Zachodnie, na południe od przełęczy Palghat",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "malabar-pit-viper": {
+  "name": "Trwożnica malabarska",
+  "about": "Wąż z podrodziny grzechotników, mieszkaniec lasów Ghatów Zachodnich, aktywny głównie nocą, ale czasem widywany w dzień, gdy wygrzewa się na skałach lub gałęziach przy strumieniach. Jest jadowity, dlatego obserwuje się go tylko z przewodnikiem i z odległości.",
+  "status": "Najmniejszej troski (IUCN, 2013)",
+  "range": "Ghaty Zachodnie, około 600–2000 m",
+  "endemicTo": "Ghaty Zachodnie"
+ },
+ "saw-scaled-viper": {
+  "name": "Efa piaskowa",
+  "about": "Mała żmija zarośli, skał i piaszczystych terenów, aktywna głównie o zmierzchu i nocą. Należy do indyjskiej „wielkiej czwórki” węży o znaczeniu medycznym, dlatego obserwuje się ją wyłącznie z przewodnikiem i z odległości.",
+  "size": "Zwykle poniżej 60 cm, maksymalnie 80 cm",
+  "status": "Najmniejszej troski (IUCN, 2021)",
+  "range": "Subkontynent indyjski, Bliski Wschód i Azja Środkowa"
+ }
+}

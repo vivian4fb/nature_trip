@@ -1,0 +1,26 @@
+{
+ "guided-day-tours": {
+  "title": "Geführte Tagestouren",
+  "tagline": "Vogelbeobachtung, Safaris, Wanderwege und Feuchtgebiete",
+  "description": "Halb- und ganztägige Führungen für Gäste, die bereits in der Region sind, mit Routen passend zur Jahreszeit, zur Tierwelt vor Ort und zu Ihrem Tempo.",
+  "forWho": "Reisende, Hotelgäste, Familien"
+ },
+ "private-custom": {
+  "title": "Privatreisen nach Maß",
+  "tagline": "Ihre Termine, Ihr Tempo, Ihr Komfort",
+  "description": "Ein privater Reiseverlauf, zugeschnitten auf Ihre Interessen, Ihre Fitness, Ihre Wunscharten, die bevorzugte Unterkunft und Ihren Reisezeitraum.",
+  "forWho": "Paare, Freunde, Alleinreisende"
+ },
+ "target-species": {
+  "title": "Zielarten-Routen",
+  "tagline": "Tierbeobachtung mit klarem Ziel",
+  "description": "Routen rund um die Arten, nach denen Sie am liebsten suchen möchten: Endemiten der Westghats, Hornvögel, Tiger, Leoparden, Elefanten, Frösche, Schmetterlinge und mehr. Wir planen für möglichst gute Chancen, garantieren aber nie eine Sichtung.",
+  "forWho": "Vogelbegeisterte, Naturkundige, Fotobegeisterte"
+ },
+ "custom-groups": {
+  "title": "Individuelle Gruppenprogramme",
+  "tagline": "Für Ihre Gruppe gemacht",
+  "description": "Flexible Programme für private Gruppen, Vereine, Firmen, Familien, Schulen, Universitäten und internationale Reisegruppen.",
+  "forWho": "Gruppen ab 6 Personen"
+ }
+}

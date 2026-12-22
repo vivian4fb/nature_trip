@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "notFoundTitle": "Nie znaleziono wyprawy"
+  },
+  "difficulty": {
+    "Easy": "Łatwa",
+    "Moderate": "Umiarkowana",
+    "Challenging": "Wymagająca"
+  },
+  "breadcrumb": {
+    "label": "Ścieżka nawigacji",
+    "trips": "Wyprawy"
+  },
+  "hero": {
+    "summaryLabel": "Podsumowanie wyprawy",
+    "nextDeparture": "Najbliższy wyjazd:",
+    "seeDates": "Zobacz terminy i zapytaj",
+    "print": "Drukuj / zapisz program"
+  },
+  "glance": {
+    "title": "W skrócie",
+    "duration": "Czas trwania",
+    "season": "Sezon",
+    "groupSize": "Wielkość grupy",
+    "price": "Cena",
+    "starts": "Początek",
+    "ends": "Koniec",
+    "confirmedAtBooking": "Potwierdzane przy rezerwacji"
+  },
+  "wildlife": {
+    "title": "Czego szukamy",
+    "intro": "Siedliska i gatunki, pod które zaplanowaliśmy tę trasę.",
+    "highlights": "Najważniejsze punkty",
+    "species": "Poszukiwane gatunki",
+    "takeHome": "Co zostaje po powrocie",
+    "mightSee": "Co być może zobaczymy",
+    "stripLabel": "Przyroda na trasie wyprawy „{trip}”"
+  },
+  "photoStrip": {
+    "previous": "Poprzednie zdjęcia",
+    "next": "Następne zdjęcia"
+  },
+  "fit": {
+    "title": "Czy to wyprawa dla Państwa?",
+    "pace": "Tempo",
+    "terrain": "Teren",
+    "rhythm": "Rytm dnia i pogoda",
+    "loveIt": "Komu się spodoba",
+    "mayNotSuit": "Komu może nie odpowiadać",
+    "weighUp": "Co warto rozważyć przed rezerwacją:",
+    "otherPace": "Szukają Państwo innego tempa?",
+    "faqLink": "Wiek, kondycja i dostępność: FAQ",
+    "gradingLink": "Jak oceniamy trudność"
+  },
+  "fitNotes": {
+    "grades": {
+      "Easy": "Głównie safari z samochodu, spacery po terenie ośrodka i łagodne szlaki. Odpowiednia przy większości poziomów sprawności, także dla rodzin.",
+      "Moderate": "Więcej marszu po nierównych leśnych ścieżkach, trochę podejść, wczesne pobudki a do tego częściej trzeba liczyć się z deszczem, upałem lub chłodem. Wymaga podstawowej kondycji i swobody w terenie.",
+      "Challenging": "Dłuższe marsze, większa wysokość, strome szlaki, odległe siedliska lub długie godziny w terenie. Wymaga dobrej kondycji i wytrzymałości."
+    },
+    "westernGhatsEndemics": {
+      "pace": "Umiarkowane, ciągle w drodze: {bases, plural, =3 {trzy bazy noclegowe} =4 {cztery bazy noclegowe} =5 {pięć baz noclegowych} =6 {sześć baz noclegowych} =7 {siedem baz noclegowych} =8 {osiem baz noclegowych} =9 {dziewięć baz noclegowych} =10 {dziesięć baz noclegowych} =11 {jedenaście baz noclegowych} =12 {dwanaście baz noclegowych} one {# baza noclegowa} few {# bazy noclegowe} many {# baz noclegowych} other {# bazy noclegowej}} w {days, plural, =3 {trzy dni} =4 {cztery dni} =5 {pięć dni} =6 {sześć dni} =7 {siedem dni} =8 {osiem dni} =9 {dziewięć dni} =10 {dziesięć dni} =11 {jedenaście dni} =12 {dwanaście dni} one {# dzień} few {# dni} many {# dni} other {# dnia}} ({places}), więc trzeba się spakować i przenieść dalej {moves, plural, =2 {dwa razy} =3 {trzy razy} =4 {cztery razy} =5 {pięć razy} =6 {sześć razy} =7 {siedem razy} =8 {osiem razy} =9 {dziewięć razy} =10 {dziesięć razy} =11 {jedenaście razy} =12 {dwanaście razy} one {# raz} few {# razy} many {# razy} other {# razu}}.",
+      "terrain": "Nizinny las w Thattekad, wysoko położone lasy shola i murawy w Pampadum Shola, ostoja nilgiritarów w Eravikulam, las w cieniu opadowym w Chinnar i kraina tygrysów w Bandipur.",
+      "rhythm": "Chłodne, a nawet zimne poranki w wyższych partiach wokół Munnaru i Ooty; od października do grudnia możliwe przelotne deszcze monsunu północno-wschodniego.",
+      "mayNotSuit": {
+        "roads": "Czas w drodze: trasa prowadzi przez Keralę, Tamil Nadu i Karnatakę, a między bazami przejeżdża się górskimi drogami. Jeśli wolą Państwo rozpakować się tylko raz, prosimy zapytać o wyprawę prywatną z mniejszą liczbą baz.",
+        "footing": "Nierówny teren na wysoko położonych trasach przez murawy i lasy shola: potrzebny jest pewny krok i podstawowa kondycja."
+      }
+    },
+    "monsoonRainforestNights": {
+      "pace": "Umiarkowane, a najważniejsze wyjścia odbywają się po zmroku: nocne spacery z przewodnikiem w poszukiwaniu żab, gekonów, węży, sów i ciem. Dzień {day} zaczyna się spokojniejszym porankiem.",
+      "terrain": "Skraje lasu i brzegi strumieni w monsunowym deszczu, często po zmroku, przy świetle czołówki. Mocne, wodoszczelne buty są tu naprawdę ważne.",
+      "rhythm": "Deszcz jest częścią tej wyprawy: to w czasie monsunu płazy są najbardziej aktywne. Potrzebna będzie niezawodna odzież przeciwdeszczowa i wodoszczelny worek na elektronikę.",
+      "mayNotSuit": {
+        "leeches": "Podczas monsunu na mokrych leśnych ścieżkach często spotyka się pijawki. Pomagają długie spodnie i solidne buty.",
+        "snakes": "Węże są wśród zwierząt, których szukamy. Obserwujemy je tylko z bezpiecznej odległości i z przewodnikiem, ale jeśli węże Państwa niepokoją, ta wyprawa może nie być dobrym wyborem.",
+        "footing": "Późne wieczory na nierównym, mokrym podłożu i po ciemku: potrzebny jest pewny krok."
+      }
+    },
+    "centralIndiaBigCats": {
+      "pace": "Łatwe. Zwierzęta ogląda się głównie z jeepa, spacery odbywają się na terenie ośrodka i w lesie strefy buforowej, a między przejazdami jest czas na odpoczynek. Dzień {day} jest lżejszy.",
+      "terrain": "Suchy las, łąki, wodopoje i skaliste skraje lasu, oglądane głównie z samochodu.",
+      "rhythm": "W dni safari są dwa przejazdy: poranny i popołudniowy. Wczesnym rankiem bywa chłodno, dlatego prosimy zabrać lekką kurtkę.",
+      "mayNotSuit": {
+        "patience": "Obserwacja wielkich kotów wymaga cierpliwości: to długie, ciche chwile w jeepie, bez obietnicy, że tygrys się pojawi.",
+        "heat": "Upał pod koniec sezonu: pod koniec maja temperatura w ciągu dnia może w Indiach Środkowych przekraczać 40 °C.",
+        "nightDrives": "Bez nocnych przejazdów: nocna turystyka w rezerwatach tygrysów jest niedozwolona, dlatego ptaków po zmroku szukamy na terenie ośrodka, poza rezerwatem."
+      }
+    },
+    "himalayaBirdsMountainWildlife": {
+      "pace": "Umiarkowane: elastyczne tempo marszu, ciepłe posiłki i przerwy na odpoczynek w planie oraz spokojniejsze popołudnie (dzień {day}).",
+      "terrain": "Leśne ścieżki wśród dębów, sosen i różaneczników, trasa grzbietem z punktami widokowymi i wiejskie ścieżki.",
+      "rhythm": "Pobudki o świcie na obserwację ptaków i zimne górskie poranki: potrzebne będą ciepłe warstwy.",
+      "mayNotSuit": {
+        "altitude": "Większa wysokość: dzień {day} prowadzi do wyżej położonego piętra lasu. O chorobach serca lub układu oddechowego prosimy poinformować nas przed rezerwacją.",
+        "conditions": "Plan podporządkowany górom: dzień w wysoko położonym lesie odbywa się tylko wtedy, gdy pozwalają na to warunki."
+      }
+    }
+  },
+  "itinerary": {
+    "title": "Program wyprawy",
+    "intro": "Dzień 1 to data rozpoczęcia wyprawy.",
+    "dayTitle": "<sr>Dzień {day}: </sr>{title}",
+    "day": "Dzień {day}",
+    "photographedAt": "Miejsce wykonania zdjęcia: {where}.",
+    "credit": "Fot. {credit}",
+    "photoNote": "Zdjęcia miejsc pochodzą z Wikimedia Commons i są wykorzystane na otwartych licencjach. <link>Pełna lista autorów i licencji</link>",
+    "where": {
+      "kanha": "Rezerwat Tygrysów Kanha, Madhya Pradesh",
+      "sondarLake": "jezioro Sondar, Rezerwat Tygrysów Kanha",
+      "bandhavgarh": "Rezerwat Tygrysów Bandhavgarh, Madhya Pradesh",
+      "kanhaVillage": "wieś w strefie buforowej Kanha",
+      "jogFalls": "wodospad Jog, Karnataka, w lipcu",
+      "cardamomHills": "Góry Kardamonowe, Kerala",
+      "wayanad": "Wayanad, Kerala",
+      "kausani": "Kausani, Uttarakhand",
+      "cranksRidge": "Crank’s Ridge koło Almory, Uttarakhand",
+      "sandakphu": "szlak na Sandakphu, góry Dardżylingu",
+      "binsar": "Rezerwat Dzikiej Przyrody Binsar, Uttarakhand",
+      "singalila": "Park Narodowy Singalila, góry Dardżylingu"
+    }
+  },
+  "map": {
+    "route": "Trasa na mapie",
+    "region": "Region"
+  },
+  "arrange": {
+    "title": "Co po naszej, co po Państwa stronie",
+    "intro": "Co jest wliczone między miejscem rozpoczęcia a miejscem zakończenia wyprawy, a co organizują i zabierają Państwo sami.",
+    "weArrange": "Zapewniamy",
+    "youArrange": "Po Państwa stronie",
+    "toBring": "Co zabrać",
+    "packingLink": "Pełna lista rzeczy do spakowania"
+  },
+  "health": {
+    "title": "Zdrowie i ubezpieczenie",
+    "detailsLink": "Szczegóły: zdrowie i ubezpieczenie",
+    "required": "<strong>Wymagane od każdego gościa, najpóźniej przy rezerwacji:</strong> podróżne ubezpieczenie medyczne na cały czas wyprawy oraz informacje o wszelkich alergiach i schorzeniach.",
+    "ask": "Zapytaj o kwestie zdrowotne",
+    "whatsappMessage": "Dzień dobry, mam pytanie zdrowotne dotyczące wyprawy „{trip}”: "
+  },
+  "dates": {
+    "title": "Najbliższe wyjazdy",
+    "intro": "{rule}. Możliwe są też wyjazdy prywatne w wybranym przez Państwa terminie.",
+    "comingSoon": "Wkrótce",
+    "tellUs": "Prosimy podać planowany termin, liczbę osób oraz wszelkie potrzeby żywieniowe lub zdrowotne.",
+    "enquire": "Zapytaj na WhatsApp",
+    "enquireMessage": "Dzień dobry, interesuje mnie wyprawa „{trip}”. Proszę o więcej informacji.",
+    "privateDates": "Zapytaj o termin prywatny",
+    "privateMessage": "Dzień dobry, chcę zapytać o prywatny wyjazd w wybranym przez nas terminie: wyprawa „{trip}”.",
+    "form": "Wyślij formularz zapytania",
+    "whyMonths": "Dlaczego te miesiące"
+  },
+  "seo": {
+    "western-ghats-endemics": {
+      "title": "Ghaty Zachodnie: ptaki i dzika przyroda, wyprawa 10 dni",
+      "description": "Dziesięć dni z przyrodnikiem w Ghatach Zachodnich z listy UNESCO: endemiczne ptaki, nilgiritary, makaki lwie oraz murawy i lasy shola."
+    },
+    "monsoon-rainforest-nights": {
+      "title": "Monsun w Indiach: gady, płazy i nocne spacery, 5 dni",
+      "description": "Pięć monsunowych dni w lasach deszczowych Indii: żaby, gekony i trwożnice podczas nocnych spacerów z przyrodnikiem, a także dzioborożce i motyle."
+    },
+    "central-india-big-cats": {
+      "title": "Safari w krainie tygrysów: Indie Środkowe, 7 dni",
+      "description": "Siedem dni z przyrodnikiem w krainie tygrysów w Indiach Środkowych: tygrysy, lamparty i cyjony, a także sowy, ptaki drapieżne i ptaki suchych lasów."
+    },
+    "himalaya-birds-mountain-wildlife": {
+      "title": "Ptaki Himalajów: 6-dniowa wyprawa przyrodnicza",
+      "description": "Sześć dni z przyrodnikiem wśród ptaków Himalajów: bażanty, sójkowniki i dzięcioły, a do tego leśne ssaki, górskie wioski i widoki."
+    }
+  },
+  "print": {
+    "contact": "{siteName} · WhatsApp {whatsapp} · {url}"
+  }
+}

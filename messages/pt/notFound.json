@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "Página não encontrada",
+    "description": "Esta página não existe ou mudou de endereço. Volte às viagens da Wildora, aos naturalistas e à galeria de espécies."
+  },
+  "title": "Perdeu o <accent>trilho?</accent>",
+  "lede": "Esta página não existe ou mudou de endereço. Até os bons batedores perdem o rasto de vez em quando. Eis o caminho de volta.",
+  "home": "Voltar ao início",
+  "trips": "Ver viagens e datas",
+  "go": "Ir",
+  "onward": {
+    "experts": { "title": "Os nossos naturalistas", "body": "Conheça quem guia as nossas viagens." },
+    "species": { "title": "Galeria de espécies", "body": "Veja fotografias de campo por grupo." },
+    "whenToVisit": { "title": "Quando ir", "body": "Veja que viagens se realizam no seu mês." },
+    "contact": { "title": "Pedir informações", "body": "Diga-nos as suas datas e interesses." }
+  },
+  "specific": "Procura algo em concreto?",
+  "askWhatsApp": "Pergunte-nos por WhatsApp",
+  "whatsappMessage": "Olá, Wildora. Não consegui encontrar uma página no vosso site. Podem ajudar?"
+}

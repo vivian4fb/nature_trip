@@ -179,7 +179,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                       <img src={img(p.wide ?? p.src)} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
                     </div>
                     {/* ponytail: strips only the English "(Male)"/"(Female)" suffix; a translated photo name keeps its own. */}
-                    <figcaption className="mt-2.5 text-sm font-medium text-wd-ink">{name.replace(/ \((Male|Female)\)$/, '')}</figcaption>
+                    <figcaption className="mt-2.5 text-sm font-medium text-wd-ink">{name.replace(/ \([^)]*\)$/, '')}</figcaption>
                   </figure>
                 </li>
               );

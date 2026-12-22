@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Kontakt i zapytania",
+    "description": "Zaplanuj wyprawę przyrodniczą z przewodnikiem. Wyślij zapytanie na WhatsApp: trasa, termin, liczba osób, potrzeby żywieniowe lub zdrowotne."
+  },
+  "head": {
+    "title": "Zaplanuj wyprawę <accent>razem z nami</accent>",
+    "lede": "Prosimy napisać, co chcieliby Państwo zobaczyć, kiedy mogą Państwo przyjechać i w jakim składzie."
+  },
+  "enquiryHeading": "Wyślij zapytanie",
+  "reach": {
+    "label": "Inne sposoby kontaktu",
+    "whatsapp": "WhatsApp",
+    "startChat": "Rozpocznij czat",
+    "email": "E-mail"
+  },
+  "next": {
+    "heading": "Co dalej",
+    "sendForm": "Wysyłają Państwo formularz (lub wiadomość na WhatsApp).",
+    "sendWhatsApp": "Sprawdzają Państwo treść wiadomości w WhatsApp i ją wysyłają.",
+    "reply": "Odpowiadamy: podajemy informację o dostępności, proponujemy plan i wyjaśniamy, jak potwierdzić udział.",
+    "beforeBooking": "Przed rezerwacją informują nas Państwo o wszelkich schorzeniach i alergiach oraz wykupują podróżne ubezpieczenie medyczne."
+  },
+  "before": {
+    "heading": "Zanim Państwo napiszą",
+    "body": "Na wiele pytań o sezony, kondycję, jedzenie, ubezpieczenie i bagaż odpowiadamy już na stronie.",
+    "trips": "Wyprawy i terminy wyjazdów",
+    "practical": "Planowanie i przygotowania",
+    "faq": "Najczęściej zadawane pytania"
+  },
+  "form": {
+    "intro": "Pola oznaczone <star>*</star> są obowiązkowe. Pozostałe można wypełnić w dowolnym zakresie.",
+    "optional": "(opcjonalnie)",
+    "errorSummary": "Prosimy sprawdzić {count, plural, one {pole zaznaczone} few {# pola zaznaczone} many {# pól zaznaczonych} other {# pola zaznaczonego}} poniżej.",
+    "fields": {
+      "name": "Imię i nazwisko",
+      "country": "Kraj zamieszkania",
+      "trip": "Wybrana wyprawa",
+      "dates": "Preferowany miesiąc lub termin",
+      "groupSize": "Liczba osób",
+      "childAges": "Wiek dzieci (jeśli jadą)",
+      "diet": "Potrzeby żywieniowe",
+      "medical": "Informacje o zdrowiu i sprawności ruchowej",
+      "message": "Wiadomość"
+    },
+    "placeholders": {
+      "dates": "np. grudzień 2026 lub termin elastyczny",
+      "childAges": "np. 9 i 13",
+      "diet": "np. dieta wegańska, bez ostrych potraw, alergia na orzechy",
+      "message": "Co chcieliby Państwo zobaczyć lub robić? Tempo, poziom komfortu, wymarzone gatunki, pytania…"
+    },
+    "hints": {
+      "groupSize": "Liczba uczestników łącznie z osobą wypełniającą formularz.",
+      "medical": "Przed rezerwacją musimy wiedzieć o wszelkich schorzeniach, alergiach i ograniczeniach ruchowych. Zobacz: <link>zdrowie i ubezpieczenie</link>."
+    },
+    "trip": {
+      "choose": "Wybierz wyprawę",
+      "ourTrips": "Nasze wyprawy",
+      "somethingElse": "Coś innego",
+      "other": ["Wyprawa prywatna lub na zamówienie", "Wycieczka jednodniowa z przewodnikiem", "Jeszcze nie wiem: proszę o pomoc w wyborze"]
+    },
+    "errors": {
+      "name": "Prosimy podać imię i nazwisko.",
+      "message": "Prosimy o krótką wiadomość, abyśmy wiedzieli, jak pomóc.",
+      "groupSize": "Liczba osób musi być liczbą całkowitą, co najmniej 1.",
+      "consent": "Prosimy zaznaczyć pole zgody, abyśmy mogli przyjąć zapytanie."
+    },
+    "consent": "Wyrażam zgodę na wykorzystanie przez Wildora Expeditions podanych przeze mnie informacji, w tym danych o zdrowiu i diecie, w celu udzielenia odpowiedzi na to zapytanie. Zgodę mogę wycofać w dowolnym momencie. Zobacz <link>informację o prywatności</link>.",
+    "whatsappNotice": "Wysyłając wiadomość, zgadzają się Państwo, aby Wildora Expeditions kontaktowała się z Państwem przez WhatsApp w sprawie tego zapytania. Ta strona nie zapisuje niczego, co Państwo wpisują: formularz tylko układa wiadomość, a o jej wysłaniu z własnego konta WhatsApp decydują Państwo sami. Zobacz <link>informację o prywatności</link>.",
+    "buttons": {
+      "sending": "Wysyłanie…",
+      "send": "Wyślij zapytanie",
+      "orWhatsApp": "Lub napisz na WhatsApp",
+      "sendWhatsApp": "Wyślij przez WhatsApp",
+      "sendEmail": "Wyślij e-mailem"
+    },
+    "opensNote": {
+      "form": "WhatsApp otworzy się w nowej karcie: rozmowa z numerem {number}.",
+      "whatsapp": "Otwiera WhatsApp w nowej karcie: rozmowa z numerem {number}."
+    },
+    "status": {
+      "ok": "Dziękujemy. Zapytanie zostało wysłane. W odpowiedzi podamy informację o dostępności i zaproponujemy plan.",
+      "error": "Przepraszamy, nie udało się wysłać zapytania. Nic nie przepadło: można spróbować ponownie albo napisać na WhatsApp.",
+      "errorWithEmail": "Przepraszamy, nie udało się wysłać zapytania. Nic nie przepadło: można spróbować ponownie albo skorzystać z WhatsApp lub e-maila.",
+      "sent": "WhatsApp powinien być już otwarty w nowej karcie z gotową wiadomością. Aby do nas dotarła, trzeba tam nacisnąć przycisk wysyłania. Nic się nie otworzyło? <link>Otwórz WhatsApp z moją wiadomością</link>"
+    }
+  },
+  "message": {
+    "greeting": "Dzień dobry, chcę zapytać o wyprawę z Wildorą.",
+    "line": "{label}: {value}",
+    "labels": {
+      "name": "Imię i nazwisko",
+      "country": "Kraj",
+      "trip": "Wybrana wyprawa",
+      "dates": "Preferowany miesiąc lub termin",
+      "groupSize": "Liczba osób",
+      "childAges": "Wiek dzieci (jeśli jadą)",
+      "diet": "Potrzeby żywieniowe",
+      "medical": "Informacje o zdrowiu i sprawności ruchowej"
+    },
+    "messageHeading": "Wiadomość:",
+    "footer": "(Wysłano z formularza zapytania na stronie Wildory)",
+    "subject": "Zapytanie o wyprawę: {name}"
+  }
+}

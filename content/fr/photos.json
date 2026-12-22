@@ -1,0 +1,311 @@
+{
+  "common-indian-toad": {
+    "name": "Crapaud commun asiatique"
+  },
+  "green-frog": {
+    "name": "Grenouille verte indienne"
+  },
+  "painted-frog": {
+    "name": "Grenouille peinte"
+  },
+  "bar-headed-goose": {
+    "name": "Oie à tête barrée"
+  },
+  "blue-bearded-bee-eater": {
+    "name": "Guêpier à barbe bleue"
+  },
+  "blue-tailed-bee-eater": {
+    "name": "Guêpier à queue d’azur"
+  },
+  "collared-dove": {
+    "name": "Tourterelle turque"
+  },
+  "dusky-eagle-owl": {
+    "name": "Grand-duc de Coromandel"
+  },
+  "himalayan-whistling-thrush": {
+    "name": "Arrenga siffleur"
+  },
+  "hoopoe": {
+    "name": "Huppe fasciée"
+  },
+  "indian-roller": {
+    "name": "Rollier indien"
+  },
+  "white-throated-kingfisher": {
+    "name": "Martin-chasseur de Smyrne"
+  },
+  "legge-s-hawk-eagle": {
+    "name": "Aigle de Legge"
+  },
+  "lesser-yellownape-woodpecker": {
+    "name": "Pic à huppe jaune"
+  },
+  "montagu-s-harrier": {
+    "name": "Busard cendré"
+  },
+  "mottled-wood-owl": {
+    "name": "Chouette ocellée"
+  },
+  "osprey": {
+    "name": "Balbuzard pêcheur"
+  },
+  "indian-paradise-flycatcher": {
+    "name": "Tchitrec de paradis"
+  },
+  "indian-peafowl": {
+    "name": "Paon bleu"
+  },
+  "pied-cuckoo": {
+    "name": "Coucou jacobin"
+  },
+  "plain-prinia": {
+    "name": "Prinia simple"
+  },
+  "purple-heron": {
+    "name": "Héron pourpré"
+  },
+  "red-whiskered-bulbul": {
+    "name": "Bulbul orphée"
+  },
+  "indian-rock-eagle-owl": {
+    "name": "Grand-duc indien"
+  },
+  "sri-lanka-bay-owl": {
+    "name": "Phodile du Sri Lanka"
+  },
+  "woolly-necked-stork": {
+    "name": "Cigogne épiscopale"
+  },
+  "baronet": {
+    "name": "Papillon baronnet"
+  },
+  "common-map": {
+    "name": "Papillon-carte d’Asie"
+  },
+  "crimson-tip": {
+    "name": "Colotis à pointes cramoisies"
+  },
+  "large-salmon-arab": {
+    "name": "Grand colotis saumon"
+  },
+  "common-leopard-butterfly": {
+    "name": "Papillon léopard"
+  },
+  "southern-birdwing": {
+    "name": "Ornithoptère du sud de l’Inde"
+  },
+  "tawny-coster": {
+    "name": "Acrée fauve"
+  },
+  "yellow-pansy": {
+    "name": "Junonie jaune"
+  },
+  "black-faced-langur": {
+    "name": "Langur gris à face noire"
+  },
+  "blackbuck": {
+    "name": "Antilope cervicapre"
+  },
+  "chital-herd": {
+    "name": "Harde de cerfs axis"
+  },
+  "asian-elephant": {
+    "name": "Éléphant d’Asie"
+  },
+  "asian-elephant-tusker": {
+    "name": "Éléphant d’Asie à grandes défenses"
+  },
+  "nilgiri-tahr": {
+    "name": "Tahr des Nilgiri (mâle)"
+  },
+  "indian-gaur": {
+    "name": "Gaur"
+  },
+  "indian-giant-squirrel": {
+    "name": "Écureuil géant de l’Inde"
+  },
+  "indian-leopard": {
+    "name": "Léopard indien"
+  },
+  "lion-tailed-macaque": {
+    "name": "Macaque à queue de lion"
+  },
+  "slender-loris": {
+    "name": "Loris grêle"
+  },
+  "sloth-bear": {
+    "name": "Ours lippu"
+  },
+  "smooth-coated-otter": {
+    "name": "Loutre à pelage lisse"
+  },
+  "stripe-necked-mongoose": {
+    "name": "Mangouste à cou rayé"
+  },
+  "bengal-tiger-on-the-move": {
+    "name": "Tigre du Bengale en marche"
+  },
+  "tiger-cub-resting": {
+    "name": "Jeune tigre au repos"
+  },
+  "tiger-cub": {
+    "name": "Petit de tigre"
+  },
+  "tigress-with-cubs": {
+    "name": "Tigresse et ses petits"
+  },
+  "bengal-tiger": {
+    "name": "Tigre du Bengale"
+  },
+  "atlas-moth": {
+    "name": "Papillon atlas"
+  },
+  "indian-moon-moth": {
+    "name": "Papillon lune indien"
+  },
+  "bamboo-forest": {
+    "name": "Forêt de bambous"
+  },
+  "dry-deciduous-forest": {
+    "name": "Forêt sèche décidue"
+  },
+  "indian-coral-tree": {
+    "name": "Arbre corail indien"
+  },
+  "evergreen-forest": {
+    "name": "Forêt sempervirente"
+  },
+  "flame-of-the-forest": {
+    "name": "Flamme de la forêt"
+  },
+  "glory-lily": {
+    "name": "Lis de Malabar"
+  },
+  "grassland-shola-mosaic": {
+    "name": "Mosaïque de prairies et de sholas"
+  },
+  "montane-shola-forest": {
+    "name": "Forêt de shola de montagne"
+  },
+  "nilgiri-rhododendron": {
+    "name": "Rhododendron des Nilgiri"
+  },
+  "bronze-backed-tree-snake": {
+    "name": "Serpent arboricole à dos bronzé"
+  },
+  "indian-chameleon": {
+    "name": "Caméléon indien"
+  },
+  "common-skink": {
+    "name": "Scinque commun"
+  },
+  "monitor-lizard": {
+    "name": "Varan"
+  },
+  "indian-star-tortoise": {
+    "name": "Tortue étoilée d’Inde"
+  },
+  "giant-wood-spider": {
+    "name": "Néphile géante"
+  },
+  "indian-red-scorpion": {
+    "name": "Scorpion rouge indien"
+  },
+  "man-faced-stink-bug": {
+    "name": "Punaise à face humaine"
+  },
+  "bronze-frog": {
+    "name": "Grenouille bronzée"
+  },
+  "golden-backed-frog": {
+    "name": "Grenouille à dos doré"
+  },
+  "broad-tailed-grassbird": {
+    "name": "Graminicole à queue large"
+  },
+  "flame-throated-bulbul": {
+    "name": "Bulbul à gorge rubis"
+  },
+  "great-cormorant": {
+    "name": "Grand cormoran"
+  },
+  "great-indian-hornbill": {
+    "name": "Calao bicorne"
+  },
+  "malabar-grey-hornbill": {
+    "name": "Calao gris"
+  },
+  "malabar-parakeet": {
+    "name": "Perruche de Malabar"
+  },
+  "malabar-trogon": {
+    "name": "Trogon de Malabar (mâle)"
+  },
+  "malabar-whistling-thrush": {
+    "name": "Arrenga de Malabar"
+  },
+  "nilgiri-flycatcher": {
+    "name": "Gobemouche des Nilgiri (mâle)"
+  },
+  "nilgiri-pipit": {
+    "name": "Pipit des Nilgiri"
+  },
+  "nilgiri-wood-pigeon": {
+    "name": "Pigeon d’Elphinstone"
+  },
+  "white-bellied-treepie": {
+    "name": "Témia à ventre blanc"
+  },
+  "white-bellied-woodpecker": {
+    "name": "Pic à ventre blanc"
+  },
+  "white-cheeked-barbet": {
+    "name": "Barbu vert"
+  },
+  "yellow-throated-bulbul": {
+    "name": "Bulbul à menton jaune"
+  },
+  "asian-elephant-herd": {
+    "name": "Troupeau d’éléphants d’Asie"
+  },
+  "indian-wild-dog": {
+    "name": "Chien sauvage d’Asie (dhole)"
+  },
+  "jungle-cat": {
+    "name": "Chat de jungle"
+  },
+  "nilgiri-tahr-female": {
+    "name": "Tahr des Nilgiri (femelle)"
+  },
+  "rhesus-macaque": {
+    "name": "Macaque rhésus"
+  },
+  "ruddy-mongoose": {
+    "name": "Mangouste rousse"
+  },
+  "anaimalai-spiny-lizard": {
+    "name": "Lézard épineux d’Anaimalai"
+  },
+  "forest-calotes": {
+    "name": "Calote forestier"
+  },
+  "green-calotes": {
+    "name": "Calote vert"
+  },
+  "hump-nosed-pit-viper": {
+    "name": "Vipère à fossettes à nez bossu"
+  },
+  "large-scaled-green-lizard": {
+    "name": "Calote à grandes écailles"
+  },
+  "large-scaled-pit-viper": {
+    "name": "Vipère à fossettes à grandes écailles"
+  },
+  "malabar-pit-viper": {
+    "name": "Vipère à fossettes de Malabar"
+  },
+  "saw-scaled-viper": {
+    "name": "Échide carénée"
+  }
+}

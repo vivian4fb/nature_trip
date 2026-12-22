@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "L’Inde sauvage",
+    "description": "Pourquoi Wildora existe, où nous voyageons et notre terrain : les Ghats occidentaux, leurs forêts, leurs prairies à sholas et une faune unique."
+  },
+  "hero": {
+    "title": "Un pays, plusieurs mondes sauvages",
+    "lede": "L’Inde réunit dans les mêmes frontières des forêts tropicales humides, des prairies d’altitude noyées de nuages, des forêts à tigres et des vallées himalayennes. Nous organisons des voyages dans trois de ses régions, et il en est une que nous connaissons mieux que les autres : les Ghats occidentaux, dans le sud de l’Inde.",
+    "caption": "Forêt de shola et prairie, la mosaïque d’altitude du sud des Ghats occidentaux.",
+    "imageAlt": "Un groupe en stage de terrain marche en file indienne à travers la prairie des sholas, au pied de collines boisées",
+    "photoNote": "Lors d’un de nos stages de terrain, janvier 2012."
+  },
+  "origin": {
+    "title": "Pourquoi Wildora existe",
+    "paragraphs": [
+      "Bien avant que Wildora ait un nom, nos naturalistes étaient déjà sur le terrain : ils étudiaient les hyènes rayées dans la réserve de tigres de Sanjay Dubri, recensaient les papillons des Ghats orientaux, inventoriaient les forêts et les zones humides des Ghats occidentaux et enseignaient les sciences de l’environnement au Bishop Heber College, à Tiruchirappalli. Le métier de guide est venu plus tard. Le terrain est venu d’abord.",
+      "Nous avons créé Wildora pour proposer les voyages que nous aimerions faire nous-mêmes : des itinéraires conçus par les naturalistes qui les guident, de petits groupes et assez de temps à chaque étape pour observer, plutôt que cocher des cases."
+    ],
+    "link": "Rencontrer les naturalistes"
+  },
+  "regions": {
+    "title": "Où nous voyageons",
+    "lede": "Chaque région à la saison qui convient à sa faune.",
+    "items": {
+      "westernGhats": {
+        "name": "Les Ghats occidentaux",
+        "note": "Notre terrain, dans le sud de l’Inde, là où nos naturalistes ont mené une grande partie de leurs recherches. Forêt tropicale humide de basse altitude, hautes prairies à sholas et réserves de tigres, avec une faune que l’on ne trouve nulle part ailleurs."
+      },
+      "centralIndia": {
+        "name": "L’Inde centrale",
+        "note": "Le pays du tigre : forêts sèches, bords de rivière, clairières herbeuses et zones tampons riches en oiseaux."
+      },
+      "himalaya": {
+        "name": "L’Himalaya",
+        "note": "Faisans, oiseaux de haute altitude, mammifères forestiers et panoramas de montagne."
+      }
+    }
+  },
+  "habitats": {
+    "title": "Notre terrain, habitat par habitat",
+    "intro": "Les Ghats occidentaux, inscrits au patrimoine mondial de l’UNESCO, sont plus anciens que l’Himalaya. Pendant le voyage « {trip} », la forêt change du tout au tout d’un jour à l’autre. Voici ses habitats, dans l’ordre où vous les rencontrez.",
+    "items": {
+      "lowland": {
+        "title": "Forêt de basse altitude",
+        "places": "Sanctuaire d’oiseaux de Thattekad et rivière Periyar, Kerala"
+      },
+      "shola": {
+        "title": "Forêt de shola et prairie",
+        "places": "Pampadum Shola et Eravikulam (Rajamalai)"
+      },
+      "rainShadow": {
+        "title": "Forêt en zone d’ombre pluviométrique",
+        "places": "Sanctuaire de faune de Chinnar, sur les versants secs de l’est"
+      },
+      "fragments": {
+        "title": "Fragments de forêt tropicale et plantations de thé",
+        "places": "Réserve de tigres d’Anamalai, Valparai, Nallamudi et Sholayar"
+      },
+      "nilgiris": {
+        "title": "Monts Nilgiri",
+        "places": "Doddabetta, Wenlock Downs et jardin botanique (Government Botanical Garden), Ooty"
+      },
+      "tigerCountry": {
+        "title": "Pays du tigre",
+        "places": "Réserve de tigres de Bandipur, Karnataka"
+      }
+    },
+    "link": "Suivre l’itinéraire de 10 jours, jour après jour"
+  },
+  "endemics": {
+    "title": "Nulle part ailleurs",
+    "intro": "Le macaque à queue de lion, le tahr des Nilgiri et ces oiseaux ne vivent que dans les Ghats occidentaux. Tous les six comptent parmi les espèces recherchées du voyage « {trip} ».",
+    "link": "Parcourir la galerie de terrain"
+  },
+  "howWeTravel": {
+    "title": "Notre façon de voyager",
+    "body": "Voyager pour observer la faune n’a de sens que si l’on respecte les règles des parcs, les communautés locales, le comportement des animaux et les limites de chaque habitat. Notre rôle est de concevoir de bons itinéraires, de ne pas promettre plus que la nature ne peut donner et de vous aider à voir la forêt sans traiter les animaux comme des accessoires.",
+    "link": "Ce que nous faisons et ne faisons pas sur le terrain"
+  }
+}

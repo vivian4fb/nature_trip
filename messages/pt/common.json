@@ -1,0 +1,123 @@
+{
+  "siteName": "Wildora Expeditions",
+  "skipToContent": "Saltar para o conteúdo",
+  "meta": {
+    "siteName": "Wildora Expeditions",
+    "title": "Viagens de aves e natureza nos Gates Ocidentais | Wildora Expeditions",
+    "description": "Viagens de natureza em pequenos grupos nos Gates Ocidentais, com naturalistas doutorados: aves endémicas, tahr-dos-nilgiris, macacos-de-cauda-de-leão.",
+    "ogImageAlt": "Um jovem tigre-de-bengala, com as palavras «Discover Wild India» (Descubra a Índia selvagem)"
+  },
+  "jsonLd": {
+    "areaServed": "Índia: Gates Ocidentais, Índia Central e Himalaias",
+    "description": "Viagens de natureza e vida selvagem na Índia, em pequenos grupos e guiadas por naturalistas, centradas nos Gates Ocidentais, no Sul da Índia.",
+    "home": "Início"
+  },
+  "nav": {
+    "label": "Principal",
+    "homeLabel": "Wildora Expeditions — página inicial",
+    "planTrip": "Planear viagem",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "trips": "Viagens",
+    "tripsAll": "Viagens e partidas",
+    "whenToVisit": "Quando ir",
+    "customGroups": "Grupos à medida",
+    "species": "Espécies",
+    "about": "Sobre nós",
+    "aboutIndia": "Sobre a Índia selvagem",
+    "naturalists": "Os nossos naturalistas",
+    "travelInfo": "Preparar a viagem",
+    "practical": "Informações práticas",
+    "faq": "Perguntas frequentes"
+  },
+  "footer": {
+    "tagline": "Viagens de natureza em pequenos grupos, nos Gates Ocidentais e mais além, guiadas por naturalistas doutorados. Caminhar devagar, observar de perto, viajar com leveza.",
+    "explore": "Explorar",
+    "beforeYouTravel": "Antes de viajar",
+    "talkToUs": "Fale connosco",
+    "replyHours": "As mensagens são respondidas pela nossa equipa na Índia (IST, UTC+5:30).",
+    "sendEnquiry": "Pedir informações",
+    "copyright": "© {year} Wildora Expeditions. Turismo de natureza ético e de baixo impacto.",
+    "noGuarantee": "Os avistamentos de animais nunca são garantidos: a natureza tem o seu próprio horário.",
+    "legalLabel": "Informação legal",
+    "links": {
+      "trips": "Viagens e partidas",
+      "naturalists": "Os nossos naturalistas",
+      "species": "Galeria de espécies",
+      "whenToVisit": "Quando ir",
+      "about": "Sobre a Índia selvagem",
+      "practical": "Informações práticas",
+      "faq": "Perguntas frequentes",
+      "customGroups": "Grupos à medida",
+      "contact": "Contactos e pedidos de informações"
+    },
+    "legal": {
+      "notice": "Aviso legal",
+      "terms": "Condições de reserva",
+      "packageTravel": "Informações sobre viagens organizadas",
+      "privacy": "Privacidade",
+      "cookies": "Cookies",
+      "accessibility": "Acessibilidade",
+      "credits": "Créditos de fotografias e mapas"
+    }
+  },
+  "whatsapp": {
+    "default": "Olá, Wildora. Gostaria de saber mais sobre as vossas viagens de natureza guiadas.",
+    "footer": "Olá, Wildora! Gostaria de planear uma viagem de natureza.",
+    "floatingText": "Fale por WhatsApp"
+  },
+  "language": {
+    "label": "Idioma",
+    "button": "Idioma: {language}",
+    "switchTo": "Mudar para {language}",
+    "soon": "em breve"
+  },
+  "gallery": {
+    "enlarge": "Ampliar fotografia: {name}",
+    "enlargeHint": "ampliar fotografia",
+    "previous": "Espécie anterior",
+    "next": "Espécie seguinte",
+    "carousel": "carrossel"
+  },
+  "lightbox": {
+    "hideCaptions": "Ocultar legendas",
+    "showCaptions": "Mostrar legendas",
+    "close": "Fechar",
+    "previous": "Anterior",
+    "next": "Seguinte",
+    "dialog": "Visualizador de imagens",
+    "carousel": "Carrossel",
+    "gallery": "Galeria de fotografias",
+    "slide": "Imagem",
+    "slideOf": "{index} de {total}",
+    "caption": "Legenda"
+  },
+  "facts": {
+    "size": "Tamanho",
+    "status": "Estatuto",
+    "range": "Distribuição",
+    "endemicTo": "Endemismo",
+    "habitat": "Habitat",
+    "whereWeLook": "Onde procuramos",
+    "credit": "Fotografia: {credit}"
+  },
+  "wildlifeDisclaimer": "Os avistamentos de animais dependem da época, do tempo e das condições locais no dia da visita. Planeamos percursos e horários para proporcionar as melhores probabilidades, mas nenhum avistamento concreto pode ser garantido.",
+  "legal": {
+    "draftNotice": "Rascunho: esta página ainda não foi revista por um advogado. Os elementos assinalados com <tbc>[A confirmar]</tbc> aguardam informações da {siteName}.",
+    "tbc": "[A confirmar: {hint}]",
+    "lastUpdated": "Última atualização: {date}",
+    "contents": "Nesta página",
+    "englishOnly": "Este documento ainda não está disponível em português. Apresenta-se abaixo a versão inglesa.",
+    "seeAlso": "Ver também"
+  },
+  "schedule": {
+    "departureRule": "Partida no {which} {weekday} de {months}",
+    "nth": {
+      "1": "primeiro",
+      "2": "segundo",
+      "3": "terceiro",
+      "4": "quarto",
+      "-1": "último"
+    }
+  }
+}

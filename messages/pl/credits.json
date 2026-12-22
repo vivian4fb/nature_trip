@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "Autorzy zdjęć i map",
+    "description": "Fotografowie, licencje i źródła danych mapowych wykorzystanych na stronie Wildora Expeditions."
+  },
+  "head": {
+    "title": "Autorzy zdjęć i map",
+    "lede": "Korzystamy wyłącznie ze zdjęć i danych mapowych, do których mamy prawo. Oto źródło każdego z nich."
+  },
+  "wildlife": {
+    "heading": "Zdjęcia przyrody i siedlisk",
+    "body": "Zdjęcia gatunków i siedlisk na całej stronie dostarczył zespół Wildory, z wyjątkiem tych wymienionych poniżej. Prosimy nie wykorzystywać zdjęć zespołu bez zgody.",
+    "commons": "Te zdjęcia pochodzą z Wikimedia Commons i są dostępne na otwartych licencjach. Wersje po edycji udostępniamy na tej samej licencji co oryginał."
+  },
+  "landscape": {
+    "heading": "Zdjęcia krajobrazów",
+    "body": "Zdjęcia krajobrazów w programach na <link>stronach wypraw</link> pochodzą z Wikimedia Commons i są dostępne na otwartych licencjach. Wersje po edycji udostępniamy na tej samej licencji co oryginał.",
+    "photo": "Fot. {author}, <sourceLink>{source}</sourceLink>, <licenceLink>{licence}</licenceLink>",
+    "changes": "Zmiany: {changes}."
+  },
+  "maps": {
+    "heading": "Mapy",
+    "body": "Mapy powstały na podstawie danych <naturalEarth>Natural Earth</naturalEarth>, które należą do domeny publicznej. Granice Indii przedstawiono według zbioru danych Natural Earth uwzględniającego indyjski punkt widzenia. Linie tras i położenie przystanków są przybliżone i służą wyłącznie orientacji. Linki do poszczególnych miejsc otwierają się w <osm>OpenStreetMap</osm> (© autorzy OpenStreetMap)."
+  },
+  "typefaces": {
+    "heading": "Kroje pisma",
+    "body": "Hanken Grotesk, na licencji SIL Open Font License."
+  },
+  "wrongCredit": "Coś na tej stronie jest Państwa autorstwa i zostało błędnie podpisane? <link>Prosimy o wiadomość</link>, a poprawimy to lub usuniemy."
+}

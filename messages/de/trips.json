@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Reisen & Termine",
+    "description": "{count, plural, one {# naturkundlich geführte Kleingruppenreise} other {# naturkundlich geführte Kleingruppenreisen}} in Indien, von den Westghats bis zum Himalaya: Reiseverläufe und Routenkarten."
+  },
+  "pageNav": {
+    "label": "Auf dieser Seite"
+  },
+  "head": {
+    "title": "Geführte Reisen, <accent>ehrliche Erwartungen</accent>",
+    "lede": "Naturreisen in kleinen Gruppen unter naturkundlicher Leitung, in den Westghats, in Zentralindien und im Himalaya. Auf jeder Reiseseite finden Sie den Verlauf Tag für Tag und eine Karte. Die Termine folgen demnächst."
+  },
+  "nav": {
+    "title": "Reisen",
+    "where": "Reiseziele",
+    "trips": "Reisen & Termine",
+    "private": "Privatreisen & Tagestouren"
+  },
+  "where": {
+    "title": "Wohin unsere Reisen führen",
+    "body": "Die Route zu den Endemiten der Westghats führt vom Tieflandwald bei Thattekad in Kerala über das Shola-Land oberhalb von Munnar und Ooty bis ins Tigerland von Bandipur in Karnataka. Wählen Sie auf der Karte eine Region, um die zugehörige Reise zu öffnen."
+  },
+  "list": {
+    "title": "Wählen Sie Ihre Reise",
+    "intro": "Kleine Gruppen zu festen Terminen. Neue Termine folgen demnächst."
+  },
+  "card": {
+    "duration": "Dauer",
+    "difficulty": "Schwierigkeit",
+    "season": "Saison",
+    "nextDepartures": "Nächste Termine",
+    "comingSoon": "Demnächst",
+    "cta": "Verlauf, Karte & Termine"
+  },
+  "private": {
+    "title": "Privatreisen & Tagestouren",
+    "intro": "Jede dieser Routen ist auch als Privatreise zu Ihrem Wunschtermin möglich.",
+    "bestFor": "Ideal für:",
+    "plan": "Privatreise planen",
+    "whatsappMessage": "Hallo Wildora, ich möchte eine Privatreise oder eine Tagestour planen. Unsere Termine, Gruppengröße und Interessen: ",
+    "enquiry": "Anfrage senden",
+    "groups": "Planen Sie für eine Schule, eine Universität oder einen Verein?",
+    "groupsLink": "Reisen für Gruppen & Schulen"
+  }
+}

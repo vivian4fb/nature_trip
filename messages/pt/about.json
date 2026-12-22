@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Sobre a Índia selvagem",
+    "description": "Porque existe a Wildora, por onde viajamos na Índia e a região que conhecemos melhor: os Gates Ocidentais, com fauna que não existe em mais nenhum lugar."
+  },
+  "hero": {
+    "title": "Um país, muitos mundos selvagens",
+    "lede": "Dentro das mesmas fronteiras, a Índia reúne floresta tropical, pradarias de altitude envoltas em nuvens, florestas de tigres e vales dos Himalaias. Organizamos viagens em três destes mundos e há um que conhecemos melhor do que os outros: os Gates Ocidentais, no Sul da Índia.",
+    "caption": "Floresta shola e pradaria, o mosaico de altitude do sul dos Gates Ocidentais.",
+    "imageAlt": "Um grupo de um curso de campo caminha em fila indiana por uma pradaria de altitude, abaixo de colinas cobertas de floresta",
+    "photoNote": "Num dos nossos cursos de campo, janeiro de 2012."
+  },
+  "origin": {
+    "title": "Porque existe a Wildora",
+    "paragraphs": [
+      "Muito antes de a Wildora ter nome, os nossos naturalistas já andavam no terreno: a estudar hienas-riscadas na Reserva de Tigres de Sanjay Dubri, a registar borboletas nos Gates Orientais, a fazer levantamentos nas florestas e zonas húmidas dos Gates Ocidentais e a ensinar ciências do ambiente no Bishop Heber College, em Tiruchirappalli. Guiar viagens veio depois. Primeiro esteve o trabalho de campo.",
+      "Criámos a Wildora para propor as viagens que nós próprios gostaríamos de fazer: percursos planeados pelos naturalistas que os conduzem, grupos pequenos e tempo suficiente em cada paragem para observar, em vez de ir riscando nomes de uma lista."
+    ],
+    "link": "Conheça os naturalistas"
+  },
+  "regions": {
+    "title": "Por onde viajamos",
+    "lede": "Cada região na época que convém à sua fauna.",
+    "items": {
+      "westernGhats": {
+        "name": "Gates Ocidentais",
+        "note": "A nossa região de origem, no Sul da Índia, onde os nossos naturalistas fizeram grande parte da sua investigação de campo. Floresta tropical de baixa altitude, pradarias shola de montanha e reservas de tigres, com fauna que não existe em mais nenhum lugar."
+      },
+      "centralIndia": {
+        "name": "Índia Central",
+        "note": "Terra de tigres: florestas secas, margens de rios, prados e zonas-tampão ricas em aves."
+      },
+      "himalaya": {
+        "name": "Himalaias",
+        "note": "Faisões, aves de altitude, mamíferos florestais e vistas de montanha."
+      }
+    }
+  },
+  "habitats": {
+    "title": "A nossa região, habitat a habitat",
+    "intro": "Os Gates Ocidentais são Património Mundial da UNESCO e mais antigos do que os Himalaias. Na viagem «{trip}», a floresta muda por completo de um dia para o outro. Estes são os seus habitats, pela ordem em que os encontramos.",
+    "items": {
+      "lowland": {
+        "title": "Floresta de baixa altitude",
+        "places": "Santuário de Aves de Thattekad e rio Periyar, Kerala"
+      },
+      "shola": {
+        "title": "Floresta shola e pradaria",
+        "places": "Pampadum Shola e Eravikulam (Rajamalai)"
+      },
+      "rainShadow": {
+        "title": "Floresta de sombra pluviométrica",
+        "places": "Santuário de Vida Selvagem de Chinnar, nas encostas secas do lado oriental"
+      },
+      "fragments": {
+        "title": "Fragmentos de floresta tropical e plantações de chá",
+        "places": "Reserva de Tigres de Anamalai, Valparai, Nallamudi e Sholayar"
+      },
+      "nilgiris": {
+        "title": "Montes Nilgiris",
+        "places": "Doddabetta, Wenlock Downs e Jardim Botânico Governamental, Ooty"
+      },
+      "tigerCountry": {
+        "title": "Terra de tigres",
+        "places": "Reserva de Tigres de Bandipur, Karnataka"
+      }
+    },
+    "link": "Siga o percurso de 10 dias, dia a dia"
+  },
+  "endemics": {
+    "title": "Em mais nenhum lugar",
+    "intro": "O macaco-de-cauda-de-leão, o tahr-dos-nilgiris e estas aves só vivem nos Gates Ocidentais. Todas as seis são espécies-alvo da viagem «{trip}».",
+    "link": "Ver a galeria de campo"
+  },
+  "howWeTravel": {
+    "title": "Como viajamos",
+    "body": "O turismo de natureza só funciona quando respeita as regras dos parques, as comunidades locais, o comportamento dos animais e os limites de cada habitat. A nossa parte é planear bons percursos, criar expectativas honestas e ajudar a ver a floresta sem tratar os animais como adereços.",
+    "link": "O que fazemos e o que não fazemos no terreno"
+  }
+}

@@ -7,6 +7,7 @@ import { Link, usePathname } from '@/i18n/navigation';
 import type { Messages } from '@/messages';
 import { SITE } from '@/lib/site';
 import { rememberLocale } from './LanguageSwitcher';
+import Flag from './Flag';
 import LeafMark from './LeafMark';
 
 /* Labels are keys into messages/<locale>/common.json → nav. */
@@ -220,7 +221,7 @@ export default function Navigation() {
           {dropdown(
             'language',
             <>
-              <GlobeIcon />
+              <Flag locale={locale} />
               {locale.toUpperCase()}
             </>,
             LOCALES.map((l) => (
@@ -231,18 +232,19 @@ export default function Navigation() {
                     locale={l}
                     hrefLang={LOCALE_META[l].hreflang}
                     lang={LOCALE_META[l].htmlLang}
-                    className="nav-drop__link"
+                    className="nav-drop__link nav-drop__link--lang"
                     aria-current={l === locale ? 'true' : undefined}
                     onClick={() => {
                       rememberLocale(l);
                       setDrop(null);
                     }}
                   >
+                    <Flag locale={l} />
                     {LOCALE_META[l].name}
                   </Link>
                 ) : (
                   <span className="nav-drop__link nav-drop__link--off">
-                    <span lang={LOCALE_META[l].htmlLang}>{LOCALE_META[l].name}</span>
+                    <span className="flex items-center gap-3" lang={LOCALE_META[l].htmlLang}><Flag locale={l} />{LOCALE_META[l].name}</span>
                     <span className="text-xs">{tl('soon')}</span>
                   </span>
                 )}
@@ -327,11 +329,3 @@ export default function Navigation() {
   );
 }
 
-function GlobeIcon() {
-  return (
-    <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" aria-hidden="true">
-      <circle cx="12" cy="12" r="9" />
-      <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" />
-    </svg>
-  );
-}

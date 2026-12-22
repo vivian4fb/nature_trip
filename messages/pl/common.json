@@ -1,0 +1,123 @@
+{
+  "siteName": "Wildora Expeditions",
+  "skipToContent": "Przejdź do treści",
+  "meta": {
+    "siteName": "Wildora Expeditions",
+    "title": "Ptaki i dzika przyroda Ghatów Zachodnich | Wildora Expeditions",
+    "description": "Wyprawy w małych grupach w indyjskie Ghaty Zachodnie z przyrodnikami ze stopniem doktora: endemiczne ptaki, nilgiritary, makaki lwie.",
+    "ogImageAlt": "Młody tygrys bengalski i napis „Discover Wild India”"
+  },
+  "jsonLd": {
+    "areaServed": "Indie: Ghaty Zachodnie, Indie Środkowe i Himalaje",
+    "description": "Wyprawy przyrodnicze w małych grupach po Indiach, prowadzone przez przyrodników, przede wszystkim w Ghatach Zachodnich na południu kraju.",
+    "home": "Strona główna"
+  },
+  "nav": {
+    "label": "Menu główne",
+    "homeLabel": "Wildora Expeditions — strona główna",
+    "planTrip": "Zaplanuj wyprawę",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu",
+    "trips": "Wyprawy",
+    "tripsAll": "Wyprawy i terminy",
+    "whenToVisit": "Kiedy jechać",
+    "customGroups": "Programy dla grup",
+    "species": "Gatunki",
+    "about": "O nas",
+    "aboutIndia": "O dzikich Indiach",
+    "naturalists": "Nasi przyrodnicy",
+    "travelInfo": "Przed podróżą",
+    "practical": "Informacje praktyczne",
+    "faq": "FAQ"
+  },
+  "footer": {
+    "tagline": "Wyprawy przyrodnicze w małych grupach po Ghatach Zachodnich i nie tylko, prowadzone przez przyrodników ze stopniem doktora. Bez pośpiechu, z uważnością, bez zbędnych śladów.",
+    "explore": "Odkrywaj",
+    "beforeYouTravel": "Przed podróżą",
+    "talkToUs": "Kontakt",
+    "replyHours": "Na wiadomości odpowiada nasz zespół w Indiach (czas IST, UTC+5:30).",
+    "sendEnquiry": "Wyślij zapytanie",
+    "copyright": "© {year} Wildora Expeditions. Etyczne wyprawy przyrodnicze o niewielkim wpływie na środowisko.",
+    "noGuarantee": "Spotkania z dzikimi zwierzętami nigdy nie są gwarantowane: przyroda ma własny rozkład dnia.",
+    "legalLabel": "Informacje prawne",
+    "links": {
+      "trips": "Wyprawy i terminy",
+      "naturalists": "Nasi przyrodnicy",
+      "species": "Galeria gatunków",
+      "whenToVisit": "Kiedy jechać",
+      "about": "O dzikich Indiach",
+      "practical": "Informacje praktyczne",
+      "faq": "FAQ",
+      "customGroups": "Programy dla grup",
+      "contact": "Kontakt i zapytania"
+    },
+    "legal": {
+      "notice": "Nota prawna",
+      "terms": "Warunki rezerwacji",
+      "packageTravel": "Informacje o imprezach turystycznych",
+      "privacy": "Prywatność",
+      "cookies": "Pliki cookie",
+      "accessibility": "Dostępność",
+      "credits": "Autorzy zdjęć i map"
+    }
+  },
+  "whatsapp": {
+    "default": "Dzień dobry, chcę dowiedzieć się więcej o wyprawach przyrodniczych Wildory z przewodnikiem.",
+    "footer": "Dzień dobry! Chcę zaplanować wyprawę przyrodniczą z Wildorą.",
+    "floatingText": "Napisz na WhatsApp"
+  },
+  "language": {
+    "label": "Język",
+    "button": "Język: {language}",
+    "switchTo": "Zmień język: {language}",
+    "soon": "wkrótce"
+  },
+  "gallery": {
+    "enlarge": "Powiększ zdjęcie: {name}",
+    "enlargeHint": "powiększ zdjęcie",
+    "previous": "Poprzedni gatunek",
+    "next": "Następny gatunek",
+    "carousel": "karuzela"
+  },
+  "lightbox": {
+    "hideCaptions": "Ukryj podpisy",
+    "showCaptions": "Pokaż podpisy",
+    "close": "Zamknij",
+    "previous": "Poprzednie",
+    "next": "Następne",
+    "dialog": "Podgląd zdjęć",
+    "carousel": "Karuzela",
+    "gallery": "Galeria zdjęć",
+    "slide": "Zdjęcie",
+    "slideOf": "{index} z {total}",
+    "caption": "Podpis"
+  },
+  "facts": {
+    "size": "Wymiary",
+    "status": "Status",
+    "range": "Zasięg",
+    "endemicTo": "Endemit",
+    "habitat": "Siedlisko",
+    "whereWeLook": "Gdzie szukamy",
+    "credit": "Fot. {credit}"
+  },
+  "wildlifeDisclaimer": "To, jakie zwierzęta uda się zobaczyć, zależy od pory roku, pogody i warunków panujących na miejscu danego dnia. Trasy i godziny planujemy tak, aby szanse były jak największe, ale żadnej konkretnej obserwacji nie możemy zagwarantować.",
+  "legal": {
+    "draftNotice": "Wersja robocza: tej strony nie sprawdził jeszcze prawnik. W miejscach oznaczonych <tbc>[Do potwierdzenia]</tbc> czekamy na dane od {siteName}.",
+    "tbc": "[Do potwierdzenia: {hint}]",
+    "lastUpdated": "Ostatnia aktualizacja: {date}",
+    "contents": "Na tej stronie",
+    "englishOnly": "Ten dokument nie jest jeszcze dostępny w języku polskim. Poniżej znajduje się wersja angielska.",
+    "seeAlso": "Zobacz też"
+  },
+  "schedule": {
+    "departureRule": "Termin wyjazdu: {which} {weekday} miesiąca ({months})",
+    "nth": {
+      "1": "pierwsza",
+      "2": "druga",
+      "3": "trzecia",
+      "4": "czwarta",
+      "-1": "ostatnia"
+    }
+  }
+}

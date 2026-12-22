@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "Os nossos naturalistas",
+    "description": "Conheça os naturalistas que guiam as viagens da Wildora: investigadores e educadores nas áreas das aves, borboletas, mamíferos e ecossistemas tropicais."
+  },
+  "hero": {
+    "title": "Guiados por quem <accent>estuda estas florestas</accent>",
+    "lede": "Os nossos guias são naturalistas, investigadores e educadores que passaram anos a estudar as aves, as borboletas, os mamíferos e as florestas da Índia. Levam esse conhecimento de campo às viagens que conduzem, mantendo cada dia descontraído, prático e agradável."
+  },
+  "card": {
+    "portraitAlt": "Retrato de {name}",
+    "specialism": "Especialidade",
+    "experience": "Experiência"
+  },
+  "why": {
+    "title": "O que muda com um guia naturalista",
+    "items": [
+      {
+        "title": "Encontrar e identificar",
+        "body": "Ajuda para descobrir o que ali está, identificá-lo pela vista e pelo canto e perceber como vive, dos calaus no alto das árvores às rãs junto a um ribeiro."
+      },
+      {
+        "title": "Explicações para todos",
+        "body": "Explicações claras no terreno, tanto para quem vem pela primeira vez como para naturalistas experientes, a um ritmo que deixa tempo para ver e ouvir."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Dúvidas sobre uma espécie ou um percurso?",
+    "lede": "Escreva-nos a dizer o que gostaria de ver e quando pode viajar. Dizemos-lhe com franqueza o que é provável e qual a viagem mais adequada.",
+    "whatsappMessage": "Olá, Wildora. Tenho uma pergunta para um dos vossos naturalistas.",
+    "askWhatsApp": "Perguntar por WhatsApp",
+    "trips": "Ver viagens e datas"
+  }
+}

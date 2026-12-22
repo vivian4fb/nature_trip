@@ -1,0 +1,22 @@
+{
+ "bengal-tiger": {
+  "commonName": "Tigre-de-bengala",
+  "habitat": "Florestas, pradarias, mangais e habitats ribeirinhos",
+  "fieldNote": "Observa-se melhor em safaris pacientes, lendo pegadas e escutando os gritos de alarme."
+ },
+ "great-hornbill": {
+  "commonName": "Calau-bicórnio",
+  "habitat": "Florestas maduras, perenifólias e húmidas",
+  "fieldNote": "Escute o bater pesado das asas e observe as árvores com fruto ao início da manhã."
+ },
+ "southern-birdwing": {
+  "commonName": "Asa-de-pássaro-do-sul",
+  "habitat": "Orlas e clareiras da floresta",
+  "fieldNote": "Uma das duas maiores borboletas da Índia, vista muitas vezes a voar alto ao longo das orlas da floresta."
+ },
+ "rhododendron": {
+  "commonName": "Rododendro",
+  "habitat": "Florestas dos Himalaias e das terras altas",
+  "fieldNote": "A floração espetacular da primavera atrai aves, insetos e fotógrafos."
+ }
+}

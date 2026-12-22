@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "Seite nicht gefunden",
+    "description": "Diese Seite gibt es nicht oder sie ist umgezogen. Hier finden Sie zurück zu den Reisen, den Naturkundigen und der Artengalerie von Wildora."
+  },
+  "title": "Die <accent>Fährte verloren?</accent>",
+  "lede": "Diese Seite gibt es nicht oder sie ist umgezogen. Auch gute Fährtenleser verlieren ab und zu eine Spur. Hier geht es zurück.",
+  "home": "Zur Startseite",
+  "trips": "Reisen & Termine ansehen",
+  "go": "Öffnen",
+  "onward": {
+    "experts": { "title": "Unsere Naturkundigen", "body": "Lernen Sie die Menschen kennen, die unsere Reisen leiten." },
+    "species": { "title": "Artengalerie", "body": "Stöbern Sie nach Gruppen in den Feldaufnahmen." },
+    "whenToVisit": { "title": "Beste Reisezeit", "body": "Sehen Sie, welche Reisen in Ihrem Monat stattfinden." },
+    "contact": { "title": "Anfrage senden", "body": "Nennen Sie uns Ihre Reisedaten und Interessen." }
+  },
+  "specific": "Suchen Sie etwas Bestimmtes?",
+  "askWhatsApp": "Per WhatsApp fragen",
+  "whatsappMessage": "Hallo Wildora, ich konnte eine Seite auf Ihrer Website nicht finden. Können Sie mir helfen?"
+}

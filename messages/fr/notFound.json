@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Page introuvable",
+    "description": "Cette page n’existe pas ou a été déplacée. Retrouvez les voyages Wildora, les naturalistes et la galerie des espèces."
+  },
+  "title": "Vous avez perdu <accent>la piste ?</accent>",
+  "lede": "Cette page n’existe pas, ou elle a été déplacée. Même les bons pisteurs perdent parfois une trace. Voici le chemin du retour.",
+  "home": "Retour à l’accueil",
+  "trips": "Voir les voyages et dates",
+  "go": "Y aller",
+  "onward": {
+    "experts": {
+      "title": "Nos naturalistes",
+      "body": "Découvrez les personnes qui guident nos voyages."
+    },
+    "species": {
+      "title": "Galerie des espèces",
+      "body": "Parcourez les photos de terrain par groupe."
+    },
+    "whenToVisit": {
+      "title": "Quand partir",
+      "body": "Voyez quels voyages ont lieu pendant votre mois."
+    },
+    "contact": {
+      "title": "Envoyer une demande",
+      "body": "Indiquez-nous vos dates et vos centres d’intérêt."
+    }
+  },
+  "specific": "Vous cherchez quelque chose de précis ?",
+  "askWhatsApp": "Nous poser la question sur WhatsApp",
+  "whatsappMessage": "Bonjour Wildora, je ne trouve pas une page de votre site. Pouvez-vous m’aider ?"
+}

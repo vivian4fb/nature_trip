@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "Nie znaleziono strony",
+    "description": "Ta strona nie istnieje lub została przeniesiona. Stąd można wrócić do wypraw, przyrodników i galerii gatunków Wildory."
+  },
+  "title": "Zgubiony <accent>trop?</accent>",
+  "lede": "Ta strona nie istnieje albo została przeniesiona. Nawet dobrym tropicielom zdarza się zgubić ślad. Oto droga powrotna.",
+  "home": "Strona główna",
+  "trips": "Zobacz wyprawy i terminy",
+  "go": "Przejdź",
+  "onward": {
+    "experts": { "title": "Nasi przyrodnicy", "body": "Poznaj osoby, które prowadzą nasze wyprawy." },
+    "species": { "title": "Galeria gatunków", "body": "Przeglądaj zdjęcia z terenu według grup." },
+    "whenToVisit": { "title": "Kiedy jechać", "body": "Sprawdź, które wyprawy odbywają się w danym miesiącu." },
+    "contact": { "title": "Wyślij zapytanie", "body": "Podaj termin i zainteresowania." }
+  },
+  "specific": "Szukają Państwo czegoś konkretnego?",
+  "askWhatsApp": "Zapytaj na WhatsApp",
+  "whatsappMessage": "Dzień dobry, nie mogę znaleźć pewnej strony w witrynie Wildory. Proszę o pomoc."
+}

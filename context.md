@@ -34,11 +34,11 @@ branch served by GitHub Pages (enabled on the fork 2026-10-14). The owner asked 
   (it repeated the same photos); `sceneryHighlights` stays in `lib/data.ts` as tripFit evidence.
   Home/About "10-day route" links go to `/trips/western-ghats-endemics/#itinerary`, and the static
   404 forwards old `/journey/` links there (`MOVED` in `app/not-found.tsx`).
-- **Languages, step 1:** every page under `app/[locale]/`, only English published (`/nature_trip/en/...`).
-  Bare `/nature_trip/` picks the language; the 404 forwards old unprefixed links. Wording in
-  `messages/en/*.json`; long-form content in `lib/` behind overlays; legal docs per language in
-  `content/legal/`. Guide: `messages/README.md`. Five more languages planned, translated only once
-  the English copy is final.
+- **Languages (2026-12-22):** all six published: en, fr, de, es, pt (Portugal), pl, with flags in the
+  menu (`components/Flag.tsx`). Wording in `messages/<locale>/*.json`; long-form content in `lib/` with
+  overlays in `content/<locale>/`. Guide: `messages/README.md`. Machine-translated by Claude and reread
+  against the English; no native speaker has checked it. Legal documents stay English with a notice
+  until a lawyer has reviewed translations. After editing English, update the same key in every language.
 - **Legal pages (drafts, visible "[To be confirmed]" markers):** legal notice, booking conditions,
   package travel information, privacy, cookies, accessibility. Reviewed by 131 agents; 25 confirmed
   problems fixed and re-checked. A lawyer must still review (`SITE.legal.reviewed`).

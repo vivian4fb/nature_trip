@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Grupos a medida",
+    "description": "Programas de naturaleza guiados y a medida en la India para familias, amigos, grupos privados, clubes, empresas, colegios y universidades."
+  },
+  "actions": {
+    "whatsapp": "Planificar por WhatsApp",
+    "whatsappMessage": "Hola, Wildora: me gustaría planificar un viaje a medida para nuestro grupo.\nTipo de grupo: \nNúmero de personas: \nEdades: \nFechas preferidas: \nIntereses: ",
+    "enquiry": "Enviar una consulta"
+  },
+  "hero": {
+    "title": "Un viaje pensado para su grupo",
+    "lede": "Cuéntenos quién viene y qué les gustaría vivir, y diseñaremos un programa guiado en torno a sus fechas, ritmo, intereses y comodidad."
+  },
+  "groupTypes": {
+    "title": "Todo tipo de grupos",
+    "intro": "Nuestra propuesta habitual son unas vacaciones de naturaleza bien guiadas, no un curso de campo académico.",
+    "academicLink": "Opciones académicas",
+    "items": {
+      "families": {
+        "title": "Familias",
+        "body": "Días de naturaleza a ritmo tranquilo, con safaris, paseos cortos, observación de aves, miradores, comida local y descanso suficiente para todas las edades.",
+        "photo": {
+          "alt": "Un grupo en una barca de madera avanza despacio, a pértiga, entre los manglares",
+          "caption": "En barca por los manglares, enero de 2012"
+        }
+      },
+      "friends": {
+        "title": "Amigos y grupos privados",
+        "body": "Una salida solo para ustedes en sus fechas, con guía propio, una ruta a la medida de sus intereses y el ritmo diario que elijan.",
+        "photo": {
+          "alt": "Un grupo comparte una comida del sur de la India servida en hojas de plátano en una mesa larga",
+          "caption": "Comida en ruta, enero de 2012"
+        }
+      },
+      "clubs": {
+        "title": "Clubes y asociaciones",
+        "body": "Grupos de observación de aves, fotografía e historia natural: aves objetivo, mamíferos, mariposas o temas macro, sesiones en la selva con poca luz y apoyo paciente sobre el terreno.",
+        "photo": {
+          "alt": "Observadores de aves con prismáticos, un telescopio terrestre y cuadernos junto al muro de un lago",
+          "caption": "Observación de aves en un lago, enero de 2012"
+        }
+      },
+      "companies": {
+        "title": "Empresas y retiros",
+        "body": "Inmersión en la naturaleza, jornadas de equipo, fauna desde el lodge, rutas paisajísticas y paseos guiados por el bosque, organizados según su agenda.",
+        "photo": {
+          "alt": "Un grupo camina por una loma de pastizal sobre el bosque de shola, con montañas al fondo",
+          "caption": "Una caminata sobre el bosque de shola, enero de 2012"
+        }
+      },
+      "international": {
+        "title": "Visitantes internacionales",
+        "body": "Notas de ruta, un plan pensado para su comodidad y observación de fauna con guía, todo adaptado a sus vuelos.",
+        "photo": {
+          "alt": "Visitantes extranjeros observan aves al amanecer desde una tranquila carretera forestal, con un guía y un telescopio terrestre",
+          "caption": "Observación de aves junto a la carretera al amanecer, enero de 2012"
+        }
+      },
+      "schools": {
+        "title": "Colegios y universidades",
+        "body": "Módulos cortos, cursos de campo y campamentos juveniles, dirigidos por naturalistas que han enseñado ciencias ambientales.",
+        "photo": {
+          "alt": "Estudiantes, sentados y de pie en una pista forestal, toman notas de campo con sus profesores",
+          "caption": "Notas de campo en una pista forestal, enero de 2010"
+        }
+      }
+    }
+  },
+  "sampleDay": {
+    "title": "Un día de ejemplo en grupo",
+    "lede": "Es solo un ejemplo. El ritmo cambia con la temporada, el tiempo, los permisos, las edades y la energía del grupo.",
+    "caption": "Un día de ejemplo en un programa a medida para grupos",
+    "rows": [
+      {
+        "time": "06:00–09:00",
+        "what": "Safari guiado, observación de aves o paseo por un humedal o por el bosque, cuando la fauna está más activa"
+      },
+      {
+        "time": "09:00–11:00",
+        "what": "Desayuno, notas para la lista de especies y tiempo libre"
+      },
+      {
+        "time": "11:00–13:00",
+        "what": "Visita a una aldea, un paisaje, un río, un bosque, una plantación de té o de especias o un mirador, según la región"
+      },
+      {
+        "time": "13:00–15:30",
+        "what": "Comida y descanso durante las horas de más calor o más lluvia"
+      },
+      {
+        "time": "15:30–18:00",
+        "what": "Paseo por el borde del bosque, recorrido de safari, sesión de fotografía, visita a un humedal o recorrido panorámico en vehículo"
+      },
+      {
+        "time": "Después de cenar",
+        "what": "Paseo nocturno opcional en busca de ranas, reptiles, búhos, polillas y sonidos de la selva, donde las normas lo permitan"
+      }
+    ]
+  },
+  "customise": {
+    "title": "Qué se puede personalizar",
+    "intro": "Cada programa a medida se planifica según el tamaño del grupo, las edades, la capacidad para caminar, el tiempo, el acceso al bosque, la duración de los trayectos, las necesidades alimentarias y la observación segura de la fauna.",
+    "options": [
+      {
+        "term": "Especies objetivo",
+        "items": [
+          "Tigres",
+          "Leopardos",
+          "Elefantes",
+          "Cálaos",
+          "Endemismos de los Ghats occidentales",
+          "Faisanes",
+          "Ranas y reptiles",
+          "Mariposas",
+          "Orquídeas",
+          "Otras especialidades de cada hábitat"
+        ],
+        "note": "Planificamos para tener las mejores posibilidades, nunca una garantía."
+      },
+      {
+        "term": "Estilo de viaje",
+        "items": [
+          "Vacaciones relajadas",
+          "Centrado en safaris",
+          "Centrado en la fotografía",
+          "Aventura en el monzón",
+          "Familiar",
+          "Académico"
+        ]
+      },
+      {
+        "term": "Actividades",
+        "items": [
+          "Safaris en jeep",
+          "Observación de aves",
+          "Paseos nocturnos, donde las normas lo permitan",
+          "Visitas a humedales",
+          "Paradas en cascadas",
+          "Senderos de montaña",
+          "Mercados locales",
+          "Repaso de la lista de especies"
+        ]
+      },
+      {
+        "term": "Comodidad",
+        "items": [
+          "Categoría del lodge",
+          "Intensidad de los safaris",
+          "Dificultad de las caminatas",
+          "Preferencias de habitación",
+          "Necesidades alimentarias"
+        ]
+      },
+      {
+        "term": "Duración",
+        "items": [
+          "Medio día con guía",
+          "Escapadas de fin de semana",
+          "Viajes de 4 a 7 días",
+          "Rutas más largas por varias regiones"
+        ]
+      },
+      {
+        "term": "De qué podemos encargarnos",
+        "items": [
+          "Recogida en el aeropuerto o la estación de tren, cuando sea viable",
+          "Transporte entre los lugares de observación",
+          "Alojamiento acorde con la comodidad y el presupuesto que busquen",
+          "Planificación de las dietas, con comidas aptas para vegetarianos",
+          "Permisos de los parques y coordinación de accesos",
+          "Notas de ruta, consejos de equipaje y listas de especies objetivo"
+        ]
+      }
+    ]
+  },
+  "academic": {
+    "title": "Opciones académicas, si las necesitan",
+    "intro": "Entre nuestros naturalistas hay profesores, actuales y anteriores, de ciencias ambientales del Bishop Heber College de Tiruchirappalli, con experiencia en campamentos de naturaleza y aprendizaje de campo para colegios y universidades. <link>Conozca a los naturalistas</link>",
+    "items": [
+      {
+        "title": "Módulos cortos",
+        "body": "Programas de tres a cinco días que introducen la ecología tropical, la observación de especies y la conservación a través del trabajo de campo."
+      },
+      {
+        "title": "Cursos de campo",
+        "body": "Programas más largos para centros universitarios, con métodos de campo, registro de datos, proyectos de los estudiantes y sesiones de repaso."
+      },
+      {
+        "title": "Campamentos juveniles",
+        "body": "Campamentos estructurados con paseos por la naturaleza adaptados a la edad, actividades, técnicas de observación y reflexión guiada en grupo."
+      }
+    ],
+    "photos": {
+      "lecture": {
+        "alt": "Estudiantes y profesores en una clase durante un curso de campo",
+        "caption": "Una clase durante un curso de campo, enero de 2012"
+      },
+      "shore-notes": {
+        "alt": "Estudiantes sobre un malecón toman notas de las aves de la orilla",
+        "caption": "Notas de campo en la orilla, enero de 2010"
+      }
+    }
+  },
+  "cta": {
+    "title": "Cuéntenos qué busca su grupo",
+    "lede": "Indíquenos fechas, tamaño del grupo, edades, intereses, presupuesto aproximado y nivel de comodidad. Le propondremos una ruta y un programa guiado.",
+    "healthTitle": "Salud y seguro",
+    "healthRequired": "Obligatorio para todos los viajeros",
+    "healthBody": "Todos los miembros del grupo, incluidos los estudiantes y el personal acompañante, necesitan un seguro médico de viaje de cobertura amplia y deben informarnos de cualquier problema de salud o alergia antes de reservar.",
+    "healthLink": "Salud, seguro e información médica"
+  }
+}

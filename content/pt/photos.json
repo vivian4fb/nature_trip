@@ -1,0 +1,311 @@
+{
+ "common-indian-toad": {
+  "name": "Sapo-asiático-comum"
+ },
+ "green-frog": {
+  "name": "Rã verde (Euphlyctis)"
+ },
+ "painted-frog": {
+  "name": "Rã pintada (Uperodon)"
+ },
+ "bar-headed-goose": {
+  "name": "Ganso-de-cabeça-listada"
+ },
+ "blue-bearded-bee-eater": {
+  "name": "Abelharuco-de-barba-azul"
+ },
+ "blue-tailed-bee-eater": {
+  "name": "Abelharuco-de-cauda-azul"
+ },
+ "collared-dove": {
+  "name": "Rola-turca"
+ },
+ "dusky-eagle-owl": {
+  "name": "Bufo-fuliginoso"
+ },
+ "himalayan-whistling-thrush": {
+  "name": "Tordo-assobiador-azul"
+ },
+ "hoopoe": {
+  "name": "Poupa"
+ },
+ "indian-roller": {
+  "name": "Rolieiro-indiano"
+ },
+ "white-throated-kingfisher": {
+  "name": "Guarda-rios-de-peito-branco"
+ },
+ "legge-s-hawk-eagle": {
+  "name": "Águia-gavião-do-ceilão"
+ },
+ "lesser-yellownape-woodpecker": {
+  "name": "Pica-pau-de-nuca-amarela-pequeno"
+ },
+ "montagu-s-harrier": {
+  "name": "Tartaranhão-caçador"
+ },
+ "mottled-wood-owl": {
+  "name": "Coruja-ocelada"
+ },
+ "osprey": {
+  "name": "Águia-pesqueira"
+ },
+ "indian-paradise-flycatcher": {
+  "name": "Monarca-indiano"
+ },
+ "indian-peafowl": {
+  "name": "Pavão-indiano"
+ },
+ "pied-cuckoo": {
+  "name": "Cuco-jacobino"
+ },
+ "plain-prinia": {
+  "name": "Prínia-simples"
+ },
+ "purple-heron": {
+  "name": "Garça-vermelha"
+ },
+ "red-whiskered-bulbul": {
+  "name": "Bulbul-de-faces-vermelhas"
+ },
+ "indian-rock-eagle-owl": {
+  "name": "Bufo-indiano"
+ },
+ "sri-lanka-bay-owl": {
+  "name": "Coruja-baia-do-ceilão"
+ },
+ "woolly-necked-stork": {
+  "name": "Cegonha-episcopal-asiática"
+ },
+ "baronet": {
+  "name": "Borboleta-baronete"
+ },
+ "common-map": {
+  "name": "Borboleta-mapa asiática"
+ },
+ "crimson-tip": {
+  "name": "Borboleta-de-pontas-carmesim"
+ },
+ "large-salmon-arab": {
+  "name": "Borboleta-salmão (Colotis)"
+ },
+ "common-leopard-butterfly": {
+  "name": "Borboleta-leopardo-comum"
+ },
+ "southern-birdwing": {
+  "name": "Asa-de-pássaro-do-sul"
+ },
+ "tawny-coster": {
+  "name": "Borboleta-fulva (Acraea)"
+ },
+ "yellow-pansy": {
+  "name": "Junónia-amarela"
+ },
+ "black-faced-langur": {
+  "name": "Langur-cinzento"
+ },
+ "blackbuck": {
+  "name": "Antílope-negro"
+ },
+ "chital-herd": {
+  "name": "Manada de chitais"
+ },
+ "asian-elephant": {
+  "name": "Elefante-asiático"
+ },
+ "asian-elephant-tusker": {
+  "name": "Elefante-asiático com presas"
+ },
+ "nilgiri-tahr": {
+  "name": "Tahr-dos-nilgiris (macho)"
+ },
+ "indian-gaur": {
+  "name": "Gauro"
+ },
+ "indian-giant-squirrel": {
+  "name": "Esquilo-gigante-indiano"
+ },
+ "indian-leopard": {
+  "name": "Leopardo-indiano"
+ },
+ "lion-tailed-macaque": {
+  "name": "Macaco-de-cauda-de-leão"
+ },
+ "slender-loris": {
+  "name": "Lóris-delgado"
+ },
+ "sloth-bear": {
+  "name": "Urso-beiçudo"
+ },
+ "smooth-coated-otter": {
+  "name": "Lontra-de-pelo-liso"
+ },
+ "stripe-necked-mongoose": {
+  "name": "Mangusto-de-pescoço-listado"
+ },
+ "bengal-tiger-on-the-move": {
+  "name": "Tigre-de-bengala em movimento"
+ },
+ "tiger-cub-resting": {
+  "name": "Tigre jovem a descansar"
+ },
+ "tiger-cub": {
+  "name": "Cria de tigre"
+ },
+ "tigress-with-cubs": {
+  "name": "Tigresa com crias"
+ },
+ "bengal-tiger": {
+  "name": "Tigre-de-bengala"
+ },
+ "atlas-moth": {
+  "name": "Borboleta-atlas"
+ },
+ "indian-moon-moth": {
+  "name": "Borboleta-lua-indiana"
+ },
+ "bamboo-forest": {
+  "name": "Floresta de bambu"
+ },
+ "dry-deciduous-forest": {
+  "name": "Floresta caducifólia seca"
+ },
+ "indian-coral-tree": {
+  "name": "Eritrina-indiana"
+ },
+ "evergreen-forest": {
+  "name": "Floresta perenifólia"
+ },
+ "flame-of-the-forest": {
+  "name": "Chama-da-floresta"
+ },
+ "glory-lily": {
+  "name": "Gloriosa"
+ },
+ "grassland-shola-mosaic": {
+  "name": "Mosaico de pradaria e shola"
+ },
+ "montane-shola-forest": {
+  "name": "Floresta shola de montanha"
+ },
+ "nilgiri-rhododendron": {
+  "name": "Rododendro-dos-nilgiris"
+ },
+ "bronze-backed-tree-snake": {
+  "name": "Cobra-arborícola-de-dorso-bronzeado"
+ },
+ "indian-chameleon": {
+  "name": "Camaleão-indiano"
+ },
+ "common-skink": {
+  "name": "Escinco-comum"
+ },
+ "monitor-lizard": {
+  "name": "Varano"
+ },
+ "indian-star-tortoise": {
+  "name": "Tartaruga-estrelada-indiana"
+ },
+ "giant-wood-spider": {
+  "name": "Aranha-gigante-da-seda-dourada"
+ },
+ "indian-red-scorpion": {
+  "name": "Escorpião-vermelho-indiano"
+ },
+ "man-faced-stink-bug": {
+  "name": "Percevejo-de-cara-humana"
+ },
+ "bronze-frog": {
+  "name": "Rã-bronzeada"
+ },
+ "golden-backed-frog": {
+  "name": "Rã-de-dorso-dourado"
+ },
+ "broad-tailed-grassbird": {
+  "name": "Erveira-de-cauda-larga"
+ },
+ "flame-throated-bulbul": {
+  "name": "Bulbul-de-garganta-laranja"
+ },
+ "great-cormorant": {
+  "name": "Corvo-marinho-de-faces-brancas"
+ },
+ "great-indian-hornbill": {
+  "name": "Calau-bicórnio"
+ },
+ "malabar-grey-hornbill": {
+  "name": "Calau-malabar"
+ },
+ "malabar-parakeet": {
+  "name": "Periquito-malabar"
+ },
+ "malabar-trogon": {
+  "name": "Republicano-malabar (macho)"
+ },
+ "malabar-whistling-thrush": {
+  "name": "Tordo-assobiador-do-malabar"
+ },
+ "nilgiri-flycatcher": {
+  "name": "Papa-moscas-dos-nilgiris (macho)"
+ },
+ "nilgiri-pipit": {
+  "name": "Petinha-dos-nilgiris"
+ },
+ "nilgiri-wood-pigeon": {
+  "name": "Pombo-dos-nilgiris"
+ },
+ "white-bellied-treepie": {
+  "name": "Pega-de-barriga-branca"
+ },
+ "white-bellied-woodpecker": {
+  "name": "Pica-pau-de-barriga-branca"
+ },
+ "white-cheeked-barbet": {
+  "name": "Barbudo-de-faces-brancas"
+ },
+ "yellow-throated-bulbul": {
+  "name": "Bulbul-de-garganta-amarela"
+ },
+ "asian-elephant-herd": {
+  "name": "Manada de elefantes-asiáticos"
+ },
+ "indian-wild-dog": {
+  "name": "Cão-selvagem-asiático (dhole)"
+ },
+ "jungle-cat": {
+  "name": "Gato-da-selva"
+ },
+ "nilgiri-tahr-female": {
+  "name": "Tahr-dos-nilgiris (fêmea)"
+ },
+ "rhesus-macaque": {
+  "name": "Macaco-rhesus"
+ },
+ "ruddy-mongoose": {
+  "name": "Mangusto-ruivo"
+ },
+ "anaimalai-spiny-lizard": {
+  "name": "Lagarto-espinhoso-de-anaimalai"
+ },
+ "forest-calotes": {
+  "name": "Calotes-da-floresta"
+ },
+ "green-calotes": {
+  "name": "Calotes-verde"
+ },
+ "hump-nosed-pit-viper": {
+  "name": "Víbora-de-fossetas-de-nariz-arrebitado"
+ },
+ "large-scaled-green-lizard": {
+  "name": "Lagarto-florestal-de-escamas-grandes"
+ },
+ "large-scaled-pit-viper": {
+  "name": "Víbora-de-fossetas-de-escamas-grandes"
+ },
+ "malabar-pit-viper": {
+  "name": "Víbora-de-fossetas-do-malabar"
+ },
+ "saw-scaled-viper": {
+  "name": "Víbora-de-escamas-serrilhadas"
+ }
+}

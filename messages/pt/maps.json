@@ -1,0 +1,49 @@
+{
+  "route": {
+    "day": "Dia {days}",
+    "days": "Dias {days}",
+    "stopDetail": "{days} · {stay}",
+    "arrival": "Chegada",
+    "departureOption": "Opção de partida",
+    "srStop": "{days}: {name}. {stay}.",
+    "srBase": "{name}. {stay}.",
+    "srArrival": "Chegada: {name}, com destino a {stop}.",
+    "srDeparture": "Opção de partida: {name}, a partir de {stop}."
+  },
+  "stopList": {
+    "label": "Paragens no OpenStreetMap",
+    "open": "Abrir no OpenStreetMap",
+    "openLabel": "Abrir no OpenStreetMap: {name} (abre num novo separador)"
+  },
+  "key": {
+    "label": "Legenda do mapa",
+    "dayNumber": "Número do dia",
+    "overnight": "Dormida",
+    "route": "Percurso",
+    "dayTrip": "Visita de dia",
+    "transfer": "Transfer"
+  },
+  "attribution": "Dados do mapa: <link>Natural Earth</link> (domínio público)",
+  "trips": {
+    "western-ghats-endemics": {
+      "ariaLabel": "Mapa do sul da Índia com o percurso de 10 dias Endemismos dos Gates Ocidentais: Thattekad, Munnar com visitas de dia a Pampadum Shola e Eravikulam, Chinnar, Top Slip, Valparai, Ooty e Bandipur. Chegada pelo aeroporto de Cochim; partida por Mysuru ou pelo aeroporto de Bengaluru.",
+      "note": "As linhas retas mostram a ordem da viagem, não as estradas. Faixa sombreada: Gates Ocidentais."
+    },
+    "monsoon-rainforest-nights": {
+      "ariaLabel": "Mapa do oeste da Índia peninsular com a faixa de floresta tropical dos Gates Ocidentais sombreada. A base exata na floresta é definida no momento da reserva.",
+      "note": "Região aproximada: faixa de floresta tropical dos Gates Ocidentais. A base exata e os locais dos passeios noturnos são definidos no momento da reserva."
+    },
+    "central-india-big-cats": {
+      "ariaLabel": "Mapa da Índia Central com uma área sombreada aproximada correspondente às reservas de tigres da região. Os parques exatos são definidos no momento da reserva.",
+      "note": "Região aproximada: reservas de tigres da Índia Central. Os parques e as zonas de safari exatos são definidos no momento da reserva."
+    },
+    "himalaya-birds-mountain-wildlife": {
+      "ariaLabel": "Mapa do norte da Índia com os Himalaias indianos sombreados. O percurso e a base exatos são definidos no momento da reserva.",
+      "note": "Região aproximada: Himalaias indianos. O percurso, a base e a altitude exatos são definidos no momento da reserva."
+    }
+  },
+  "overview": {
+    "ariaLabel": "Mapa da Índia com quatro regiões de viagem assinaladas: o percurso Endemismos dos Gates Ocidentais no extremo sudoeste, a faixa de floresta tropical de monção ao longo dos Gates Ocidentais, as reservas de tigres da Índia Central e os Himalaias indianos.",
+    "note": "As áreas sombreadas são aproximadas; os parques e as bases exatos são definidos no momento da reserva."
+  }
+}

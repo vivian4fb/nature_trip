@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Información práctica",
+    "description": "Qué debe organizar y llevar, el seguro, los datos médicos y de alergias que pedimos, niveles de dificultad, equipaje y qué incluye cada viaje."
+  },
+  "head": {
+    "title": "Antes de viajar",
+    "lede": "Qué hacer en cada paso, desde elegir un viaje acorde con su ritmo hasta preparar la maleta, y los datos de salud y seguro que pedimos a cada viajero."
+  },
+  "essentials": {
+    "title": "Tres cosas que pedimos a cada viajero",
+    "link": "Leer los detalles"
+  },
+  "nav": {
+    "title": "Información práctica",
+    "enquire": "Al consultar",
+    "book": "Al reservar",
+    "leave": "Antes de salir de casa",
+    "trip": "Durante el viaje",
+    "faq": "Más preguntas"
+  },
+  "stages": {
+    "enquire": {
+      "title": "Al consultar",
+      "intro": "Elija un viaje acorde con su ritmo. En una salida privada podemos adaptar el ritmo a su grupo."
+    },
+    "book": {
+      "title": "Al reservar",
+      "intro": "Tres condiciones de reserva para todos los viajeros. Muchas de nuestras rutas son remotas y el hospital más cercano puede estar a horas de distancia, así que planificamos el ritmo y nuestra respuesta ante emergencias en función de lo que nos cuente."
+    },
+    "leave": {
+      "title": "Antes de salir de casa",
+      "intro": "Todo esto lo organiza y lo lleva usted. Cada página de viaje detalla lo que está incluido entre el punto de inicio y el punto final."
+    },
+    "trip": {
+      "title": "Durante el viaje",
+      "intro": "Nos alojamos en lodges de observación de fauna, casas de huéspedes y alojamientos en la naturaleza elegidos por su comodidad y su cercanía a las zonas de observación. Las comidas están incluidas en todos los viajes; al reservar, infórmenos de cualquier alergia o necesidad alimentaria."
+    }
+  },
+  "health": {
+    "required": "Obligatorio al reservar",
+    "notSure": "¿No sabe si un viaje es adecuado para un problema de salud, una alergia o su movilidad? Pregúntenos antes de reservar.",
+    "ask": "Hacer una consulta de salud",
+    "whatsappMessage": "Hola, Wildora: tengo una pregunta de salud antes de reservar: "
+  },
+  "difficulty": {
+    "title": "Su ritmo",
+    "none": "Ahora mismo ninguna salida fija tiene el nivel «{grade}». Una ruta privada sí puede tenerlo, si lo solicita."
+  },
+  "packing": {
+    "title": "Qué llevar en la maleta",
+    "intro": "Una lista general para todas nuestras rutas. Cada <link>página de viaje</link> añade su propia lista «Qué llevar», según la temporada y el terreno.",
+    "hint": "Vaya marcando lo que ya tiene en la maleta. Las marcas se borran al salir de la página.",
+    "essential": {
+      "title": "Equipo imprescindible",
+      "items": [
+        "Zapatos o botas de senderismo resistentes, ya usados y con buen agarre",
+        "Una chaqueta de lluvia impermeable, no solo resistente al agua",
+        "Pantalones largos y camisas de manga larga en colores neutros",
+        "Una capa de abrigo para primera hora de la mañana y las zonas altas",
+        "Sombrero o gorra, gafas de sol y protector solar",
+        "Repelente de insectos",
+        "Una botella de agua reutilizable",
+        "Linterna frontal o de mano, con pilas de repuesto"
+      ]
+    },
+    "extras": {
+      "title": "Extras útiles",
+      "items": [
+        "Prismáticos (8× o 10×)",
+        "Cámara con teleobjetivo u objetivo macro, baterías de repuesto y tarjetas de memoria",
+        "Cuaderno de campo y bolígrafo",
+        "Su propia guía de campo (nosotros llevamos obras de consulta para compartir)",
+        "Bolsas estancas para los aparatos electrónicos",
+        "Una mochila pequeña de día",
+        "Batería externa y adaptador para los enchufes indios (tipos C, D y M; 230 V): en los lodges remotos puede haber cortes de luz",
+        "Bolsas para la ropa mojada",
+        "Pañuelos de papel, gel desinfectante de manos y toallitas húmedas para el camino"
+      ]
+    }
+  },
+  "included": {
+    "title": "De qué nos encargamos nosotros",
+    "seeTrip": "Ver el viaje",
+    "notIncluded": "No incluido en ningún viaje",
+    "notIncludedBody": "El seguro médico de viaje y todo lo que figura en <link>Antes de salir de casa</link>."
+  },
+  "faq": {
+    "title": "Más preguntas",
+    "intro": "Encontrará {answers, plural, one {# respuesta} other {# respuestas}} en {topics, plural, one {# tema} other {# temas}} en la <link>página de preguntas frecuentes</link>."
+  }
+}

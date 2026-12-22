@@ -1,0 +1,348 @@
+{
+ "central-india-big-cats": {
+  "title": "Großkatzen & Waldsafari in Zentralindien",
+  "description": "Eine Wildtierreise durch Tigerland, Trockenwälder, Flussufer, Wiesen und vogelreiche Pufferzonen.",
+  "duration": "7 Tage / 6 Nächte",
+  "season": "Oktober bis Mai",
+  "seasonNote": "Die Kernzonen der Tigerreservate sind während des Monsuns vom 1. Juli bis 30. September geschlossen, einige Reservate schon ab Mitte Juni. Wir hören Ende Mai auf, wenn die Tageshöchstwerte in Zentralindien über 40 °C steigen können.",
+  "groupSize": "Max. 10 Gäste",
+  "price": "Preis auf Anfrage",
+  "startPoint": "Wird bei der Buchung bestätigt",
+  "endPoint": "Wird bei der Buchung bestätigt",
+  "targetSpecies": "Tiger, Leoparden, Rothunde, Eulen, Greifvögel",
+  "region": "Wälder Zentralindiens",
+  "highlights": [
+   "Jeep-Safaris in erstklassigem Tiger- und Leopardengebiet",
+   "Vogelbeobachtung und Naturspaziergänge auf dem Lodgegelände und in den Wäldern der Pufferzone",
+   "Abendliche Vogelbeobachtung auf dem Lodgegelände außerhalb des Reservats: Eulen, Nachtschwalben und die Geräusche des Waldes (Nachttourismus in Tigerreservaten ist nicht erlaubt)",
+   "Komfortable Lodges, regionale Küche und entspannte Pausen zwischen den Fahrten",
+   "Verantwortungsvolle Beobachtung mit Guides, die das Verhalten der Tiere und die Parkregeln kennen"
+  ],
+  "sceneryHighlights": [
+   "Mosaik aus Trockenwald, offenen Wiesen und Grasland",
+   "Flussufer und Wasserstellen",
+   "Felsige Waldränder",
+   "Auf Wunsch Spaziergänge durch Dörfer und am Fluss am ruhigeren Tag 4"
+  ],
+  "itinerary": [
+   {
+    "title": "Ankunft im Tigerland",
+    "description": "Ankommen, die Lodge beziehen, den naturkundlichen Guide kennenlernen und bei einem kurzen Spaziergang in der Nähe der Unterkunft Vögel beobachten."
+   },
+   {
+    "title": "Erste Safarifahrten",
+    "description": "Jeep-Safaris am Morgen und am Nachmittag mit Blick auf Fährten, Rufe und Spuren im Gelände und mit Geduld für die Großkatzen."
+   },
+   {
+    "title": "Vögel, Wiesen und Wasserstellen",
+    "description": "Sie erkunden verschiedene Safarizonen, mit Zeit für Greifvögel, Waldvögel, Hirsche, Wildschweine und vielleicht Raubtiere, die in Wassernähe unterwegs sind."
+   },
+   {
+    "title": "Ein ruhiger Wildtiertag",
+    "description": "Ein leichterer Tag; zwischen den Safaris auf Wunsch Vogelbeobachtung im Dorf, am Fluss oder auf dem Lodgegelände."
+   },
+   {
+    "title": "Leoparden und Waldränder",
+    "description": "Suche an Felsrändern, im Trockenwald und im Grasland-Mosaik nach Leoparden, Lippenbären, Eulen und kleineren Säugetieren."
+   },
+   {
+    "title": "Letzter ganzer Safaritag",
+    "description": "Am letzten vollen Tag besuchen Sie noch einmal die ergiebigsten Lebensräume und vervollständigen die Artenliste der Gruppe."
+   },
+   {
+    "title": "Rückblick beim Frühstück und Abreise",
+    "description": "Rückblick auf Sichtungen, Fotos und Routennotizen, danach Abreise nach dem Frühstück."
+   }
+  ],
+  "included": [
+   "Unterkunft in Wildlife-Lodges",
+   "Alle Mahlzeiten, auch mit vegetarischen Optionen",
+   "Fachkundiger naturkundlicher Guide während der gesamten Reise",
+   "Organisation der Safarifahrzeuge, soweit im Programm enthalten",
+   "Transport während der Reise",
+   "Beratung zu Parkeintritt und Genehmigungen"
+  ],
+  "toBring": [
+   "Bequeme Kleidung in gedeckten Farben",
+   "Leichte Jacke für Fahrten am frühen Morgen",
+   "Hut, Sonnenbrille und Sonnenschutzmittel",
+   "Persönliche Medikamente",
+   "Fernglas, falls vorhanden",
+   "Kamera oder Smartphone zum Fotografieren"
+  ],
+  "learningOutcomes": [
+   "Großkatzen in unterschiedlichen Waldlebensräumen verantwortungsvoll beobachten",
+   "Fährten, Warnrufe und das Handwerk der Safari verstehen",
+   "Mit persönlicher Artenliste und Routennotizen nach Hause fahren",
+   "Intensive Safaris mit Ruhe, gutem Essen und bequemem Reisen verbinden",
+   "Indien jenseits eines einzelnen Lebensraums oder einer einzelnen Art erleben"
+  ],
+  "suitableFor": [
+   "Internationale Gäste",
+   "Familien",
+   "Safari-Neulinge",
+   "Fotobegeisterte",
+   "Wildtierbegeisterte"
+  ]
+ },
+ "monsoon-rainforest-nights": {
+  "title": "Regenwaldnächte im Monsun & Endemiten",
+  "description": "Ein geführtes Regenwalderlebnis mit Fröschen, Reptilien, endemischen Vögeln, Schmetterlingen, Wasserfällen, Gewürzland und Nächten im Wald.",
+  "duration": "5 Tage / 4 Nächte",
+  "season": "Juni bis September (Monsun)",
+  "seasonNote": "Die Reise findet während des Südwestmonsuns statt, wenn Frösche und Reptilien am aktivsten sind und der Wald am grünsten ist.",
+  "groupSize": "Max. 12 Gäste",
+  "price": "Preis auf Anfrage",
+  "startPoint": "Wird bei der Buchung bestätigt",
+  "endPoint": "Wird bei der Buchung bestätigt",
+  "targetSpecies": "Frösche, Geckos, Grubenottern, Hornvögel, Waldschmetterlinge",
+  "region": "Indische Regenwälder",
+  "highlights": [
+   "Geführte Nachtwanderungen auf Privatland von Plantagen und Homestays außerhalb der Schutzgebiete: Frösche, Geckos, Schlangen, Eulen, Nachtfalter und die Klänge des Regenwalds",
+   "Besuche an Bächen und Waldrändern zur Zeit der höchsten Amphibienaktivität",
+   "Stopps an Wasserfällen, Aussichtspunkten, Gewürzgärten und Plantagen zwischen den Exkursionen",
+   "Sichere Schlangenbeobachtung aus respektvoller Entfernung",
+   "Fotografische Unterstützung im Monsun bei wenig Licht, Regen und Makromotiven"
+  ],
+  "sceneryHighlights": [
+   "Besuch eines Wasserfalls oder Aussichtspunkts an Tag 3",
+   "Stopps im Gewürzland und auf Plantagen",
+   "Regenwaldbäche und Waldränder im Monsun"
+  ],
+  "itinerary": [
+   {
+    "title": "Ankunft und Willkommen im Regenwald",
+    "description": "Ankommen, einrichten, den Guide kennenlernen und, wenn das Wetter es erlaubt, ein kurzer Abendspaziergang."
+   },
+   {
+    "title": "Regenwaldbäche nach Einbruch der Dunkelheit",
+    "description": "Ein ruhigerer Vormittag, nach dem Mittagessen Erkundung des Waldrands und eine geführte Nachtwanderung an froschreichen Bächen auf Privatland außerhalb des Schutzgebiets."
+   },
+   {
+    "title": "Reptilien, Wasserfälle und Aussichtspunkte",
+    "description": "Tagsüber Suche nach Echsen und Waldvögeln, danach Besuch eines Wasserfalls oder Aussichtspunkts und auf Wunsch eine weitere Nachtexkursion."
+   },
+   {
+    "title": "Endemische Arten im Mittelpunkt",
+    "description": "Suche nach regional besonderen Fröschen, Vögeln, Schmetterlingen und Reptilien; am Abend gehen Sie in entspannter Runde die Artenliste durch."
+   },
+   {
+    "title": "Rückblick beim Frühstück und Abreise",
+    "description": "Beim Frühstück Rückblick auf Sichtungen und die schönsten Fotos, Abreise nach dem Mittagessen."
+   }
+  ],
+  "included": [
+   "Unterkunft",
+   "Alle Mahlzeiten",
+   "Fachkundiger naturkundlicher Guide",
+   "Taschenlampen und Bestimmungsbücher zur gemeinsamen Nutzung",
+   "Transport während der Reise",
+   "Genehmigungen und Koordination vor Ort"
+  ],
+  "toBring": [
+   "Feste, wasserdichte Stiefel",
+   "Zuverlässige Regenkleidung",
+   "Stirnlampe",
+   "Lange Hosen und langärmelige Oberteile",
+   "Insektenschutzmittel",
+   "Wasserdichter Beutel für Elektronik"
+  ],
+  "learningOutcomes": [
+   "Den tropischen Regenwald in seiner lebendigsten Zeit erleben",
+   "Frösche, Reptilien, Vögel und Insekten mit fachkundigem Guide sicher beobachten",
+   "Eine persönliche Liste von Monsunarten und Fotomotiven anlegen",
+   "Den Regenwald verstehen, indem Sie ihn durchwandern, ihm lauschen und ihn nach Einbruch der Dunkelheit beobachten",
+   "Abenteuerliche Nachtwanderungen und genug Erholung zwischen den Exkursionen verbinden"
+  ],
+  "suitableFor": [
+   "Wildtierbegeisterte",
+   "Abenteuerlustige",
+   "Fotobegeisterte",
+   "Erfahrene Naturkundige",
+   "Kleine private Gruppen"
+  ]
+ },
+ "himalaya-birds-mountain-wildlife": {
+  "title": "Vögel & Bergwildtiere des Himalaya",
+  "description": "Eine landschaftlich reizvolle Naturreise in den Himalaya mit Fasanen, Vögeln des Hochgebirges, Waldsäugetieren, Dorflandschaften und Bergblicken.",
+  "duration": "6 Tage / 5 Nächte",
+  "season": "März bis Mai und Oktober bis November",
+  "groupSize": "Max. 10 Gäste",
+  "price": "Preis auf Anfrage",
+  "startPoint": "Wird bei der Buchung bestätigt",
+  "endPoint": "Wird bei der Buchung bestätigt",
+  "targetSpecies": "Fasane, Häherlinge, Spechte, Hirsche, Marder",
+  "region": "Indischer Himalaya",
+  "highlights": [
+   "Vogelbeobachtung bei Tagesanbruch: Besonderheiten des Himalaya in Eichen-, Kiefern- und Rhododendronwäldern",
+   "Malerische Dorfwege, Aussichtspunkte und Fotostopps in den Bergen",
+   "Flexibles Gehtempo mit eingeplanten warmen Mahlzeiten und Pausen",
+   "Suche nach Säugetieren, Greifvögeln, Spechten und gemischten Vogeltrupps",
+   "Verlängerungen, auch in größere Höhen, besprechen wir gern auf Anfrage"
+  ],
+  "sceneryHighlights": [
+   "Bergblicke und Aussichtspunkte",
+   "Eine malerische Gratroute an Tag 3 mit Stopps in Dörfern und zum Tee",
+   "Eichen-, Kiefern- und Rhododendronwälder",
+   "Dorfwege und Dorflandschaften",
+   "Ein höher gelegener Waldgürtel an Tag 5, wenn die Bedingungen es zulassen"
+  ],
+  "itinerary": [
+   {
+    "title": "Ankunft in den Vorbergen",
+    "description": "Ankommen, einrichten und ein kurzer Spaziergang zur Akklimatisierung, bei dem Sie häufige Bergvögel kennenlernen."
+   },
+   {
+    "title": "Vogelbeobachtung im Eichenwald",
+    "description": "Frühe Wanderung durch Eichen- und Mischwald, mit Zeit für Spechte, Häherlinge, Fliegenschnäpper und Greifvögel."
+   },
+   {
+    "title": "Gratwege und Aussichtspunkte",
+    "description": "Sie folgen einer malerischen Gratroute mit Stopps für Vögel, Landschaft, Tee und das Leben in den Dörfern."
+   },
+   {
+    "title": "Auf der Suche nach Fasanen und Säugetieren",
+    "description": "In den aktivsten Stunden Suche nach scheuen Waldvögeln und Säugetieren, dazu ein ruhigerer Nachmittag zum Ausruhen oder Fotografieren."
+   },
+   {
+    "title": "Tag im Hochwald",
+    "description": "Wenn die Bedingungen es zulassen, besuchen Sie einen höher gelegenen Waldgürtel; im Mittelpunkt stehen gemischte Vogeltrupps, Greifvögel und die Pflanzenwelt der Berge."
+   },
+   {
+    "title": "Letzte Wanderung und Abreise",
+    "description": "Kurze Morgenwanderung, Durchsicht der Artenliste und Abreise nach dem Frühstück."
+   }
+  ],
+  "included": [
+   "Unterkunft in Berglodge oder Gästehaus",
+   "Mahlzeiten",
+   "Fachkundiger Guide für Vögel und Wildtiere",
+   "Bestimmungsbücher",
+   "Transport während der Reise",
+   "Koordination des Zugangs vor Ort"
+  ],
+  "toBring": [
+   "Bequeme Wanderschuhe",
+   "Warme Kleidung für mehrere Schichten",
+   "Hut und Sonnenschutzmittel",
+   "Fernglas",
+   "Kamera oder Smartphone",
+   "Trinkflasche"
+  ],
+  "learningOutcomes": [
+   "Vögel und Säugetiere des Himalaya in angenehmem Reisetempo genießen",
+   "Wichtige Berglebensräume und jahreszeitliche Muster der Tierwelt erkennen",
+   "Die eigene Vogel- und Wildtierbeobachtung in bewaldetem Gelände verbessern",
+   "Neben der Tierwelt auch Kultur und Landschaft der Region erleben",
+   "Eine persönliche Artenliste und praktische Beobachtungstipps mitnehmen"
+  ],
+  "suitableFor": [
+   "Vogelbegeisterte",
+   "Naturbegeisterte",
+   "Paare und Freunde",
+   "Fotobegeisterte",
+   "Alle, die gern langsam reisen"
+  ]
+ },
+ "western-ghats-endemics": {
+  "title": "Expedition zu den Endemiten der Westghats",
+  "description": "Eine 10-tägige Reise durch das UNESCO-Welterbe Westghats — Vogelschutzgebiete im Regenwald, Shola-Grasland und Tigerland — mit Schwerpunkt auf Arten, die nirgendwo sonst auf der Erde vorkommen.",
+  "duration": "10 Tage / 9 Nächte",
+  "season": "Oktober bis Januar (nach dem Monsun)",
+  "seasonNote": "Im Februar und März bieten wir diese Reise nicht an: Der Nationalpark Eravikulam (Tag 4) schließt jedes Jahr während der Setzzeit der Nilgiri-Tahre, in der Regel vom 1. Februar bis 31. März. Von Oktober bis Dezember kann der Nordostmonsun Schauer bringen.",
+  "groupSize": "Max. 10 Gäste",
+  "price": "Preis auf Anfrage",
+  "startPoint": "Vogelschutzgebiet Thattekad, Kerala. Nächster Flughafen: Kochi (COK), etwa 40–50 Straßenkilometer.",
+  "endPoint": "Tigerreservat Bandipur, Karnataka. Nächste Anschlüsse: Mysuru (etwa 80 Straßenkilometer) und Bengaluru (BLR).",
+  "targetSpecies": "Bartaffe, Nilgiri-Tahr, Malabartoko, Ceylonfroschmaul",
+  "region": "Westghats (Kerala, Tamil Nadu & Karnataka)",
+  "highlights": [
+   "Eine UNESCO-Welterbestätte und einen der acht „heißesten“ Biodiversitäts-Hotspots der Welt erkunden, reich an Pflanzen und Tieren, die nirgendwo sonst auf der Erde vorkommen",
+   "Suche nach über 20 möglichen endemischen Vogelarten, darunter Malabartoko, Ceylonfroschmaul, Zimtbrusthäherling und Sholakilis",
+   "Ausschau nach endemischen Säugetieren: Bartaffe, Nilgiri-Tahr, Nilgiri-Langur und Königsriesenhörnchen",
+   "Wanderungen durch das Mosaik aus Shola-Wald und Grasland, Bergwälder und Tieflandregenwald in Kerala, Tamil Nadu und Karnataka",
+   "Abschluss im Tigerreservat Bandipur mit der Chance auf Königstiger, Asiatischen Elefanten, Leopard und Rothund"
+  ],
+  "sceneryHighlights": [
+   "Der Fluss Periyar bei Thattekad (Tag 1)",
+   "Shola-Wald und Grasland in Pampadum Shola und in der Region Vattavada (Tag 3)",
+   "Rajamalai im Nationalpark Eravikulam (Tag 4)",
+   "Wald im Regenschatten bei Chinnar (Tag 5)",
+   "Regenwaldfragmente und Ränder der Teeplantagen um Valparai, Nallamudi und Sholayar (Tage 6–7)",
+   "Doddabetta, Wenlock Downs und der Government Botanical Garden in Ooty (Tag 8)",
+   "Laubabwerfender Trockenwald im Tigerreservat Bandipur (Tag 9)"
+  ],
+  "itinerary": [
+   {
+    "title": "Ankunft im Vogelschutzgebiet Thattekad (Kerala)",
+    "description": "Besuch des Salim Ali Bird Interpretation Centre, des Vogelschutzgebiets Thattekad und des Flusses Periyar. Zielarten: Malabartoko, Ceylonfroschmaul, Malabartrogon, Weißbauch-Baumelster und Orangebauch-Drosselhäherling. Übernachtung in Thattekad."
+   },
+   {
+    "title": "Vogelschutzgebiet Thattekad",
+    "description": "Ein ganzer Tag für die endemischen Vögel der Westghats in einem der artenreichsten Tieflandwälder Südindiens. Schmetterling, nach dem wir Ausschau halten: die Malabar-Baumnymphe, ein großer, blasser Gleiter des Waldes. Übernachtung in Thattekad."
+   },
+   {
+    "title": "Nationalpark Pampadum Shola",
+    "description": "Sie erkunden den Nationalpark Pampadum Shola und die Region Vattavada auf der Suche nach Nilgiripieper, Nilgiritaube, endemischen Orchideen, Rhododendren — und mit etwas Glück dem schwer zu entdeckenden Indischen Charsa. Übernachtung in Munnar."
+   },
+   {
+    "title": "Nationalpark Eravikulam",
+    "description": "Besuch von Rajamalai und dem Besucherzentrum im Kerngebiet des Nilgiri-Tahrs. Achten Sie auch auf Nilgiripieper, Orangeschnäpper und Nilgirischnäpper. Schmetterling, nach dem wir Ausschau halten: der Palni-Perlmutterfalter, der nur in diesen südlichen Bergen vorkommt. Übernachtung in Munnar."
+   },
+   {
+    "title": "Wildschutzgebiet Chinnar",
+    "description": "Es geht hinüber in die Wälder im Regenschatten bei Chinnar, auf der Suche nach Sri-Lanka-Riesenhörnchen, Indischer Sternschildkröte, Sumpfkrokodil und Indischem Riesengleithörnchen. Schmetterling, nach dem wir Ausschau halten: der winzige Freyeria-Bläuling, einer der kleinsten Indiens. Übernachtung in Chinnar."
+   },
+   {
+    "title": "Tigerreservat Anamalai (Top Slip – Valparai)",
+    "description": "Fahrt durch Top Slip und entlang der Grenze zu Parambikulam weiter nach Valparai. Zielarten: Bartaffe, Nilgiri-Langur, Königsriesenhörnchen und Doppelhornvogel. Übernachtung in Valparai."
+   },
+   {
+    "title": "Regenwälder von Valparai",
+    "description": "Sie erkunden Nallamudi, Sholayar und die Ränder der Teeplantagen, wo in Regenwaldfragmenten Bartaffen und Nilgiri-Languren leben, dazu Asiatische Elefanten und Gaure. Übernachtung in Valparai."
+   },
+   {
+    "title": "Biosphärenreservat Nilgiri (Ooty)",
+    "description": "Besuch des Government Botanical Garden, des Doddabetta und der Wenlock Downs auf der Suche nach Zimtbrusthäherling, Nilgirischnäpper und typischer Shola-Vegetation. Übernachtung in Ooty."
+   },
+   {
+    "title": "Tigerreservat Bandipur (Karnataka)",
+    "description": "Zum Abschluss der Nationalpark Bandipur mit seinem Besucherzentrum. Chancen auf Königstiger, Asiatischen Elefanten, Leopard, Rothund, Gaur, Sambar und Indienhaubenadler. Übernachtung in Bandipur."
+   },
+   {
+    "title": "Abreise",
+    "description": "Abreise von Bandipur nach Mysuru (etwa 80 Straßenkilometer) oder Bengaluru (BLR)."
+   }
+  ],
+  "included": [
+   "Unterkunft während der gesamten Reise (Lodges und Gästehäuser)",
+   "Mahlzeiten",
+   "Fachkundiger naturkundlicher Guide",
+   "Parkeintritte und Koordination des Zugangs",
+   "Transport während der Reise",
+   "Bestimmungsbücher und Artenlisten"
+  ],
+  "toBring": [
+   "Bequeme Wanderschuhe",
+   "Warme Kleidung für Morgen in Höhenlagen",
+   "Regenschutz",
+   "Fernglas",
+   "Kamera oder Smartphone",
+   "Trinkflasche"
+  ],
+  "learningOutcomes": [
+   "Verstehen, warum die Westghats so außergewöhnlich viele endemische Arten beherbergen",
+   "Wichtige endemische Vögel, Säugetiere und Pflanzen im Feld bestimmen",
+   "Shola-Grasland, Bergwald und Tieflandregenwald als Lebensräume erkennen",
+   "Erfahren, wie der Südwestmonsun diese Ökosysteme prägt",
+   "Eine persönliche Artenliste aus einem Biodiversitäts-Hotspot von Weltrang mitnehmen"
+  ],
+  "suitableFor": [
+   "Vogelbegeisterte",
+   "Alle, die Säugetiere beobachten möchten",
+   "Fotobegeisterte",
+   "Naturbegeisterte",
+   "Alle, die endemische Arten suchen"
+  ]
+ }
+}

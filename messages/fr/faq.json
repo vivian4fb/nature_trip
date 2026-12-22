@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "FAQ",
+    "description": "Réponses sur les voyages nature guidés de Wildora : lieux, dates, participants, repas, accessibilité, santé, assurance et réservation."
+  },
+  "categories": {
+    "about-the-trips": "Les voyages",
+    "who-can-join": "Qui peut participer",
+    "food-diet": "Repas et régimes",
+    "accessibility": "Accessibilité",
+    "health-safety": "Santé et sécurité",
+    "practicalities": "Côté pratique",
+    "booking": "Réservation"
+  },
+  "hero": {
+    "title": "Questions <accent>fréquentes</accent>",
+    "lede": "Des réponses claires sur nos destinations, les personnes à qui nos voyages conviennent, les repas, la santé, l’assurance et la réservation : {total} {total, plural, one {question} other {questions}} sur {topics} {topics, plural, one {thème} other {thèmes}}. Si la vôtre n’y est pas, posez-la-nous sur WhatsApp."
+  },
+  "browser": {
+    "asideLabel": "Thèmes et recherche dans la FAQ",
+    "searchLabel": "Rechercher dans les questions",
+    "searchPlaceholder": "ex. végane, assurance, prises",
+    "matches": "Résultats : {shown} sur {total} {total, plural, one {question} other {questions}}",
+    "summary": "{total} {total, plural, one {question} other {questions}} sur {topics} {topics, plural, one {thème} other {thèmes}}",
+    "topicsLabel": "Thèmes de la FAQ",
+    "topics": "Thèmes",
+    "noMatch": "Aucune question ne correspond à « {query} ».",
+    "tryAgain": "Essayez un autre mot, ou <link>posez-nous la question sur WhatsApp</link>",
+    "whatsappMessage": "Bonjour Wildora, j’ai une question qui n’est pas dans votre FAQ : {query}"
+  }
+}

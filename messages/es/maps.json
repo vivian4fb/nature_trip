@@ -1,0 +1,49 @@
+{
+  "route": {
+    "day": "Día {days}",
+    "days": "Días {days}",
+    "stopDetail": "{days} · {stay}",
+    "arrival": "Llegada",
+    "departureOption": "Opción de salida",
+    "srStop": "{days}: {name}. {stay}.",
+    "srBase": "{name}. {stay}.",
+    "srArrival": "Llegada: {name}, hacia {stop}.",
+    "srDeparture": "Opción de salida: {name}, desde {stop}."
+  },
+  "stopList": {
+    "label": "Paradas en OpenStreetMap",
+    "open": "Abrir en OpenStreetMap",
+    "openLabel": "Abrir en OpenStreetMap: {name} (se abre en una pestaña nueva)"
+  },
+  "key": {
+    "label": "Leyenda del mapa",
+    "dayNumber": "Número de día",
+    "overnight": "Pernocta",
+    "route": "Ruta",
+    "dayTrip": "Excursión de un día",
+    "transfer": "Traslado"
+  },
+  "attribution": "Datos del mapa: <link>Natural Earth</link> (dominio público)",
+  "trips": {
+    "western-ghats-endemics": {
+      "ariaLabel": "Mapa del sur de la India con la ruta de 10 días Endemismos de los Ghats occidentales: Thattekad, Munnar con visitas de un día a Pampadum Shola y Eravikulam, Chinnar, Top Slip, Valparai, Ooty y Bandipur. Llegada por el aeropuerto de Cochín; salida por Mysore o por el aeropuerto de Bangalore.",
+      "note": "Las líneas rectas indican el orden del viaje, no las carreteras. Franja sombreada: los Ghats occidentales."
+    },
+    "monsoon-rainforest-nights": {
+      "ariaLabel": "Mapa del oeste de la India peninsular con la franja de selva de los Ghats occidentales sombreada. La base exacta en la selva se fija al reservar.",
+      "note": "Zona aproximada: la franja de selva de los Ghats occidentales. La base exacta y los lugares de los paseos nocturnos se fijan al reservar."
+    },
+    "central-india-big-cats": {
+      "ariaLabel": "Mapa de la India central con una zona sombreada aproximada para las reservas de tigres de la India central. Los parques exactos se fijan al reservar.",
+      "note": "Zona aproximada: las reservas de tigres de la India central. Los parques y las zonas de safari exactos se fijan al reservar."
+    },
+    "himalaya-birds-mountain-wildlife": {
+      "ariaLabel": "Mapa del norte de la India con el Himalaya indio sombreado. La ruta y la base exactas se fijan al reservar.",
+      "note": "Zona aproximada: el Himalaya indio. La ruta, la base y la altitud exactas se fijan al reservar."
+    }
+  },
+  "overview": {
+    "ariaLabel": "Mapa de la India con las cuatro regiones de los viajes: la ruta Endemismos de los Ghats occidentales en el extremo suroeste, la franja de selva monzónica a lo largo de los Ghats occidentales, las reservas de tigres de la India central y el Himalaya indio.",
+    "note": "Las zonas sombreadas son aproximadas; los parques y las bases exactos se fijan al reservar."
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Groupes sur mesure",
+    "description": "Programmes nature guidés et sur mesure en Inde : familles, amis, groupes privés, clubs, entreprises, visiteurs étrangers, écoles et universités."
+  },
+  "actions": {
+    "whatsapp": "Préparer sur WhatsApp",
+    "whatsappMessage": "Bonjour Wildora, j’aimerais préparer un voyage sur mesure pour notre groupe.\nType de groupe : \nNombre de personnes : \nÂges : \nDates souhaitées : \nCentres d’intérêt : ",
+    "enquiry": "Envoyer une demande"
+  },
+  "hero": {
+    "title": "Un voyage construit autour de votre groupe",
+    "lede": "Dites-nous qui vient et ce que vous voulez vivre : nous concevrons un programme guidé selon vos dates, votre rythme, vos centres d’intérêt et votre niveau de confort."
+  },
+  "groupTypes": {
+    "title": "Tous les types de groupes",
+    "intro": "Par défaut, nous proposons des vacances nature bien guidées, pas un stage de terrain scolaire.",
+    "academicLink": "Options pédagogiques",
+    "items": {
+      "families": {
+        "title": "Familles",
+        "body": "Des journées nature à un rythme doux, avec safaris, courtes promenades, observation des oiseaux, points de vue, cuisine locale et assez de temps libre pour un groupe d’âges variés.",
+        "photo": {
+          "alt": "Un groupe dans une barque en bois avance lentement à la perche dans la mangrove",
+          "caption": "En barque dans la mangrove, janvier 2012"
+        }
+      },
+      "friends": {
+        "title": "Amis et groupes privés",
+        "body": "Votre propre départ, à vos dates, avec un guide dédié, un itinéraire adapté à vos centres d’intérêt et un rythme quotidien que vous choisissez.",
+        "photo": {
+          "alt": "Un groupe partage un déjeuner du sud de l’Inde sur des feuilles de bananier, autour d’une longue table",
+          "caption": "Déjeuner en route, janvier 2012"
+        }
+      },
+      "clubs": {
+        "title": "Clubs et associations",
+        "body": "Groupes d’ornithologie, de photographie ou d’histoire naturelle : oiseaux recherchés, mammifères, papillons ou sujets macro, séances en faible lumière dans la forêt tropicale et accompagnement patient sur le terrain.",
+        "photo": {
+          "alt": "Des observateurs d’oiseaux avec jumelles, longue-vue et carnets le long d’un muret au bord d’un lac",
+          "caption": "Observation des oiseaux au bord d’un lac, janvier 2012"
+        }
+      },
+      "companies": {
+        "title": "Entreprises et séminaires",
+        "body": "Immersion dans la nature, journées d’équipe, observation de la faune depuis un lodge, sentiers panoramiques et marches guidées en forêt, selon votre emploi du temps.",
+        "photo": {
+          "alt": "Un groupe marche sur une crête herbeuse au-dessus de la forêt de shola, avec des montagnes à l’arrière-plan",
+          "caption": "Marche au-dessus de la forêt de shola, janvier 2012"
+        }
+      },
+      "international": {
+        "title": "Visiteurs étrangers",
+        "body": "Notes d’itinéraire, organisation du confort et sorties naturalistes guidées, calées sur vos vols.",
+        "photo": {
+          "alt": "Des visiteurs étrangers observent les oiseaux à l’aube depuis une route forestière tranquille, avec un guide et une longue-vue",
+          "caption": "Observation des oiseaux au bord de la route à l’aube, janvier 2012"
+        }
+      },
+      "schools": {
+        "title": "Écoles et universités",
+        "body": "Modules courts, stages de terrain et camps pour jeunes, encadrés par des naturalistes qui ont enseigné les sciences de l’environnement.",
+        "photo": {
+          "alt": "Des étudiants, assis ou debout sur une piste forestière, prennent des notes de terrain avec leurs enseignants",
+          "caption": "Notes de terrain sur une piste forestière, janvier 2010"
+        }
+      }
+    }
+  },
+  "sampleDay": {
+    "title": "Exemple de journée en groupe",
+    "lede": "Ce n’est qu’un exemple. Le rythme varie selon la saison, la météo, les autorisations, les âges et l’énergie du groupe.",
+    "caption": "Exemple de journée dans un programme de groupe sur mesure",
+    "rows": [
+      {
+        "time": "06h00–09h00",
+        "what": "Safari guidé, observation des oiseaux, sortie en zone humide ou marche en forêt, quand la faune est la plus active"
+      },
+      {
+        "time": "09h00–11h00",
+        "what": "Petit-déjeuner, mise à jour de la liste d’espèces et temps libre"
+      },
+      {
+        "time": "11h00–13h00",
+        "what": "Selon la région, découverte d’un village, d’un paysage, d’une rivière, d’une forêt, de cultures de thé ou d’épices, ou d’un point de vue"
+      },
+      {
+        "time": "13h00–15h30",
+        "what": "Déjeuner et repos pendant les heures les plus chaudes ou les plus pluvieuses"
+      },
+      {
+        "time": "15h30–18h00",
+        "what": "Marche en lisière de forêt, sortie en safari, séance photo, visite d’une zone humide ou trajet panoramique en voiture"
+      },
+      {
+        "time": "Après le dîner",
+        "what": "Marche nocturne facultative à la recherche des grenouilles, reptiles, chouettes, hiboux et papillons de nuit, et à l’écoute de la forêt tropicale, là où le règlement l’autorise"
+      }
+    ]
+  },
+  "customise": {
+    "title": "Ce qui peut être personnalisé",
+    "intro": "Chaque programme sur mesure tient compte de la taille du groupe, des âges, de l’aptitude à la marche, de la météo, de l’accès aux forêts, des temps de trajet, des besoins alimentaires et de la sécurité de l’observation.",
+    "options": [
+      {
+        "term": "Espèces recherchées",
+        "items": [
+          "Tigres",
+          "Léopards",
+          "Éléphants",
+          "Calaos",
+          "Endémiques des Ghats occidentaux",
+          "Faisans",
+          "Grenouilles et reptiles",
+          "Papillons",
+          "Orchidées",
+          "Autres espèces typiques d’un habitat"
+        ],
+        "note": "Nous visons les meilleures chances, jamais une garantie."
+      },
+      {
+        "term": "Style de voyage",
+        "items": [
+          "Vacances détendues",
+          "Axé sur les safaris",
+          "Axé sur la photographie",
+          "Aventure sous la mousson",
+          "Adapté aux familles",
+          "Pédagogique"
+        ]
+      },
+      {
+        "term": "Activités",
+        "items": [
+          "Safaris en jeep",
+          "Observation des oiseaux",
+          "Marches nocturnes, là où le règlement l’autorise",
+          "Visites de zones humides",
+          "Arrêts aux cascades",
+          "Sentiers de montagne",
+          "Marchés locaux",
+          "Bilans de la liste d’espèces"
+        ]
+      },
+      {
+        "term": "Confort",
+        "items": [
+          "Catégorie de lodge",
+          "Intensité des safaris",
+          "Difficulté des marches",
+          "Préférences de chambre",
+          "Besoins alimentaires"
+        ]
+      },
+      {
+        "term": "Durée",
+        "items": [
+          "Accompagnement d’une demi-journée",
+          "Week-ends",
+          "Circuits de 4 à 7 jours",
+          "Itinéraires plus longs à travers plusieurs régions"
+        ]
+      },
+      {
+        "term": "Ce que nous pouvons organiser",
+        "items": [
+          "Accueil à l’aéroport ou à la gare, lorsque c’est faisable",
+          "Transport entre les sites",
+          "Hébergement selon votre confort et votre budget",
+          "Prise en compte des régimes alimentaires, avec des repas adaptés aux végétariens",
+          "Autorisations pour les parcs et coordination des accès",
+          "Notes d’itinéraire, conseils pour les bagages et listes d’espèces recherchées"
+        ]
+      }
+    ]
+  },
+  "academic": {
+    "title": "Des options pédagogiques si vous en avez besoin",
+    "intro": "Parmi nos naturalistes figurent d’actuels et d’anciens enseignants en sciences de l’environnement du Bishop Heber College, à Tiruchirappalli, qui ont l’expérience des camps nature et de l’apprentissage de terrain pour les écoles et les établissements d’enseignement supérieur. <link>Rencontrer les naturalistes</link>",
+    "items": [
+      {
+        "title": "Modules courts",
+        "body": "Des programmes de trois à cinq jours pour découvrir, sur le terrain, l’écologie tropicale, l’observation des espèces et la conservation."
+      },
+      {
+        "title": "Stages de terrain",
+        "body": "Des programmes plus longs pour l’enseignement supérieur, avec méthodes de terrain, relevé de données, projets d’étudiants et séances de synthèse."
+      },
+      {
+        "title": "Camps pour jeunes",
+        "body": "Des camps structurés avec des promenades nature adaptées à l’âge, des activités, un apprentissage de l’observation et des temps d’échange guidés en groupe."
+      }
+    ],
+    "photos": {
+      "lecture": {
+        "alt": "Étudiants et enseignants lors d’un cours, pendant un stage de terrain",
+        "caption": "Un cours pendant un stage de terrain, janvier 2012"
+      },
+      "shore-notes": {
+        "alt": "Des étudiants sur une digue prennent des notes sur les oiseaux du rivage",
+        "caption": "Notes de terrain sur le rivage, janvier 2010"
+      }
+    }
+  },
+  "cta": {
+    "title": "Dites-nous ce que veut votre groupe",
+    "lede": "Indiquez-nous vos dates, la taille du groupe, les âges, les centres d’intérêt, votre fourchette de budget et votre niveau de confort. Nous vous proposerons un itinéraire et un programme guidé.",
+    "healthTitle": "Santé et assurance",
+    "healthRequired": "Obligatoire pour chaque participant",
+    "healthBody": "Chaque membre du groupe, étudiants et encadrants compris, doit avoir une assurance médicale de voyage complète et nous signaler tout problème de santé ou toute allergie avant la réservation.",
+    "healthLink": "Santé, assurance et informations médicales"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "bengal-tiger": {
+    "commonName": "Tigre du Bengale",
+    "habitat": "Forêts, prairies, mangroves et bords de rivière",
+    "fieldNote": "Pour l’observer, mieux vaut des sorties en safari patientes, la lecture des empreintes et l’écoute des cris d’alarme."
+  },
+  "great-hornbill": {
+    "commonName": "Calao bicorne",
+    "habitat": "Forêts sempervirentes matures et forêts humides",
+    "fieldNote": "Écoutez ses lourds battements d’ailes et surveillez les arbres en fruits au petit matin."
+  },
+  "southern-birdwing": {
+    "commonName": "Ornithoptère du sud de l’Inde",
+    "habitat": "Lisières et clairières",
+    "fieldNote": "L’un des deux plus grands papillons de jour de l’Inde, que l’on voit souvent voler haut le long des lisières."
+  },
+  "rhododendron": {
+    "commonName": "Rhododendron",
+    "habitat": "Forêts de l’Himalaya et des hautes terres",
+    "fieldNote": "Au printemps, ses floraisons spectaculaires attirent oiseaux, insectes et photographes."
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "bengal-tiger": {
+  "commonName": "Tigre de Bengala",
+  "habitat": "Bosques, pastizales, manglares y hábitats de ribera",
+  "fieldNote": "La mejor manera de observarlo es con recorridos de safari pacientes, leyendo las huellas y atendiendo a las llamadas de alarma."
+ },
+ "great-hornbill": {
+  "commonName": "Cálao bicorne",
+  "habitat": "Bosques maduros, perennifolios y húmedos",
+  "fieldNote": "Preste atención a su pesado batir de alas y observe los árboles con fruto a primera hora de la mañana."
+ },
+ "southern-birdwing": {
+  "commonName": "Mariposa alas de pájaro del sur",
+  "habitat": "Bordes y claros del bosque",
+  "fieldNote": "Una de las dos mariposas más grandes de la India; a menudo se la ve volar alto por los bordes del bosque."
+ },
+ "rhododendron": {
+  "commonName": "Rododendro",
+  "habitat": "Bosques del Himalaya y de zonas altas",
+  "fieldNote": "Su espectacular floración de primavera atrae a aves, insectos y fotógrafos."
+ }
+}

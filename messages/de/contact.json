@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Kontakt & Anfragen",
+    "description": "Geführte Naturreise mit Wildora Expeditions planen: Anfrage per WhatsApp mit Reise, Termin, Gruppengröße und Angaben zu Ernährung und Gesundheit."
+  },
+  "head": {
+    "title": "Planen Sie Ihre Reise <accent>mit uns</accent>",
+    "lede": "Sagen Sie uns, was Sie gern sehen möchten, wann Sie reisen können und wer mitkommt."
+  },
+  "enquiryHeading": "Anfrage senden",
+  "reach": {
+    "label": "Weitere Kontaktmöglichkeiten",
+    "whatsapp": "WhatsApp",
+    "startChat": "Chat starten",
+    "email": "E-Mail"
+  },
+  "next": {
+    "heading": "Wie es weitergeht",
+    "sendForm": "Sie senden das Formular (oder Ihre WhatsApp-Nachricht) ab.",
+    "sendWhatsApp": "Sie prüfen die Nachricht in WhatsApp und senden sie ab.",
+    "reply": "Wir teilen Ihnen mit, ob Plätze frei sind, schlagen Ihnen einen Reiseplan vor und erklären, wie Sie Ihren Platz fest buchen.",
+    "beforeBooking": "Vor der Buchung informieren Sie uns über Erkrankungen und Allergien und schließen eine Auslandsreisekrankenversicherung ab."
+  },
+  "before": {
+    "heading": "Bevor Sie schreiben",
+    "body": "Viele Fragen zu Reisezeit, Fitness, Essen, Versicherung und Gepäck sind bereits beantwortet.",
+    "trips": "Reisen & Termine",
+    "practical": "Planung & Vorbereitung",
+    "faq": "Häufig gestellte Fragen"
+  },
+  "form": {
+    "intro": "Mit <star>*</star> markierte Felder sind Pflichtfelder. Alles Weitere können Sie so ausführlich oder knapp ausfüllen, wie Sie möchten.",
+    "optional": "(freiwillig)",
+    "errorSummary": "Bitte prüfen Sie {count, plural, one {das unten markierte Feld} other {die # unten markierten Felder}}.",
+    "fields": {
+      "name": "Ihr Name",
+      "country": "Land, in dem Sie leben",
+      "trip": "Gewünschte Reise",
+      "dates": "Bevorzugter Monat oder Termin",
+      "groupSize": "Gruppengröße",
+      "childAges": "Alter mitreisender Kinder",
+      "diet": "Ernährungsbedürfnisse",
+      "medical": "Hinweise zu Gesundheit oder Mobilität",
+      "message": "Ihre Nachricht"
+    },
+    "placeholders": {
+      "dates": "z. B. Dezember 2026 oder flexibel",
+      "childAges": "z. B. 9 und 13",
+      "diet": "z. B. vegan, nicht scharf, Nussallergie",
+      "message": "Was möchten Sie gern sehen oder unternehmen? Ihr Tempo, gewünschter Komfort, Wunscharten, Fragen …"
+    },
+    "hints": {
+      "groupSize": "Anzahl der Personen, Sie selbst eingeschlossen.",
+      "medical": "Wir müssen vor Ihrer Buchung über jede Erkrankung, Allergie oder Mobilitätseinschränkung Bescheid wissen. Siehe <link>Gesundheit & Versicherung</link>."
+    },
+    "trip": {
+      "choose": "Reise auswählen",
+      "ourTrips": "Unsere Reisen",
+      "somethingElse": "Etwas anderes",
+      "other": ["Eine private oder individuelle Reise", "Eine geführte Tagestour", "Noch unsicher: Bitte helfen Sie mir bei der Auswahl"]
+    },
+    "errors": {
+      "name": "Bitte geben Sie Ihren Namen ein.",
+      "message": "Bitte schreiben Sie eine kurze Nachricht, damit wir wissen, wie wir helfen können.",
+      "groupSize": "Die Gruppengröße muss eine ganze Zahl ab 1 sein.",
+      "consent": "Bitte setzen Sie das Häkchen, damit wir Ihre Anfrage erhalten können."
+    },
+    "consent": "Ich willige ein, dass Wildora Expeditions meine Angaben, einschließlich etwaiger Angaben zu Gesundheit oder Ernährung, zur Beantwortung dieser Anfrage verwendet. Diese Einwilligung kann ich jederzeit widerrufen. Siehe <link>Datenschutzhinweise</link>.",
+    "whatsappNotice": "Mit dem Absenden stimmen Sie zu, dass Wildora Expeditions Sie wegen dieser Anfrage über WhatsApp kontaktieren darf. Diese Website speichert nichts von dem, was Sie eingeben: Das Formular verfasst nur die Nachricht, und Sie entscheiden, ob Sie sie über Ihr eigenes WhatsApp senden. Siehe <link>Datenschutzhinweise</link>.",
+    "buttons": {
+      "sending": "Wird gesendet …",
+      "send": "Anfrage senden",
+      "orWhatsApp": "Oder WhatsApp nutzen",
+      "sendWhatsApp": "Per WhatsApp senden",
+      "sendEmail": "Stattdessen per E-Mail senden"
+    },
+    "opensNote": {
+      "form": "WhatsApp öffnet sich in einem neuen Tab, Empfänger: {number}.",
+      "whatsapp": "Öffnet WhatsApp in einem neuen Tab, Empfänger: {number}."
+    },
+    "status": {
+      "ok": "Vielen Dank. Ihre Anfrage wurde gesendet. Wir teilen Ihnen mit, ob Plätze frei sind, und schlagen Ihnen einen Reiseplan vor.",
+      "error": "Ihre Anfrage konnte leider nicht gesendet werden. Es ist nichts verloren gegangen: Versuchen Sie es noch einmal oder nutzen Sie stattdessen WhatsApp.",
+      "errorWithEmail": "Ihre Anfrage konnte leider nicht gesendet werden. Es ist nichts verloren gegangen: Versuchen Sie es noch einmal oder nutzen Sie stattdessen WhatsApp oder E-Mail.",
+      "sent": "WhatsApp sollte jetzt mit Ihrer ausgefüllten Nachricht in einem neuen Tab geöffnet sein. Tippen Sie dort auf „Senden“, damit sie uns erreicht. Es hat sich nichts geöffnet? <link>WhatsApp mit meiner Nachricht öffnen</link>"
+    }
+  },
+  "message": {
+    "greeting": "Hallo Wildora, ich möchte eine Reise anfragen.",
+    "line": "{label}: {value}",
+    "labels": {
+      "name": "Name",
+      "country": "Land",
+      "trip": "Gewünschte Reise",
+      "dates": "Bevorzugter Monat oder Termin",
+      "groupSize": "Gruppengröße",
+      "childAges": "Alter mitreisender Kinder",
+      "diet": "Ernährungsbedürfnisse",
+      "medical": "Hinweise zu Gesundheit oder Mobilität"
+    },
+    "messageHeading": "Nachricht:",
+    "footer": "(Gesendet über das Anfrageformular auf der Wildora-Website)",
+    "subject": "Reiseanfrage von {name}"
+  }
+}

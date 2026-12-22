@@ -1,0 +1,18 @@
+{
+ "Travel medical insurance is essential": {
+  "title": "El seguro médico de viaje es imprescindible",
+  "detail": "Todos los viajeros deben tener un seguro médico de viaje de cobertura amplia para todo el viaje, que cubra la asistencia médica, la hospitalización y la evacuación de emergencia desde zonas remotas. Compruebe que cubre las actividades de su viaje y, si procede, su edad y cualquier enfermedad preexistente."
+ },
+ "Tell us about any allergies": {
+  "title": "Infórmenos de cualquier alergia",
+  "detail": "Al reservar, infórmenos de cualquier alergia, ya sea a alimentos, a picaduras de insectos o a medicamentos. Comunicamos las alergias alimentarias a todas las cocinas de la ruta. Si lleva un autoinyector de adrenalina o antihistamínicos, traiga uno de repuesto y enseñe a su guía dónde los guarda."
+ },
+ "Declare medical conditions before you book": {
+  "title": "Declare sus problemas de salud antes de reservar",
+  "detail": "Antes de reservar, infórmenos de cualquier problema de salud, discapacidad, embarazo o limitación de movilidad, y de los medicamentos que tome con regularidad. Le pediremos que rellene un breve formulario de salud para poder valorar si un viaje es adecuado para usted, planificar el ritmo y responder correctamente en una emergencia."
+ },
+ "Remote places, distant hospitals": {
+  "title": "Lugares remotos, hospitales lejanos",
+  "detail": "Muchas de nuestras rutas son remotas. El hospital más cercano puede estar a varias horas por carretera, y la cobertura móvil puede ser irregular o inexistente. Por eso son importantes el seguro y una declaración de salud sincera."
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "bengal-tiger": {
+  "commonName": "Tygrys bengalski",
+  "habitat": "Lasy, tereny trawiaste, namorzyny i siedliska nadrzeczne",
+  "fieldNote": "Najlepiej obserwować go podczas cierpliwych przejazdów safari, czytając tropy i nasłuchując głosów alarmowych."
+ },
+ "great-hornbill": {
+  "commonName": "Dzioborożec wielki",
+  "habitat": "Stare lasy wiecznie zielone i wilgotne",
+  "fieldNote": "Warto nasłuchiwać ciężkich uderzeń skrzydeł i wczesnym rankiem obserwować owocujące drzewa."
+ },
+ "southern-birdwing": {
+  "commonName": "Południowy motyl ptasioskrzydły",
+  "habitat": "Skraje lasu i polany",
+  "fieldNote": "Jeden z dwóch największych motyli Indii; często widać go, jak leci wysoko wzdłuż skraju lasu."
+ },
+ "rhododendron": {
+  "commonName": "Różanecznik",
+  "habitat": "Lasy himalajskie i wysokogórskie",
+  "fieldNote": "Efektowne wiosenne kwiaty przyciągają ptaki, owady i fotografów."
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "FAQ",
+    "description": "Antworten zu den geführten Naturreisen von Wildora: Reiseziele und Termine, Teilnahme, Essen, Barrierefreiheit, Gesundheit, Versicherung und Buchung."
+  },
+  "categories": {
+    "about-the-trips": "Über die Reisen",
+    "who-can-join": "Wer mitreisen kann",
+    "food-diet": "Essen & Ernährung",
+    "accessibility": "Barrierefreiheit",
+    "health-safety": "Gesundheit & Sicherheit",
+    "practicalities": "Praktisches",
+    "booking": "Buchung"
+  },
+  "hero": {
+    "title": "Häufig gestellte <accent>Fragen</accent>",
+    "lede": "Klare Antworten dazu, wohin unsere Reisen führen und für wen sie sich eignen, sowie zu Essen, Gesundheit, Versicherung und Buchung: {total} {total, plural, one {Frage} other {Fragen}} zu {topics} {topics, plural, one {Thema} other {Themen}}. Ihre Frage ist nicht dabei? Fragen Sie uns per WhatsApp."
+  },
+  "browser": {
+    "asideLabel": "FAQ-Themen und Suche",
+    "searchLabel": "Fragen durchsuchen",
+    "searchPlaceholder": "z. B. vegan, Versicherung, Stecker",
+    "matches": "{shown} von {total} {total, plural, one {Frage} other {Fragen}} gefunden",
+    "summary": "{total} {total, plural, one {Frage} other {Fragen}} zu {topics} {topics, plural, one {Thema} other {Themen}}",
+    "topicsLabel": "FAQ-Themen",
+    "topics": "Themen",
+    "noMatch": "Keine Treffer für „{query}“.",
+    "tryAgain": "Versuchen Sie es mit einem anderen Wort oder <link>fragen Sie uns per WhatsApp</link>",
+    "whatsappMessage": "Hallo Wildora, ich habe eine Frage, die nicht in Ihren FAQ steht: {query}"
+  }
+}

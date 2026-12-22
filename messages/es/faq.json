@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "Preguntas frecuentes",
+    "description": "Respuestas sobre los viajes de naturaleza guiados de Wildora: dónde y cuándo, quién puede participar, comida, accesibilidad, salud, seguro y reservas."
+  },
+  "categories": {
+    "about-the-trips": "Sobre los viajes",
+    "who-can-join": "Quién puede participar",
+    "food-diet": "Comida y dieta",
+    "accessibility": "Accesibilidad",
+    "health-safety": "Salud y seguridad",
+    "practicalities": "Cuestiones prácticas",
+    "booking": "Reservas"
+  },
+  "hero": {
+    "title": "Preguntas <accent>frecuentes</accent>",
+    "lede": "Respuestas claras sobre adónde van nuestros viajes, para quién son, comida, salud, seguro y reservas: {total} {total, plural, one {pregunta} other {preguntas}} en {topics} {topics, plural, one {tema} other {temas}}. Si la suya no está aquí, escríbanos por WhatsApp."
+  },
+  "browser": {
+    "asideLabel": "Temas y buscador de preguntas frecuentes",
+    "searchLabel": "Buscar en las preguntas",
+    "searchPlaceholder": "p. ej., vegano, seguro, enchufes",
+    "matches": "{shown} de {total} {total, plural, one {pregunta} other {preguntas}} en los resultados",
+    "summary": "{total} {total, plural, one {pregunta} other {preguntas}} en {topics} {topics, plural, one {tema} other {temas}}",
+    "topicsLabel": "Temas de las preguntas frecuentes",
+    "topics": "Temas",
+    "noMatch": "Ninguna pregunta coincide con «{query}».",
+    "tryAgain": "Pruebe con otra palabra o <link>pregúntenos por WhatsApp</link>",
+    "whatsappMessage": "Hola, Wildora: tengo una pregunta que no está en sus preguntas frecuentes: {query}"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Especies y galería de campo",
+    "description": "La fauna que buscan nuestros naturalistas, de los endemismos de los Ghats occidentales y las ranas del monzón a los grandes felinos, con fotografías."
+  },
+  "hero": {
+    "title": "La fauna <accent>que buscamos</accent>",
+    "lede": "Aves y mamíferos endémicos de los Ghats occidentales, ranas y reptiles del monzón, mariposas y polillas, plantas del bosque y los grandes mamíferos de las reservas de tigres. Elija un grupo para filtrar {count} {count, plural, one {fotografía} other {fotografías}} de campo."
+  },
+  "credits": "Fotografías de campo facilitadas por el equipo de Wildora. <link>Créditos de las fotos</link>",
+  "filter": {
+    "label": "Filtrar por grupo"
+  },
+  "tabs": {
+    "All": "Todo",
+    "Birds": "Aves",
+    "Mammals": "Mamíferos",
+    "Reptiles": "Reptiles",
+    "Amphibians": "Anfibios",
+    "Butterflies & Moths": "Mariposas y polillas",
+    "Invertebrates": "Invertebrados",
+    "Flora": "Flora"
+  },
+  "categories": {
+    "Birds": "Aves",
+    "Mammals": "Mamíferos",
+    "Reptiles": "Reptiles",
+    "Amphibians": "Anfibios",
+    "Butterflies": "Mariposas",
+    "Flora": "Flora"
+  },
+  "focus": {
+    "title": "Especies destacadas",
+    "endemic": "Endémica",
+    "threatened": "Amenazada",
+    "habitat": "Hábitat",
+    "fieldNote": "Nota de campo",
+    "show": "Mostrar: {name}",
+    "pause": "Pausar la reproducción automática",
+    "resume": "Reanudar la reproducción automática"
+  },
+  "gallery": {
+    "allTitle": "Fotografías de campo",
+    "count": "{count} {count, plural, one {fotografía} other {fotografías}}. Seleccione una para ampliarla."
+  },
+  "why": {
+    "title": "Por qué importan las especialidades locales",
+    "paragraphs": [
+      "Algunas especies son iconos de amplia distribución; otras están ligadas a una región, un hábitat, una altitud o una temporada. El macaco de cola de león y el tahr de los Nilgiri viven solo en los Ghats occidentales y en ningún otro lugar de la Tierra.",
+      "Las especies endémicas y amenazadas importan especialmente porque dependen de hábitats concretos. Cuando esos hábitats se dañan, puede que no haya una segunda oportunidad en otro lugar.",
+      "En nuestros viajes buscamos las especies endémicas y propias de cada zona que la ruta y la temporada hacen probables, y procuramos que la observación sea ética y de bajo impacto."
+    ]
+  },
+  "ethics": {
+    "title": "Observación ética de la fauna",
+    "doTitle": "Lo que hacemos",
+    "do": [
+      "Mantener una distancia segura y respetuosa con la fauna",
+      "Fotografiar con ética, sin presionar a los animales para lograr una foto",
+      "Enseñar a identificar por la vista y por el sonido",
+      "Respetar el comportamiento de los animales y sus hábitats",
+      "Cumplir las normas de los parques sobre vehículos, rutas y horarios"
+    ],
+    "dontTitle": "Lo que no hacemos",
+    "dont": [
+      "Reproducir grabaciones de cantos para atraer aves",
+      "Molestar a los animales que anidan o crían",
+      "Tocar, atraer con cebo o agobiar a la fauna",
+      "Recolectar ejemplares o huevos",
+      "Pisotear la vegetación para hacer fotografías"
+    ]
+  },
+  "cta": {
+    "title": "¿Busca algo en particular?",
+    "lede": "Díganos qué especies le hace más ilusión ver. Le diremos qué viaje y qué temporada ofrecen las mejores posibilidades.",
+    "browseTrips": "Ver los viajes",
+    "askWhatsApp": "Preguntar por WhatsApp",
+    "whatsappMessage": "Hola, Wildora: me gustaría ver una especie en particular. ¿Qué viaje me convendría?"
+  },
+  "index": {
+    "summary": "Las {count} especies y hábitats fotografiados: nombres, estado y distribución",
+    "intro": "Las notas de todas las fotografías anteriores, en una sola lista. El estado sigue la Lista Roja de la UICN cuando existe evaluación."
+  }
+}

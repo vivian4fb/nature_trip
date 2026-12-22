@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Quando ir",
+    "description": "Quando se realiza cada viagem da Wildora, mês a mês, e porquê: épocas, encerramento dos parques e melhores meses para a fauna, nos Gates e não só."
+  },
+  "monthStrip": {
+    "months": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"]
+  },
+  "hero": {
+    "title": "A viagem certa para o mês em que pode viajar",
+    "lede": "Cada uma das nossas viagens só se realiza nos meses adequados à fauna, ao estado do tempo e às regras dos parques. Eis quando parte cada uma, e porquê."
+  },
+  "homeGround": "A nossa região de origem",
+  "cta": {
+    "title": "Não sabe que mês lhe convém?",
+    "lede": "Envie-nos as suas datas e a fauna que gostaria de ver. Dizemos-lhe qual a viagem adequada ou se uma viagem privada seria melhor opção.",
+    "whatsappMessage": "Olá, Wildora. Podem ajudar-me a escolher o mês certo para uma viagem?",
+    "askWhatsApp": "Perguntar por WhatsApp"
+  },
+  "legend": {
+    "label": "Legenda",
+    "on": "A viagem realiza-se: partidas em datas fixas nesse mês",
+    "off": "Sem partidas: fora de época, monção ou encerramento do parque"
+  }
+}

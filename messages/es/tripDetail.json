@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "notFoundTitle": "Viaje no encontrado"
+  },
+  "difficulty": {
+    "Easy": "Fácil",
+    "Moderate": "Moderado",
+    "Challenging": "Exigente"
+  },
+  "breadcrumb": {
+    "label": "Ruta de navegación",
+    "trips": "Viajes"
+  },
+  "hero": {
+    "summaryLabel": "Resumen del viaje",
+    "nextDeparture": "Próxima salida:",
+    "seeDates": "Ver fechas y consultar",
+    "print": "Imprimir / guardar itinerario"
+  },
+  "glance": {
+    "title": "De un vistazo",
+    "duration": "Duración",
+    "season": "Temporada",
+    "groupSize": "Tamaño del grupo",
+    "price": "Precio",
+    "starts": "Inicio",
+    "ends": "Final",
+    "confirmedAtBooking": "Se confirma al reservar"
+  },
+  "wildlife": {
+    "title": "Qué buscamos",
+    "intro": "Los hábitats y las especies en torno a los que se ha planificado esta ruta.",
+    "highlights": "Lo más destacado",
+    "species": "Especies que buscamos",
+    "takeHome": "Lo que se llevará a casa",
+    "mightSee": "Lo que podría ver",
+    "stripLabel": "Fauna del viaje «{trip}»"
+  },
+  "photoStrip": {
+    "previous": "Fotos anteriores",
+    "next": "Fotos siguientes"
+  },
+  "fit": {
+    "title": "¿Es este viaje para usted?",
+    "pace": "Ritmo",
+    "terrain": "Terreno",
+    "rhythm": "Jornadas y clima",
+    "loveIt": "A quién le encantará",
+    "mayNotSuit": "Para quién puede no ser adecuado",
+    "weighUp": "Conviene valorar antes de reservar:",
+    "otherPace": "¿Busca otro ritmo?",
+    "faqLink": "Edad, forma física y accesibilidad: preguntas frecuentes",
+    "gradingLink": "Cómo valoramos la dificultad"
+  },
+  "fitNotes": {
+    "grades": {
+      "Easy": "Sobre todo safaris en vehículo, paseos por los terrenos del lodge y senderos suaves. Adecuado para la mayoría de los niveles de forma física, también para familias.",
+      "Moderate": "Más caminatas por senderos forestales irregulares, algunas subidas, salidas a primera hora y mayor exposición a la lluvia, el calor o el frío. Requiere una forma física básica y sentirse a gusto al aire libre.",
+      "Challenging": "Caminatas más largas, mayor altitud, senderos empinados, hábitats remotos o largas horas de campo. Requiere buena forma física y resistencia."
+    },
+    "westernGhatsEndemics": {
+      "pace": "Moderado e itinerante: {bases, plural, =3 {tres bases} =4 {cuatro bases} =5 {cinco bases} =6 {seis bases} =7 {siete bases} =8 {ocho bases} =9 {nueve bases} =10 {diez bases} =11 {once bases} =12 {doce bases} one {# base} other {# bases}} en {days, plural, =3 {tres días} =4 {cuatro días} =5 {cinco días} =6 {seis días} =7 {siete días} =8 {ocho días} =9 {nueve días} =10 {diez días} =11 {once días} =12 {doce días} one {# día} other {# días}} ({places}), así que habrá que hacer la maleta y cambiar de alojamiento {moves, plural, =2 {dos veces} =3 {tres veces} =4 {cuatro veces} =5 {cinco veces} =6 {seis veces} =7 {siete veces} =8 {ocho veces} =9 {nueve veces} =10 {diez veces} =11 {once veces} =12 {doce veces} one {# vez} other {# veces}}.",
+      "terrain": "Bosque de tierras bajas en Thattekad, bosque de shola y pastizal en las zonas altas de Pampadum Shola, la tierra del tahr de los Nilgiri en Eravikulam, bosque de sombra orográfica en Chinnar y tierra de tigres en Bandipur.",
+      "rhythm": "Mañanas de frescas a frías en las zonas altas de Munnar y Ooty, y posibles chubascos del monzón del noreste entre octubre y diciembre.",
+      "mayNotSuit": {
+        "roads": "Horas de carretera: la ruta cruza Kerala, Tamil Nadu y Karnataka, con traslados entre bases por carreteras de montaña. Si prefiere deshacer la maleta una sola vez, pregúntenos por un viaje privado con menos bases.",
+        "footing": "Terreno irregular en las caminatas de altura entre shola y pastizal, que exigen paso firme y una forma física básica."
+      }
+    },
+    "monsoonRainforestNights": {
+      "pace": "Moderado, con las sesiones principales tras el anochecer: paseos nocturnos guiados en busca de ranas, gecos, serpientes, búhos y polillas. El día {day} empieza con una mañana más tranquila.",
+      "terrain": "Bordes de bosque y orillas de arroyos bajo la lluvia del monzón, a menudo de noche y con linterna frontal. Aquí unas botas resistentes e impermeables son importantes.",
+      "rhythm": "La lluvia forma parte del viaje: durante el monzón es cuando los anfibios están más activos. Lleve ropa de lluvia fiable y una bolsa estanca para los aparatos electrónicos.",
+      "mayNotSuit": {
+        "leeches": "Las sanguijuelas son frecuentes en los senderos mojados del bosque durante el monzón. Los pantalones largos y las botas resistentes ayudan.",
+        "snakes": "Las serpientes están entre los animales que buscamos. Solo las observamos a una distancia segura y con guía, pero, si le inquietan, puede que este viaje no sea para usted.",
+        "footing": "Salidas hasta tarde por terreno irregular y mojado, a oscuras, que exigen paso firme."
+      }
+    },
+    "centralIndiaBigCats": {
+      "pace": "Fácil. La fauna se observa sobre todo desde un jeep de safari, los paseos no salen de los terrenos del lodge ni del bosque de amortiguación y hay descanso entre recorridos. El día {day} es más ligero.",
+      "terrain": "Bosque seco, praderas, charcas y bordes rocosos del bosque, vistos sobre todo desde el vehículo.",
+      "rhythm": "Los días de safari tienen un recorrido por la mañana y otro por la tarde. A primera hora puede hacer fresco, así que lleve una chaqueta ligera.",
+      "mayNotSuit": {
+        "patience": "Observar grandes felinos exige paciencia: ratos largos y silenciosos en el jeep, sin ninguna promesa de que aparezca un tigre.",
+        "heat": "Calor al final de la temporada: las máximas diurnas en la India central pueden superar los 40 °C a finales de mayo.",
+        "nightDrives": "Sin safaris nocturnos: el turismo nocturno no está permitido dentro de las reservas de tigres, así que la observación de aves tras el anochecer se hace en los terrenos del lodge, fuera de la reserva."
+      }
+    },
+    "himalayaBirdsMountainWildlife": {
+      "pace": "Moderado, a un ritmo de marcha flexible, con comidas calientes y pausas de descanso previstas, y una tarde más tranquila el día {day}.",
+      "terrain": "Senderos forestales entre robles, pinos y rododendros, una ruta por la cresta con miradores y caminos de aldea.",
+      "rhythm": "Salidas al amanecer para observar aves y mañanas frías en la montaña: lleve capas de abrigo.",
+      "mayNotSuit": {
+        "altitude": "Mayor altitud: el día {day} se visita una franja de bosque más alta. Si tiene un problema cardíaco o respiratorio, infórmenos antes de reservar.",
+        "conditions": "Un plan que se adapta a la montaña: la jornada en el bosque alto solo se realiza si las condiciones lo permiten."
+      }
+    }
+  },
+  "itinerary": {
+    "title": "El itinerario",
+    "intro": "El día 1 es la fecha de salida.",
+    "dayTitle": "<sr>Día {day}: </sr>{title}",
+    "day": "Día {day}",
+    "photographedAt": "Foto tomada en {where}.",
+    "credit": "Foto: {credit}",
+    "photoNote": "Fotografías de lugares de Wikimedia Commons, utilizadas conforme a sus licencias abiertas. <link>Créditos y licencias completos</link>",
+    "where": {
+      "kanha": "la reserva de tigres de Kanha, Madhya Pradesh",
+      "sondarLake": "el lago Sondar, reserva de tigres de Kanha",
+      "bandhavgarh": "la reserva de tigres de Bandhavgarh, Madhya Pradesh",
+      "kanhaVillage": "una aldea de la zona de amortiguación de Kanha",
+      "jogFalls": "las cataratas de Jog, Karnataka, en julio",
+      "cardamomHills": "los montes del Cardamomo, Kerala",
+      "wayanad": "Wayanad, Kerala",
+      "kausani": "Kausani, Uttarakhand",
+      "cranksRidge": "Crank’s Ridge, cerca de Almora, Uttarakhand",
+      "sandakphu": "el sendero de Sandakphu, colinas de Darjeeling",
+      "binsar": "el santuario de fauna de Binsar, Uttarakhand",
+      "singalila": "el parque nacional de Singalila, colinas de Darjeeling"
+    }
+  },
+  "map": {
+    "route": "Siga la ruta",
+    "region": "La región"
+  },
+  "arrange": {
+    "title": "Lo que organizamos y lo que organiza usted",
+    "intro": "Qué está incluido entre el punto de inicio y el punto final, y qué debe organizar y llevar usted.",
+    "weArrange": "Nosotros organizamos",
+    "youArrange": "Usted organiza",
+    "toBring": "Qué llevar",
+    "packingLink": "Lista de equipaje completa"
+  },
+  "health": {
+    "title": "Salud y seguro",
+    "detailsLink": "Todos los detalles sobre salud y seguro",
+    "required": "<strong>Obligatorio para todos los viajeros, al reservar o antes:</strong> seguro médico de viaje para todo el viaje, información sobre cualquier alergia y cualquier problema de salud.",
+    "ask": "Hacer una consulta de salud",
+    "whatsappMessage": "Hola, Wildora: tengo una pregunta de salud sobre el viaje «{trip}»: "
+  },
+  "dates": {
+    "title": "Próximas salidas",
+    "intro": "{rule}. También hay salidas privadas en las fechas que usted elija.",
+    "comingSoon": "Próximamente",
+    "tellUs": "Díganos qué fecha tiene en mente, el tamaño del grupo y cualquier necesidad alimentaria o médica.",
+    "enquire": "Consultar por WhatsApp",
+    "enquireMessage": "Hola, Wildora: me interesa el viaje «{trip}». ¿Me podrían dar más información?",
+    "privateDates": "Preguntar por fechas privadas",
+    "privateMessage": "Hola, Wildora: me gustaría preguntar por una salida privada del viaje «{trip}» en nuestras propias fechas.",
+    "form": "Enviar un formulario de consulta",
+    "whyMonths": "Por qué estos meses"
+  },
+  "seo": {
+    "western-ghats-endemics": {
+      "title": "Viaje de aves y fauna a los Ghats occidentales: 10 días",
+      "description": "Diez días por los Ghats occidentales, Patrimonio Mundial, con un naturalista: aves endémicas, tahr de los Nilgiri, macacos de cola de león y sholas."
+    },
+    "monsoon-rainforest-nights": {
+      "title": "Ranas y reptiles en el monzón: viaje de 5 días a la selva",
+      "description": "Cinco días de monzón en las selvas de la India con un naturalista: ranas, gecos y víboras de foseta en paseos nocturnos, además de cálaos y mariposas."
+    },
+    "central-india-big-cats": {
+      "title": "Safari de tigres en la India central: viaje de 7 días",
+      "description": "Siete días en la tierra de tigres de la India central con un naturalista: tigres, leopardos y dholes, además de búhos, rapaces y aves del bosque seco."
+    },
+    "himalaya-birds-mountain-wildlife": {
+      "title": "Observación de aves en el Himalaya: viaje de 6 días",
+      "description": "Seis días de aves en el Himalaya con un naturalista: faisanes, charlatanes y pájaros carpinteros, mamíferos forestales, aldeas de montaña y vistas."
+    }
+  },
+  "print": {
+    "contact": "{siteName} · WhatsApp {whatsapp} · {url}"
+  }
+}

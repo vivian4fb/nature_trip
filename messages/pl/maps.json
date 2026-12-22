@@ -1,0 +1,49 @@
+{
+  "route": {
+    "day": "Dzień {days}",
+    "days": "Dni {days}",
+    "stopDetail": "{days} · {stay}",
+    "arrival": "Przyjazd",
+    "departureOption": "Możliwy wyjazd",
+    "srStop": "{days}: {name}. {stay}.",
+    "srBase": "{name}. {stay}.",
+    "srArrival": "Przyjazd: {name}, dalej do: {stop}.",
+    "srDeparture": "Możliwy wyjazd: {name}, z miejsca: {stop}."
+  },
+  "stopList": {
+    "label": "Przystanki w OpenStreetMap",
+    "open": "Otwórz w OpenStreetMap",
+    "openLabel": "Otwórz w OpenStreetMap: {name} (otwiera się w nowej karcie)"
+  },
+  "key": {
+    "label": "Legenda mapy",
+    "dayNumber": "Numer dnia",
+    "overnight": "Nocleg",
+    "route": "Trasa",
+    "dayTrip": "Wypad dzienny",
+    "transfer": "Dojazd"
+  },
+  "attribution": "Dane mapy: <link>Natural Earth</link> (domena publiczna)",
+  "trips": {
+    "western-ghats-endemics": {
+      "ariaLabel": "Mapa południowych Indii z 10-dniową trasą „Endemity Ghatów Zachodnich”: Thattekad, Munnar z jednodniowymi wypadami do Pampadum Shola i Eravikulam, Chinnar, Top Slip, Valparai, Ooty i Bandipur. Przyjazd przez lotnisko w Koczinie; wyjazd przez Mysuru lub lotnisko w Bengaluru.",
+      "note": "Linie proste pokazują kolejność przejazdów, a nie drogi. Zacieniony pas: Ghaty Zachodnie."
+    },
+    "monsoon-rainforest-nights": {
+      "ariaLabel": "Mapa zachodniej części Półwyspu Indyjskiego z zacienionym pasem lasów deszczowych Ghatów Zachodnich. Dokładną bazę w lesie deszczowym ustalamy przy rezerwacji.",
+      "note": "Obszar przybliżony: pas lasów deszczowych Ghatów Zachodnich. Dokładną bazę i miejsca nocnych spacerów ustalamy przy rezerwacji."
+    },
+    "central-india-big-cats": {
+      "ariaLabel": "Mapa Indii Środkowych z przybliżonym, zacienionym obszarem tamtejszych rezerwatów tygrysów. Konkretne parki ustalamy przy rezerwacji.",
+      "note": "Obszar przybliżony: rezerwaty tygrysów Indii Środkowych. Konkretne parki i strefy safari ustalamy przy rezerwacji."
+    },
+    "himalaya-birds-mountain-wildlife": {
+      "ariaLabel": "Mapa północnych Indii z zacienionymi Himalajami Indyjskimi. Dokładną trasę i bazę ustalamy przy rezerwacji.",
+      "note": "Obszar przybliżony: Himalaje Indyjskie. Dokładną trasę, bazę i wysokość ustalamy przy rezerwacji."
+    }
+  },
+  "overview": {
+    "ariaLabel": "Mapa Indii z czterema regionami wypraw: trasa „Endemity Ghatów Zachodnich” na południowo-zachodnim krańcu, pas monsunowych lasów deszczowych wzdłuż Ghatów Zachodnich, rezerwaty tygrysów Indii Środkowych i Himalaje Indyjskie.",
+    "note": "Zacienione obszary są przybliżone; konkretne parki i bazy ustalamy przy rezerwacji."
+  }
+}

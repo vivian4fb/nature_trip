@@ -1,0 +1,26 @@
+{
+ "guided-day-tours": {
+  "title": "Saídas guiadas de um dia",
+  "tagline": "Aves, safaris, trilhos e zonas húmidas",
+  "description": "Saídas guiadas de meio dia ou dia inteiro para quem já se encontra numa região, com percursos adaptados à época, à fauna local e ao seu ritmo.",
+  "forWho": "Viajantes, hóspedes de resorts, famílias"
+ },
+ "private-custom": {
+  "title": "Viagens privadas e à medida",
+  "tagline": "As suas datas, o seu ritmo, o seu nível de conforto",
+  "description": "Um itinerário privado construído em torno dos seus interesses, da sua condição física, das espécies que mais deseja ver, do alojamento preferido e das datas em que pode viajar.",
+  "forWho": "Casais, amigos, quem viaja a solo"
+ },
+ "target-species": {
+  "title": "Percursos por espécies-alvo",
+  "tagline": "Vida selvagem com um objetivo claro",
+  "description": "Percursos planeados em torno das espécies que mais deseja procurar: endemismos dos Gates Ocidentais, calaus, tigres, leopardos, elefantes, rãs, borboletas e outras. Planeamos para ter as melhores probabilidades, nunca uma garantia.",
+  "forWho": "Observadores de aves, naturalistas, fotógrafos"
+ },
+ "custom-groups": {
+  "title": "Programas para grupos à medida",
+  "tagline": "Feitos para o seu grupo",
+  "description": "Programas flexíveis para grupos privados, clubes, empresas, famílias, escolas, universidades e grupos de viagem internacionais.",
+  "forWho": "Grupos de 6 ou mais pessoas"
+ }
+}

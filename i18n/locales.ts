@@ -5,7 +5,7 @@ export type Locale = (typeof LOCALES)[number];
 
 export const DEFAULT_LOCALE: Locale = 'en';
 
-export const ENABLED_LOCALES: Locale[] = ['en'];
+export const ENABLED_LOCALES: Locale[] = ['en', 'fr', 'de', 'es', 'pt', 'pl'];
 
 export const LOCALE_META: Record<Locale, { name: string; htmlLang: string; hreflang: string; og: string }> = {
   en: { name: 'English', htmlLang: 'en-GB', hreflang: 'en', og: 'en_GB' },

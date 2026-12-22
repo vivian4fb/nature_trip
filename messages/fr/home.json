@@ -1,0 +1,181 @@
+{
+  "journeyCta": "Suivre l’itinéraire de 10 jours",
+  "hero": {
+    "label": "Expéditions guidées par des naturalistes",
+    "title": "Découvrez <accent>l’Inde sauvage.</accent>",
+    "lede": "Explorez les forêts tropicales humides, les prairies d’altitude et le pays du tigre des Ghats occidentaux, en petit groupe et avec des naturalistes de la région.",
+    "tripsCta": "Découvrir les voyages",
+    "routeCta": "Itinéraire de 10 jours",
+    "photos": {
+      "tiger-cub-resting": "Un jeune tigre du Bengale couché sur le sol de la forêt regarde droit vers l’objectif",
+      "white-throated-kingfisher": "Un martin-chasseur de Smyrne aux ailes d’un bleu éclatant, perché sur une souche",
+      "asian-elephant": "Un éléphant d’Asie sur une piste forestière ensoleillée",
+      "indian-leopard": "Un léopard indien au repos, allongé sur une branche"
+    }
+  },
+  "stats": {
+    "label": "Wildora en chiffres",
+    "years": {
+      "label": "Années de terrain",
+      "note": "Des recherches sur les oiseaux, les papillons, les mammifères et les forêts tropicales, en grande partie dans les Ghats."
+    },
+    "species": {
+      "label": "Espèces recensées",
+      "note": "Oiseaux, papillons, mammifères, reptiles et grenouilles."
+    },
+    "groupSize": {
+      "label": "Taille maximale du groupe",
+      "note": "Chacun a son tour à la longue-vue, et le rythme convient au groupe."
+    }
+  },
+  "species": {
+    "title": "Ce qui vit dans ces montagnes",
+    "lede": "Beaucoup de ces espèces ne vivent que dans les Ghats occidentaux. Choisissez une photo pour lire les notes de terrain.",
+    "all": "Toutes les espèces et photos de terrain",
+    "items": {
+      "nilgiri-tahr": {
+        "name": "Tahr des Nilgiri",
+        "where": "Eravikulam, voyage Endémiques, jour 4"
+      },
+      "malabar-trogon": {
+        "name": "Trogon de Malabar",
+        "where": "Thattekad, voyage Endémiques, jour 1"
+      },
+      "malabar-pit-viper": {
+        "name": "Vipère à fossettes de Malabar",
+        "where": "Nuits de mousson en forêt tropicale"
+      },
+      "nilgiri-flycatcher": {
+        "name": "Gobemouche des Nilgiri",
+        "where": "Eravikulam et Ooty, voyage Endémiques, jours 4 et 8"
+      },
+      "indian-giant-squirrel": {
+        "name": "Écureuil géant de l’Inde",
+        "where": "Monts Anamalai, voyage Endémiques, jour 6"
+      },
+      "large-scaled-pit-viper": {
+        "name": "Vipère à fossettes à grandes écailles",
+        "where": "Nuits de mousson en forêt tropicale"
+      },
+      "malabar-parakeet": {
+        "name": "Perruche de Malabar",
+        "where": "Voyage Endémiques"
+      },
+      "golden-backed-frog": {
+        "name": "Grenouille à dos doré",
+        "where": "Nuits de mousson en forêt tropicale"
+      }
+    }
+  },
+  "speciesIndex": {
+    "filterLabel": "Filtrer les espèces",
+    "endemic": "Endémique",
+    "groups": {
+      "all": "Toutes",
+      "birds": "Oiseaux",
+      "mammals": "Mammifères",
+      "reptilesFrogs": "Reptiles et grenouilles"
+    }
+  },
+  "guides": {
+    "title": "Vos guides",
+    "lede": "Des décennies de recherche de terrain dans les Ghats occidentaux, partagées sur un sentier forestier, à votre rythme.",
+    "cta": "Rencontrer les naturalistes"
+  },
+  "field": {
+    "title": "Bien avant Wildora",
+    "lede": "Cela fait des années que nous emmenons des groupes dans ces forêts. Avec le Heber Au Sable Institute of Environmental Studies du Bishop Heber College, nous avons encadré des stages de terrain pour des étudiants d’universités américaines et britanniques ; le cours Ecology of Indian Tropics de cet institut existe depuis 1995. Ces photos proviennent de nos stages de 2010 et 2012.",
+    "link": "Stages de terrain pour écoles et universités",
+    "photos": {
+      "roadside-birding": {
+        "alt": "Un groupe en stage de terrain observe les oiseaux au bord de la route, sous de grands arbres, avec une longue-vue sur son trépied",
+        "caption": "Observation des oiseaux au bord de la route à l’aube, janvier 2012"
+      },
+      "forest-notes": {
+        "alt": "Des étudiants sur une piste forestière prennent des notes de terrain autour de leur enseignant",
+        "caption": "Notes de terrain sur une piste forestière, janvier 2010"
+      },
+      "mangrove-boat": {
+        "alt": "Une barque d’étudiants avance à la perche dans la mangrove",
+        "caption": "En barque dans la mangrove, janvier 2012"
+      },
+      "lake-birding": {
+        "alt": "Un naturaliste scrute un lac aux jumelles pendant que des étudiants prennent des notes à côté d’une longue-vue",
+        "caption": "Observation des oiseaux au bord d’un lac, janvier 2012"
+      },
+      "shared-lunch": {
+        "alt": "Des étudiants et des naturalistes partagent un déjeuner du sud de l’Inde autour d’une longue table",
+        "caption": "Déjeuner en route, janvier 2012"
+      }
+    }
+  },
+  "trips": {
+    "title": "Choisissez votre expédition",
+    "lede": "En petit groupe à dates fixes, ou sur les mêmes itinéraires en privé, aux dates de votre choix.",
+    "days": "{count, plural, one {# jour} other {# jours}}",
+    "nextDepartures": "Prochains départs",
+    "comingSoon": "Dates à venir",
+    "difficulty": {
+      "Easy": "Facile",
+      "Moderate": "Modéré",
+      "Challenging": "Exigeant"
+    },
+    "all": "Tous les voyages et dates"
+  },
+  "seasons": {
+    "title": "Quand partir",
+    "lede": "Chaque voyage suit sa saison. Ce sont la fermeture des parcs et la mousson qui fixent le calendrier, pas nous.",
+    "caption": "Mois pendant lesquels chaque voyage a lieu",
+    "trip": "Voyage",
+    "monthInitials": [
+      "J",
+      "F",
+      "M",
+      "A",
+      "M",
+      "J",
+      "J",
+      "A",
+      "S",
+      "O",
+      "N",
+      "D"
+    ],
+    "months": [
+      "Janvier",
+      "Février",
+      "Mars",
+      "Avril",
+      "Mai",
+      "Juin",
+      "Juillet",
+      "Août",
+      "Septembre",
+      "Octobre",
+      "Novembre",
+      "Décembre"
+    ],
+    "runs": "{month} : voyage proposé",
+    "noDepartures": "{month} : aucun départ",
+    "cta": "Pourquoi ces mois",
+    "shortTitles": {
+      "western-ghats-endemics": "Endémiques des Ghats occidentaux",
+      "monsoon-rainforest-nights": "Nuits de mousson en forêt tropicale",
+      "central-india-big-cats": "Grands félins d’Inde centrale",
+      "himalaya-birds-mountain-wildlife": "Oiseaux de l’Himalaya"
+    }
+  },
+  "contact": {
+    "title": "Dites-nous ce que vous espérez voir.",
+    "lede": "Un naturaliste vous répond personnellement, avec des dates, une proposition d’itinéraire et un avis honnête sur ce que vous avez des chances de trouver.",
+    "plan": "Préparer un voyage",
+    "whatsappMessage": "Bonjour Wildora ! Nous aimerions de l’aide pour préparer un voyage nature.",
+    "whatsapp": "Écrire sur WhatsApp"
+  },
+  "reviews": {
+    "title": "Ce que disent nos voyageurs",
+    "lede": "À propos des stages de terrain universitaires que notre équipe a encadrés dans le sud de l’Inde avant Wildora.",
+    "preview": "Aperçu de développement : ce sont des exemples de mise en page, pas de vrais avis. Le site en ligne masque cette section tant que de vrais avis de voyageurs n’ont pas été ajoutés à lib/data.ts.",
+    "rated": "Note : {rating} sur 5"
+  }
+}

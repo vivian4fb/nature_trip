@@ -1,0 +1,123 @@
+{
+  "siteName": "Wildora Expeditions",
+  "skipToContent": "Zum Inhalt springen",
+  "meta": {
+    "siteName": "Wildora Expeditions",
+    "title": "Westghats: Vogel- und Wildtierreisen | Wildora Expeditions",
+    "description": "Vogel- und Wildtierreisen in kleinen Gruppen in Indiens Westghats, geführt von promovierten Naturkundigen: endemische Vögel, Nilgiri-Tahre, Bartaffen.",
+    "ogImageAlt": "Ein junger Königstiger, dazu die Worte „Discover Wild India“"
+  },
+  "jsonLd": {
+    "areaServed": "Indien: die Westghats, Zentralindien und der Himalaya",
+    "description": "Naturkundlich geführte Natur- und Wildtierreisen in kleinen Gruppen in Indien, mit Schwerpunkt auf den Westghats in Südindien.",
+    "home": "Startseite"
+  },
+  "nav": {
+    "label": "Hauptmenü",
+    "homeLabel": "Wildora Expeditions — Startseite",
+    "planTrip": "Reise planen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "trips": "Reisen",
+    "tripsAll": "Reisen & Termine",
+    "whenToVisit": "Beste Reisezeit",
+    "customGroups": "Reisen für Gruppen",
+    "species": "Arten",
+    "about": "Über uns",
+    "aboutIndia": "Indiens Wildnis",
+    "naturalists": "Unsere Naturkundigen",
+    "travelInfo": "Reiseinfos",
+    "practical": "Praktische Infos",
+    "faq": "FAQ"
+  },
+  "footer": {
+    "tagline": "Naturreisen in kleinen Gruppen in den Westghats und darüber hinaus, geführt von promovierten Naturkundigen. Langsam gehen, genau hinsehen, wenig Spuren hinterlassen.",
+    "explore": "Entdecken",
+    "beforeYouTravel": "Vor der Reise",
+    "talkToUs": "Kontakt",
+    "replyHours": "Nachrichten beantwortet unser Team in Indien (IST, UTC+5:30).",
+    "sendEnquiry": "Anfrage senden",
+    "copyright": "© {year} Wildora Expeditions. Verantwortungsvolle, naturschonende Wildtierreisen.",
+    "noGuarantee": "Wildtiersichtungen sind nie garantiert: Die Natur hat ihren eigenen Zeitplan.",
+    "legalLabel": "Rechtliches",
+    "links": {
+      "trips": "Reisen & Termine",
+      "naturalists": "Unsere Naturkundigen",
+      "species": "Artengalerie",
+      "whenToVisit": "Beste Reisezeit",
+      "about": "Indiens Wildnis",
+      "practical": "Praktische Infos",
+      "faq": "FAQ",
+      "customGroups": "Reisen für Gruppen",
+      "contact": "Kontakt & Anfragen"
+    },
+    "legal": {
+      "notice": "Impressum",
+      "terms": "Reisebedingungen",
+      "packageTravel": "Informationen zur Pauschalreise",
+      "privacy": "Datenschutz",
+      "cookies": "Cookies",
+      "accessibility": "Barrierefreiheit",
+      "credits": "Bild- & Kartennachweise"
+    }
+  },
+  "whatsapp": {
+    "default": "Hallo Wildora, ich möchte gern mehr über Ihre geführten Naturreisen erfahren.",
+    "footer": "Hallo Wildora! Ich möchte eine Naturreise planen.",
+    "floatingText": "Per WhatsApp"
+  },
+  "language": {
+    "label": "Sprache",
+    "button": "Sprache: {language}",
+    "switchTo": "Sprache wechseln: {language}",
+    "soon": "demnächst"
+  },
+  "gallery": {
+    "enlarge": "Foto vergrößern: {name}",
+    "enlargeHint": "Foto vergrößern",
+    "previous": "Vorherige Art",
+    "next": "Nächste Art",
+    "carousel": "Karussell"
+  },
+  "lightbox": {
+    "hideCaptions": "Bildtexte ausblenden",
+    "showCaptions": "Bildtexte einblenden",
+    "close": "Schließen",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "dialog": "Großansicht",
+    "carousel": "Karussell",
+    "gallery": "Fotogalerie",
+    "slide": "Bild",
+    "slideOf": "{index} von {total}",
+    "caption": "Bildtext"
+  },
+  "facts": {
+    "size": "Größe",
+    "status": "Status",
+    "range": "Verbreitung",
+    "endemicTo": "Endemisch",
+    "habitat": "Lebensraum",
+    "whereWeLook": "Wo wir suchen",
+    "credit": "Foto: {credit}"
+  },
+  "wildlifeDisclaimer": "Wildtiersichtungen hängen von der Jahreszeit, vom Wetter und von den örtlichen Bedingungen am Tag Ihres Besuchs ab. Wir planen Routen und Zeiten so, dass Ihre Chancen möglichst gut stehen, können aber keine bestimmte Sichtung garantieren.",
+  "legal": {
+    "draftNotice": "Entwurf: Diese Seite wurde noch nicht anwaltlich geprüft. Bei den mit <tbc>[Noch zu bestätigen]</tbc> gekennzeichneten Punkten stehen Angaben von {siteName} noch aus.",
+    "tbc": "[Noch zu bestätigen: {hint}]",
+    "lastUpdated": "Zuletzt aktualisiert: {date}",
+    "contents": "Auf dieser Seite",
+    "englishOnly": "Dieses Dokument liegt noch nicht auf Deutsch vor. Unten finden Sie die englische Fassung.",
+    "seeAlso": "Siehe auch"
+  },
+  "schedule": {
+    "departureRule": "Reisebeginn am {which} {weekday} im {months}",
+    "nth": {
+      "1": "ersten",
+      "2": "zweiten",
+      "3": "dritten",
+      "4": "vierten",
+      "-1": "letzten"
+    }
+  }
+}

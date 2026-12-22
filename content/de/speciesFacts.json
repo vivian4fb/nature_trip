@@ -1,0 +1,718 @@
+{
+ "common-indian-toad": {
+  "name": "Schwarznarbenkröte",
+  "about": "Eine Kröte der Gärten, Felder und Städte, die sich im Monsun fortpflanzt; dann füllen ihre schwarzen Kaulquappen die Tümpel. Wenn die Regenzeit endet, erscheinen Jungkröten in großer Zahl.",
+  "status": "Nicht gefährdet (IUCN, 2023)",
+  "range": "Süd- und Südostasien"
+ },
+ "green-frog": {
+  "name": "Grüner Frosch",
+  "about": "Ein weitgehend wasserlebender Frosch der Teiche, Stauweiher und Reisfelder, der selten weit vom Wasser entfernt zu finden ist.",
+  "range": "Südasien"
+ },
+ "painted-frog": {
+  "name": "Bunter Engmaulfrosch",
+  "about": "Ein rundlicher, grabender Frosch, der sich tagsüber im Boden oder in der Laubstreu versteckt und Ameisen und Termiten frisst. Solche Frösche pflanzen sich zu Beginn der Regenzeit fort, wenn die Männchen aus Tümpeln rufen.",
+  "range": "Südasien"
+ },
+ "bar-headed-goose": {
+  "name": "Streifengans",
+  "about": "Brütet an Bergseen in Zentralasien und überquert den Himalaya, um in Indien zu überwintern, wo sie oft auf Feldern weidet. Ihr Blut transportiert Sauerstoff ungewöhnlich gut, was ihr das Fliegen in großer Höhe erleichtert.",
+  "size": "71–76 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Brütet in Zentralasien; überwintert in Südasien, südwärts bis zur indischen Halbinsel"
+ },
+ "blue-bearded-bee-eater": {
+  "name": "Blaubartspint",
+  "about": "Ein großer Bienenfresser, der eher auf Waldlichtungen im Bergland lebt als in offener Landschaft. Seine langen blauen Kehlfedern kann er zu dem Bart aufstellen, dem er seinen Namen verdankt.",
+  "size": "31–35 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Indischer Subkontinent und Teile Südostasiens"
+ },
+ "blue-tailed-bee-eater": {
+  "name": "Blauschwanzspint",
+  "about": "Meist in Wassernähe zu sehen, wo er Bienen, Wespen und Libellen im Flug fängt und vor dem Verschlucken auf einer Sitzwarte totschlägt. Er brütet in Kolonien und gräbt Röhren in sandige Flussufer.",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Süd- und Südostasien"
+ },
+ "collared-dove": {
+  "name": "Türkentaube",
+  "about": "Dieselbe Taube, die sich im 20. Jahrhundert über Europa ausbreitete und 1952 Großbritannien erreichte. Ihr lateinischer Artname decaocto, griechisch für „achtzehn“, ahmt ihr dreisilbiges Gurren nach.",
+  "size": "Etwa 32 cm lang; Flügelspannweite 47–55 cm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Europa, Nordafrika und Asien; in Nordamerika eingeführt"
+ },
+ "dusky-eagle-owl": {
+  "name": "Koromandeluhu",
+  "about": "Eine große graubraune Eule mit Federohren, oft in alten Bäumen in der Nähe von Wasser, Dörfern und Alleen zu finden. Sie brütet in alten Reisignestern anderer großer Vögel.",
+  "size": "48–53 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Pakistan und Indien ostwärts bis Südostasien"
+ },
+ "himalayan-whistling-thrush": {
+  "name": "Purpurpfeifdrossel",
+  "about": "Ein dunkel violettblauer, heller blau gesprenkelter Vogel, der an Bergbächen lebt und dort Schnecken, Krabben und Insekten frisst. Sein lauter Gesang, der an menschliches Pfeifen erinnert, ist in der Morgen- und Abenddämmerung zu hören.",
+  "size": "29–35 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Gebirge Zentral- und Südasiens einschließlich des Himalaya bis China und Südostasien"
+ },
+ "hoopoe": {
+  "name": "Wiedehopf",
+  "about": "Schreitet über offenen Boden und hält immer wieder an, um mit der ganzen Länge seines langen, gebogenen Schnabels im Erdreich zu stochern. Sein weicher Ruf „up-up-up“ ist wahrscheinlich der Ursprung seines Namens.",
+  "size": "25–32 cm lang; Flügelspannweite 44–48 cm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Europa, Asien und Afrika"
+ },
+ "indian-roller": {
+  "name": "Hinduracke",
+  "about": "Sitzt oft auf Leitungen und Bäumen an Straßen in offener Landschaft; das Blau der Flügel wirkt in Ruhe matt, im Flug aber leuchtend. Sie ist der Staatsvogel dreier indischer Bundesstaaten.",
+  "size": "30–34 cm lang; Flügelspannweite 65–74 cm",
+  "status": "Potenziell gefährdet (IUCN)",
+  "range": "Westasien bis zum indischen Subkontinent"
+ },
+ "white-throated-kingfisher": {
+  "name": "Braunliest",
+  "about": "Jagt oft weit vom Wasser entfernt und erbeutet Krabben, Eidechsen, Frösche, Nagetiere und sogar kleine Vögel. In der Brutzeit rufen die Männchen am frühen Morgen laut von Dächern, Leitungen und anderen hohen Warten.",
+  "size": "27–28 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Vom Sinai ostwärts über den indischen Subkontinent bis China und Indonesien"
+ },
+ "legge-s-hawk-eagle": {
+  "name": "Ceylonhaubenadler",
+  "about": "Ein großer Waldadler mit Haube aus Südwestindien und Sri Lanka, der früher als Unterart des Nepalhaubenadlers galt. Er kann Beute bis zum Gewicht eines Blauen Pfaus schlagen.",
+  "size": "67–86 cm lang; Weibchen größer als Männchen",
+  "range": "Südwestindien und Sri Lanka",
+  "endemicTo": "Westghats und Sri Lanka"
+ },
+ "lesser-yellownape-woodpecker": {
+  "name": "Gelbhaubenspecht",
+  "about": "Benannt nach dem leuchtend gelben Schopf im Nacken; Männchen zeigen zudem Rot über dem Auge und einen roten Bartstreif. Er kann seine lange Zunge hervorschnellen lassen, um Insekten zu fangen.",
+  "size": "Etwa 27 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Indischer Subkontinent und Südostasien"
+ },
+ "montagu-s-harrier": {
+  "name": "Wiesenweihe",
+  "about": "Ihr englischer Name Montagu’s Harrier geht auf den britischen Naturforscher George Montagu zurück. Vögel aus dem Osten des Brutgebiets überwintern in Indien und jagen auf festen Routen in niedrigem, leichtem Flug über Grasland und Feldern.",
+  "size": "43–47 cm lang; Flügelspannweite 97–115 cm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Brütet in Europa und Zentralasien; überwintert in Afrika und auf dem indischen Subkontinent"
+ },
+ "mottled-wood-owl": {
+  "name": "Mangokauz",
+  "about": "Eine große Eule ohne Federohren, deren Gesicht fein konzentrisch gebändert ist. Am ruffreudigsten sind die Paare in der Morgen- und Abenddämmerung, wenn Männchen und Weibchen im Duett rufen.",
+  "size": "41–48 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Hauptsächlich Indien, in Hainen, Gärten und lichten Wäldern"
+ },
+ "osprey": {
+  "name": "Fischadler",
+  "about": "Ein Fischspezialist, der rüttelt und dann mit den Füßen voran ins Wasser stößt; die Beute packt er mit einer Wendezehe. Er überwintert in ganz Südasien; ein in Norwegen besenderter Vogel wurde bis ins westliche Indien verfolgt.",
+  "size": "50–66 cm lang; Flügelspannweite 127–180 cm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Fast weltweit; in ganz Südasien Wintergast"
+ },
+ "indian-paradise-flycatcher": {
+  "name": "Hainparadiesschnäpper",
+  "about": "Ausgewachsene Männchen tragen bis zu 30 cm lange Schwanzspieße und kommen in einer rotbraunen und einer weißen Form vor; Weibchen und junge Männchen sind rotbraun und kurzschwänzig.",
+  "size": "19–22 cm lang; bei ausgewachsenen Männchen zuzüglich Schwanzspießen von bis zu 30 cm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Indischer Subkontinent, mit Brutvorkommen nordwärts bis Zentralasien"
+ },
+ "indian-peafowl": {
+  "name": "Blauer Pfau",
+  "about": "Der Nationalvogel Indiens. Die Schleppe des Männchens ist nicht der Schwanz, sondern besteht aus verlängerten Oberschwanzdecken, die jedes Jahr nach dem Monsun gemausert werden und bis etwa Februar nachgewachsen sind.",
+  "size": "Männchen etwa 1,0–1,2 m lang, mit Schleppe 2,0–2,3 m; Weibchen etwa 95 cm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Heimisch auf dem indischen Subkontinent; andernorts eingeführt"
+ },
+ "pied-cuckoo": {
+  "name": "Jakobinerkuckuck",
+  "about": "In Indien gilt seine Ankunft seit Langem als Zeichen des nahenden Monsuns. Er ist ein Brutschmarotzer und legt seine Eier vor allem in die Nester von Drosselhäherlingen, die das Küken aufziehen.",
+  "size": "Etwa 33–34 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Afrika und südliches Asien"
+ },
+ "plain-prinia": {
+  "name": "Schlichtprinie",
+  "about": "Ein kleiner, langschwänziger Singvogel, der versteckt in hohem Gras, Schilf und Gebüsch lebt und sich meist durch seinen eintönigen Gesang „tli-tli-tli“ verrät. Im Winter ist der Schwanz länger als in der Brutzeit.",
+  "size": "13–14 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Pakistan und Indien bis Südchina und Südostasien"
+ },
+ "purple-heron": {
+  "name": "Purpurreiher",
+  "about": "Heimlicher als der Graureiher; er hält sich im Schilf verborgen und wartet reglos auf Fische und Frösche. Dank seiner langen Zehen kann er über schwimmende Pflanzen laufen.",
+  "size": "78–97 cm lang; Flügelspannweite 120–152 cm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Afrika, Europa und Asien"
+ },
+ "red-whiskered-bulbul": {
+  "name": "Rotohrbülbül",
+  "about": "Ein Bülbül mit Haube, rotem Fleck hinter dem Auge und roten Unterschwanzdecken, häufig in Bergwäldern und Gärten. Eingeführte Bestände leben sogar in Australien, auf Mauritius und in Florida.",
+  "size": "Etwa 20 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Tropisches Asien; in mehreren anderen Ländern eingeführt"
+ },
+ "indian-rock-eagle-owl": {
+  "name": "Bengalenuhu",
+  "about": "Ein großer Uhu mit Federohren, der felsige Hügel, Schluchten und Buschland bewohnt und meist paarweise zu sehen ist. Sein tiefer, volltönender zweisilbiger Ruf trägt in der Brutzeit weit durch die Abenddämmerung.",
+  "size": "50–56 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Indischer Subkontinent, südlich des Himalaya"
+ },
+ "sri-lanka-bay-owl": {
+  "name": "Sri-Lanka-Maskeneule",
+  "about": "Eine kleine, streng nachtaktive Eule des feuchten immergrünen Waldes mit herzförmigem Gesichtsschleier. In den Westghats lebt sie so heimlich, dass man sie oft nur bemerkt, wenn ein verletzter Vogel gefunden wird.",
+  "size": "23–27 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Westghats (hauptsächlich südlich von Goa) und Sri Lanka",
+  "endemicTo": "Westghats und Sri Lanka"
+ },
+ "woolly-necked-stork": {
+  "name": "Asiatischer Wollhalsstorch",
+  "about": "Sucht seine Nahrung meist auf Agrarland und in ungeschützten Feuchtgebieten statt in Reservaten. Erhebungen zeigten, dass er in Südasien weit häufiger ist als früher angenommen; daraufhin wurde er von „gefährdet“ auf „potenziell gefährdet“ herabgestuft.",
+  "size": "86–95 cm lang",
+  "status": "Potenziell gefährdet (IUCN)",
+  "range": "Süd- und Südostasien"
+ },
+ "baronet": {
+  "name": "Baronet",
+  "about": "Seine Raupen fressen an Salbäumen und an Tendu (Diospyros melanoxylon), dem Baum, aus dessen Blättern Beedi-Zigaretten gerollt werden. Die grüne Raupe trägt an beiden Seiten lange, gefiederte Dornen.",
+  "range": "Unterer Himalaya bis Südindien; Sri Lanka",
+  "endemicTo": "Indischer Subkontinent"
+ },
+ "common-map": {
+  "name": "Landkartenfalter (Cyrestis)",
+  "about": "Benannt nach den feinen schwarzen Linien auf seinen hellen Flügeln, die an eine Landkarte erinnern. Er trinkt an feuchten Bodenstellen und wurde in Südindien auf Wanderzügen beobachtet.",
+  "size": "Flügelspannweite 58–70 mm",
+  "range": "Bergwälder vom Himalaya bis in den äußersten Süden Indiens, ostwärts bis China und Japan; meidet die trockenen Ebenen"
+ },
+ "crimson-tip": {
+  "name": "Rotspitzen-Weißling",
+  "about": "Ein kleiner weißer Falter mit einem roten Fleck an jeder Vorderflügelspitze, in der Färbung sehr variabel, besonders bei den Weibchen. Seine Raupen fressen an Sträuchern aus der Familie der Kaperngewächse wie Capparis, Cadaba und Maerua.",
+  "size": "Flügelspannweite 45–52 mm",
+  "range": "Afrika, Arabien und Iran bis West- und Südindien und Sri Lanka"
+ },
+ "large-salmon-arab": {
+  "name": "Lachsfarbener Weißling",
+  "about": "Die Männchen sind in Wüstengebieten heller und dort, wo es regelmäßig regnet, dunkler. In Indien wurden seine Raupen an Kaperngewächsen wie Cadaba fruticosa nachgewiesen, anderswo an Capparis.",
+  "range": "Östlicher Mittelmeerraum und Arabien ostwärts bis Indien und Sri Lanka"
+ },
+ "common-leopard-butterfly": {
+  "name": "Leopardenfalter",
+  "about": "Ein sonnenliebender Schmetterling, der sich mit weit ausgebreiteten Flügeln wärmt und oft in Gruppen an feuchten Bodenstellen trinkt. In den regenreichsten Teilen Indiens fehlt er während des Monsuns.",
+  "size": "Flügelspannweite 50–55 mm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Afrika südlich der Sahara sowie Süd- und Südostasien, im Himalaya bis 3.000 m"
+ },
+ "southern-birdwing": {
+  "name": "Südindischer Vogelflügler",
+  "about": "Seine Raupen fressen an Aristolochia-Ranken und speichern deren Giftstoffe, sodass die Falter für Fressfeinde ungenießbar sind. Die Falter gleiten hoch über Lichtungen und kommen zu Blüten wie Ixora und Lantana herab.",
+  "size": "Flügelspannweite 140–190 mm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Westghats und andere Teile Südindiens",
+  "endemicTo": "Indien"
+ },
+ "tawny-coster": {
+  "name": "Acraea-Falter",
+  "about": "Ein langsamer, niedriger Flieger, den Fressfeinde meiden: Er ist ungenießbar, stellt sich bei einem Angriff tot und sondert eine übel riechende gelbe Flüssigkeit ab. Seine Raupen fressen an Passionsblumen und anderen giftigen Pflanzen.",
+  "size": "Flügelspannweite 53–64 mm",
+  "range": "Süd- und Südostasien; hat vor Kurzem Australien erreicht"
+ },
+ "yellow-pansy": {
+  "name": "Gelber Stiefmütterchenfalter",
+  "about": "Männchen tragen auf jedem Hinterflügel einen leuchtend blauen, schwarz eingefassten Fleck. Meist ist er in offenem Buschland und Grasland zu sehen.",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Afrika und tropisches Asien einschließlich Indiens"
+ },
+ "black-faced-langur": {
+  "name": "Hanuman-Langur",
+  "about": "Hanuman-Languren leben in Gruppen und fressen vor allem Blätter, am Boden ebenso wie in den Bäumen. Axishirsche halten sich oft in ihrer Nähe auf, und beide Arten reagieren auf die Warnrufe der jeweils anderen.",
+  "size": "Kopf-Rumpf-Länge 51–79 cm, Schwanz länger als der Körper",
+  "range": "Indischer Subkontinent"
+ },
+ "blackbuck": {
+  "name": "Hirschziegenantilope",
+  "about": "Eine Antilope der offenen Grasebenen, meist in Herden zu sehen. Ausgewachsene Männchen färben sich dunkelbraun bis schwarz und tragen lange, schraubenförmig gedrehte Hörner; Weibchen sind hellbraun und meist hornlos.",
+  "size": "Schulterhöhe 74–84 cm",
+  "status": "Nicht gefährdet (IUCN, 2017)",
+  "range": "Indien und Nepal",
+  "endemicTo": "Indischer Subkontinent"
+ },
+ "chital-herd": {
+  "name": "Axishirsch",
+  "about": "Rudel von Axishirschen sind lose Verbände, deren Zusammensetzung häufig wechselt, und nur die Hirsche tragen Geweihe. Weibchen und Jungtiere bellen anhaltend, wenn sie einen Fressfeind entdecken, und zeigen den Guides damit oft, wohin sie schauen müssen.",
+  "size": "Schulterhöhe: Hirsche 90–100 cm, Hirschkühe 65–75 cm",
+  "status": "Nicht gefährdet (IUCN, 2015)",
+  "range": "Indien, Nepal, Bhutan, Bangladesch und Sri Lanka",
+  "endemicTo": "Indischer Subkontinent"
+ },
+ "asian-elephant": {
+  "name": "Asiatischer Elefant",
+  "about": "Das größte Landtier Asiens. Weibchen und Kälber ziehen in kleinen Gruppen verwandter Kühe umher, die durch lose soziale Netze verbunden sind; ausgewachsene Bullen leben allein oder in zeitweiligen Junggesellengruppen.",
+  "size": "Schulterhöhe: Bullen etwa 2,75 m, Kühe etwa 2,4 m",
+  "status": "Stark gefährdet (IUCN, 2020)",
+  "range": "Süd- und Südostasien"
+ },
+ "asian-elephant-tusker": {
+  "name": "Asiatischer Elefant",
+  "about": "Bei Asiatischen Elefanten tragen nur Bullen große Stoßzähne. Kühe haben keine oder nur kleine, sogenannte „Tushes“, die man nur bei geöffnetem Maul sieht, und auch manche Bullen, Makhnas genannt, haben keine Stoßzähne.",
+  "size": "Bullen wiegen im Durchschnitt etwa 4 Tonnen",
+  "status": "Stark gefährdet (IUCN, 2020)",
+  "range": "Süd- und Südostasien"
+ },
+ "nilgiri-tahr": {
+  "name": "Nilgiri-Tahr",
+  "about": "Eine wild lebende Bergziege der Grashänge und Felswände in den südlichen Westghats. Die Herden fressen morgens und abends und ruhen tagsüber auf Bergkämmen; in Eravikulam lebt der größte Bestand. Ausgewachsene Männchen wie dieses sind dunkler als Weibchen und haben einen hellen Sattelfleck auf dem Rücken, weshalb sie auf Englisch „saddlebacks“ (Sattelrücken) heißen.",
+  "size": "Männchen mit etwa 100 cm Schulterhöhe",
+  "status": "Stark gefährdet (IUCN, 2008)",
+  "range": "Nilgiri- und Anamalai-Berge, südliche Westghats",
+  "endemicTo": "Westghats"
+ },
+ "indian-gaur": {
+  "name": "Gaur",
+  "about": "Das größte Wildrind, dunkelbraun mit weißen oder hellbraunen Unterschenkeln und einem hohen Kamm hinter den Schultern. Wo sie ungestört sind, fressen die Herden tagsüber; angeführt werden sie von einer alten Kuh.",
+  "size": "Mittlere Schulterhöhe 1,68 m (Kühe) bis 1,88 m (Bullen)",
+  "status": "Gefährdet (IUCN, 2016)",
+  "range": "Süd- und Südostasien"
+ },
+ "indian-giant-squirrel": {
+  "name": "Königsriesenhörnchen",
+  "about": "Ein großes, mehrfarbiges Hörnchen der oberen Baumkronen, das nur selten auf den Boden kommt. Es springt bis zu 6 m weit von Baum zu Baum und baut seine Nester hoch oben in großen Bäumen.",
+  "size": "Kopf-Rumpf-Länge 25–50 cm, Schwanz etwa gleich lang oder länger",
+  "status": "Nicht gefährdet (IUCN, 2016)",
+  "range": "Westghats, Ostghats und Zentralindien",
+  "endemicTo": "Indien"
+ },
+ "indian-leopard": {
+  "name": "Indischer Leopard",
+  "about": "Wo Tiger leben, erbeuten Leoparden kleinere Tiere und halten sich an die Randbereiche zwischen bestem Tigerlebensraum und Dorfland. Sie klettern gewandt, und Sichtungen sind oft kurz.",
+  "size": "Männchen etwa 50–77 kg, Weibchen etwa 29–34 kg",
+  "status": "Potenziell gefährdet (IUCN, 2025)",
+  "range": "Indischer Subkontinent"
+ },
+ "lion-tailed-macaque": {
+  "name": "Bartaffe",
+  "about": "Ein schwarzer Makak des Regenwalds mit grauer bis silberner Mähne rund um das Gesicht und einem löwenartigen Schwanz mit Quaste. Die Gruppen sind meist hoch oben in den Kronen des immergrünen Waldes zu sehen und nur tagsüber aktiv.",
+  "size": "Kopf-Rumpf-Länge 42–61 cm; 2–10 kg",
+  "status": "Stark gefährdet (IUCN, 2020)",
+  "range": "Westghats",
+  "endemicTo": "Westghats"
+ },
+ "slender-loris": {
+  "name": "Grauer Schlanklori",
+  "about": "Ein kleiner Primat, der nur nachts aktiv ist und sich langsam und bedächtig auf dünnen Ästen bewegt. In Südindien lebt er oft im Akazien- und Tamarindenbusch in der Nähe von Ackerland.",
+  "size": "Kopf-Rumpf-Länge 18–26 cm",
+  "status": "Potenziell gefährdet (IUCN, 2022)",
+  "range": "Südindien und Sri Lanka",
+  "endemicTo": "Indien und Sri Lanka"
+ },
+ "sloth-bear": {
+  "name": "Lippenbär",
+  "about": "Ein zotteliger schwarzer Bär, der sich vor allem von Termiten und Ameisen ernährt. Ihm fehlen obere Schneidezähne, und mit seinen langen, beweglichen Lippen saugt er Insekten auf; Mütter tragen kleine Junge auf dem Rücken.",
+  "size": "Schulterhöhe 60–92 cm; Männchen 80–145 kg",
+  "status": "Gefährdet (IUCN, 2020)",
+  "range": "Indien, Nepal und Sri Lanka",
+  "endemicTo": "Indischer Subkontinent"
+ },
+ "smooth-coated-otter": {
+  "name": "Indischer Fischotter",
+  "about": "Lebt in Gruppen von bis zu 11 Tieren an Flüssen, Seen und Stauseen und frisst vor allem Fisch. Am Fluss Moyar unterhalb der Nilgiri-Berge bevorzugt er felsige, schnell fließende Abschnitte mit sandigen Ufern.",
+  "size": "Kopf-Rumpf-Länge 59–64 cm; 7–11 kg",
+  "status": "Gefährdet (IUCN, 2021)",
+  "range": "Süd- und Südostasien, mit einem isolierten Bestand im Irak"
+ },
+ "stripe-necked-mongoose": {
+  "name": "Halsstreifenmanguste",
+  "about": "Eine Manguste mit einem dunklen Streifen an der Halsseite. Sie ist tagaktiv und frisst Frösche, Krabben, Nagetiere, Reptilien und Vögel, manchmal auch größere Beute wie Hirschferkel und Hasen.",
+  "size": "Kopf-Rumpf-Länge 46–50 cm",
+  "status": "Nicht gefährdet (IUCN, 2024)",
+  "range": "Westghats und Sri Lanka",
+  "endemicTo": "Westghats und Sri Lanka"
+ },
+ "bengal-tiger-on-the-move": {
+  "name": "Königstiger",
+  "about": "Ausgewachsene Tiger sind Einzelgänger und durchstreifen Reviere, die sie mit Duftmarken markieren. Auf Safari sind das Warnbellen der Axishirsche und die Rufe der Languren oft das erste Zeichen, dass in der Nähe ein Tiger unterwegs ist.",
+  "size": "Schulterhöhe 90–110 cm",
+  "status": "Stark gefährdet (IUCN, 2022)",
+  "range": "Indien, Nepal, Bhutan und Bangladesch"
+ },
+ "tiger-cub-resting": {
+  "name": "Königstiger",
+  "about": "Junge Tiger bleiben bis zu etwa zwei Jahre bei der Mutter und lernen das Jagen, bevor sie sich ein eigenes Revier suchen.",
+  "size": "Ausgewachsene Tiere: 90–110 cm Schulterhöhe",
+  "status": "Stark gefährdet (IUCN, 2022)",
+  "range": "Indien, Nepal, Bhutan und Bangladesch"
+ },
+ "tiger-cub": {
+  "name": "Königstiger",
+  "about": "Mit etwa 11 Monaten kann ein Jungtier zum ersten Mal selbst Beute schlagen, bleibt aber bei der Mutter, bis es 18–24 Monate alt ist. Junge Männchen werden meist früher selbstständig als Weibchen.",
+  "size": "Ausgewachsene Männchen wiegen in Zentralindien im Durchschnitt etwa 190 kg",
+  "status": "Stark gefährdet (IUCN, 2022)",
+  "range": "Indien, Nepal, Bhutan und Bangladesch"
+ },
+ "tigress-with-cubs": {
+  "name": "Königstiger",
+  "about": "Eine Tigerin zieht ihre Jungen allein auf, meist zwei oder drei pro Wurf. Sie bleiben etwa zwei Jahre bei ihr und verlassen dann das Revier der Mutter, um ein eigenes zu gründen.",
+  "size": "Ausgewachsene Weibchen wiegen in Zentralindien im Durchschnitt etwa 132 kg",
+  "status": "Stark gefährdet (IUCN, 2022)",
+  "range": "Indien, Nepal, Bhutan und Bangladesch"
+ },
+ "bengal-tiger": {
+  "name": "Königstiger",
+  "about": "Die Schätzung von 2022 bezifferte Indiens wild lebende Tiger auf 3.167–3.682; kleinere Bestände gibt es in Nepal, Bhutan und Bangladesch. Jedes ausgewachsene Tier hat ein Revier, das es mit Duftmarken markiert.",
+  "size": "Gesamtlänge mit Schwanz: Männchen 2,8–3,1 m, Weibchen 2,6–2,9 m",
+  "status": "Stark gefährdet (IUCN, 2022)",
+  "range": "Indien, Nepal, Bhutan und Bangladesch"
+ },
+ "atlas-moth": {
+  "name": "Atlasspinner",
+  "about": "Die Falter haben keine funktionsfähigen Mundwerkzeuge und leben nur kurz von dem Fett, das sie als Raupen gespeichert haben. Die hakenförmigen Vorderflügelspitzen ähneln Schlangenköpfen, und Flügelbewegungen verstärken diesen Eindruck.",
+  "size": "Flügelspannweite 250–300 mm",
+  "range": "Süd-, Ost- und Südostasien"
+ },
+ "indian-moon-moth": {
+  "name": "Indischer Mondspinner",
+  "about": "Die Falter haben keine funktionsfähigen Mundwerkzeuge und leben nur etwa eine Woche. Die Raupen fressen an vielen Bäumen und Sträuchern, darunter Rhododendron, Kirsche, Walnuss und Amberbaum.",
+  "range": "Indien ostwärts bis Japan, südwärts bis Sri Lanka und Borneo"
+ },
+ "bamboo-forest": {
+  "name": "Bambuswald",
+  "about": "Bambusse sind Riesengräser, die in feuchten und trockenen laubabwerfenden Wäldern in Horsten wachsen. Viele Arten blühen erst nach Jahrzehnten, oft alle gleichzeitig, und sterben danach ab.",
+  "range": "Feuchte und trockene laubabwerfende Wälder in ganz Indien",
+  "feature": "Kalkutta-Bambus (Dendrocalamus strictus), häufig im Trockenwald, wird 6–18 m hoch"
+ },
+ "dry-deciduous-forest": {
+  "name": "Laubabwerfender Trockenwald",
+  "about": "Bäume wie Teak, Anogeissus latifolia und Indischer Weihrauch (Boswellia serrata) werfen im Lauf des trockenen Winters und Frühjahrs ihr Laub ab. Der meiste Regen fällt im Monsun von Juni bis September.",
+  "range": "Dekkan-Hochland und Zentralindien, im Regenschatten der Westghats",
+  "feature": "In Zentralindien Lebensraum von Tiger, Rothund, Lippenbär und Gaur"
+ },
+ "indian-coral-tree": {
+  "name": "Indischer Korallenbaum",
+  "about": "Ein dorniger, laubabwerfender Baum, der im Spätwinter oder zeitigen Frühjahr vor dem Austrieb der neuen Blätter blüht, mit dichten Büscheln karminroter Blüten.",
+  "size": "Höhe bis zu 27 m",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Ostafrika und indischer Subkontinent bis Nordaustralien und Fidschi"
+ },
+ "evergreen-forest": {
+  "name": "Immergrüner Wald",
+  "about": "Hoher Wald mit vielen Stockwerken, dessen Kronendach das ganze Jahr belaubt bleibt. In den Westghats wächst er an den regenreichen Westhängen, die der Südwestmonsun mit voller Kraft trifft.",
+  "range": "Westghats, Nordostindien sowie die Andamanen und Nikobaren",
+  "feature": "Geschlossenes Kronendach ohne laublose Zeit; in den Westghats fallen etwa 1 bis 9 m Regen im Jahr"
+ },
+ "flame-of-the-forest": {
+  "name": "Malabar-Lackbaum",
+  "about": "Blüht im Spätwinter und Frühjahr, wenn der Großteil der Blätter abgefallen ist, allerdings nicht jedes Jahr. Aus den orangeroten Blüten wurde früher Farbe für das Holi-Fest gewonnen.",
+  "size": "Höhe bis zu 15 m",
+  "range": "Süd- und Südostasien"
+ },
+ "glory-lily": {
+  "name": "Ruhmeskrone",
+  "about": "Eine Kletterpflanze, die sich mit Ranken an den Blattspitzen festhält und in der Regenzeit blüht. Sie ist die Staatsblume von Tamil Nadu, und die meisten Pflanzenteile sind hochgiftig.",
+  "size": "Kletternde Triebe bis zu 3–4 m lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Afrika sowie tropisches Süd- und Südostasien"
+ },
+ "grassland-shola-mosaic": {
+  "name": "Grasland-Shola-Mosaik",
+  "about": "Shola-Wald füllt die geschützten Täler, Grasland bedeckt die Hänge. Das Mosaik ist die Heimat des Nilgiri-Tahrs und wird von Akazien und Eukalyptus bedroht, die sich aus Pflanzungen ausbreiten.",
+  "range": "Hochlagen der südlichen Westghats, etwa die Nilgiri-, Anamalai- und Palani-Berge",
+  "endemicTo": "Westghats",
+  "feature": "Pollen aus Mooren der Nilgiri-Berge deuten darauf hin, dass das Mosaik schon vor 35.000 Jahren bestand"
+ },
+ "montane-shola-forest": {
+  "name": "Shola-Bergwald",
+  "about": "Inseln aus niedrigwüchsigem immergrünem Wald in geschützten Hochtälern. Sholas speichern Wasser gut und sind die Quelle vieler Bäche und Flüsse der Westghats.",
+  "range": "Südliche und zentrale Westghats, von den Nilgiri-, Anamalai- und Palani-Bergen bis Kudremukh",
+  "endemicTo": "Westghats",
+  "feature": "Niedrigwüchsiger Bergwald, meist oberhalb von 2.000 m, örtlich bis auf etwa 1.600 m herab"
+ },
+ "nilgiri-rhododendron": {
+  "name": "Nilgiri-Rhododendron",
+  "about": "Wächst verstreut im offenen Grasland der Hochlagen, wo er starkem Wind und Grasbränden standhält. Vermutlich gelangte er in den Kaltzeiten des Eiszeitalters aus dem Himalaya in diese Berge.",
+  "size": "Baum bis zu 10 m",
+  "range": "Nilgiri-, Anamalai- und Palani-Berge",
+  "endemicTo": "Westghats"
+ },
+ "bronze-backed-tree-snake": {
+  "name": "Bronzenatter",
+  "about": "Eine schlanke, tagaktive Baumschlange, die im Geäst Geckos, Echsen, Frösche und kleine Vögel jagt. Sie ist nicht giftig und für Menschen harmlos.",
+  "size": "Bis zu etwa 1,15 m lang",
+  "status": "Nicht gefährdet (IUCN, 2021)",
+  "range": "Indien, Sri Lanka, Nepal, Bangladesch und Pakistan"
+ },
+ "indian-chameleon": {
+  "name": "Indisches Chamäleon",
+  "about": "Klettert langsam und schwankend durch Sträucher und Bäume und fängt Insekten mit seiner langen, klebrigen Zunge. Wie andere Chamäleons hält es sich mit zangenartigen Füßen und einem Greifschwanz fest und bewegt jedes Auge unabhängig vom anderen.",
+  "size": "Körper bis zu etwa 18 cm, dazu ein bis zu etwa 20 cm langer Schwanz",
+  "status": "Nicht gefährdet (IUCN, 2014)",
+  "range": "Indien, Sri Lanka und Pakistan",
+  "endemicTo": "Indischer Subkontinent"
+ },
+ "common-skink": {
+  "name": "Eutropis-Skink",
+  "about": "Ein sonnenliebender, tagaktiver Skink, der sich oft auf Felsen und offenem Boden wärmt oder dort nach Nahrung sucht, bevor er in Deckung huscht. In Indien kommen mehrere ähnliche Eutropis-Arten vor.",
+  "range": "Süd- und Südostasien"
+ },
+ "monitor-lizard": {
+  "name": "Waran",
+  "about": "Eine große, tagaktive Echse, die sich oft an einem Baumstamm oder auf einem Felsen in der Morgensonne wärmt. Warane sehen sehr gut und verschwinden meist, lange bevor Menschen nahe herankommen."
+ },
+ "indian-star-tortoise": {
+  "name": "Indische Sternschildkröte",
+  "about": "Eine Landschildkröte trockener Gebiete und Buschwälder mit hohem, sternförmig gemustertem Panzer, der ihr hilft, sich wieder aufzurichten, wenn sie auf dem Rücken liegt. Weil sie für den Heimtierhandel gewildert wird, steht sie seit 2019 unter dem vollen Schutz des CITES-Anhangs I.",
+  "size": "Bis zu etwa 25 cm lang",
+  "status": "Gefährdet (IUCN, 2020)",
+  "range": "Indien, Sri Lanka und Pakistan",
+  "endemicTo": "Indischer Subkontinent"
+ },
+ "giant-wood-spider": {
+  "name": "Seidenspinne",
+  "about": "Die Weibchen spinnen große, senkrechte Netze aus goldgelber Seide, typischerweise 0,5–1 m im Durchmesser. Die Männchen sind im Vergleich winzig und leicht zu übersehen.",
+  "size": "Körper der Weibchen bis zu 50 mm; Männchen 4–10-mal kleiner",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Süd-, Ost- und Südostasien bis Australien"
+ },
+ "indian-red-scorpion": {
+  "name": "Indischer Roter Skorpion",
+  "about": "Nachtaktiv und oft in und um Dörfer zu finden. Sein Stich ist ein medizinischer Notfall, besonders bei Kindern; durch die Krankenhausbehandlung mit dem Wirkstoff Prazosin ist die Zahl der Todesfälle jedoch stark zurückgegangen.",
+  "size": "Körperlänge 50–90 mm",
+  "range": "Großteil Indiens, Ostpakistan und das Tiefland Nepals; vor Kurzem auch in Sri Lanka nachgewiesen",
+  "endemicTo": "Indischer Subkontinent"
+ },
+ "man-faced-stink-bug": {
+  "name": "Menschengesicht-Baumwanze",
+  "about": "Benannt nach dem gesichtsähnlichen Muster auf ihrem Rücken. Sie sammelt sich in großen Gruppen auf Sträuchern; in den nördlichen Westghats wurden solche Gruppen auf Ixora und anderen Waldpflanzen beobachtet.",
+  "range": "Süd- und Südostasien"
+ },
+ "bronze-frog": {
+  "name": "Bronzefrosch",
+  "about": "Frösche wie dieser wurden früher alle als eine Art geführt, der Bronzefrosch. Eine Studie von 2014 teilte sie in mehrere Arten auf: Der echte Bronzefrosch lebt nur in Sri Lanka, die indischen Tiere gehören zu verwandten Indosylvirana-Arten."
+ },
+ "golden-backed-frog": {
+  "name": "Goldrückenfrosch",
+  "about": "Einer von mehreren einander sehr ähnlichen Goldrückenfröschen aus Südindien und Sri Lanka, meist in Wassernähe zu finden. Mehrere wurden erst 2014 beschrieben, und viele sind im Feld schwer zu bestimmen.",
+  "range": "Süd- und Südostasien"
+ },
+ "broad-tailed-grassbird": {
+  "name": "Rundschwanzsänger",
+  "about": "Ein versteckt lebender Singvogel im hohen Gras der höheren Berge. In der Brutzeit steigen die Männchen mit flatterndem Flug und gefächertem Schwanz auf und singen einen lerchenartigen Triller.",
+  "size": "Etwa 18 cm lang",
+  "status": "Potenziell gefährdet (IUCN)",
+  "range": "Berggrasland der Westghats",
+  "endemicTo": "Westghats"
+ },
+ "flame-throated-bulbul": {
+  "name": "Orangekehlbülbül",
+  "about": "Der Staatsvogel von Goa, mit schwarzem Kopf, weißem Auge und orangeroter Kehle. Kleine Gruppen fressen im immergrünen Wald Beeren und Insekten, manchmal in gemischten Vogeltrupps.",
+  "size": "Etwa 18 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Westghats, vom südlichen Maharashtra und Goa südwärts",
+  "endemicTo": "Westghats"
+ },
+ "great-cormorant": {
+  "name": "Kormoran",
+  "about": "Oft mit ausgebreiteten Flügeln auf einer Warte zu sehen, nachdem er nach Fischen getaucht ist. In der Brutzeit zeigen ausgewachsene Vögel weiße Schenkelflecken und weiße Schmuckfedern an Kopf und Hals.",
+  "size": "70–102 cm lang; Flügelspannweite 121–160 cm",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Große Teile Europas, Asiens und Afrikas, Australasien und die Atlantikküste Nordamerikas"
+ },
+ "great-indian-hornbill": {
+  "name": "Doppelhornvogel",
+  "about": "Das Weibchen mauert sich zum Brüten in einer Baumhöhle ein und wird vom Männchen durch einen schmalen Spalt gefüttert. Die schweren Flügelschläge sind weithin zu hören; ihr Geräusch wird mit dem einer Dampflok verglichen.",
+  "size": "95–130 cm lang; Flügelspannweite etwa 152 cm",
+  "status": "Gefährdet (IUCN)",
+  "range": "Westghats und Vorberge des Himalaya ostwärts über Südostasien bis Sumatra"
+ },
+ "malabar-grey-hornbill": {
+  "name": "Malabartoko",
+  "about": "Ein kleiner Hornvogel ohne Schnabelaufsatz, der meist in Paaren oder kleinen Gruppen Feigen frisst. Seine lauten gackernden und lachenden Rufe verraten ihn im Wald oft als Erstes.",
+  "size": "45–58 cm lang",
+  "status": "Gefährdet (IUCN)",
+  "range": "Westghats, etwa von Nashik südwärts",
+  "endemicTo": "Westghats"
+ },
+ "malabar-parakeet": {
+  "name": "Taubensittich",
+  "about": "Kleine Schwärme fliegen schnell über Waldlichtungen und rufen dabei kreischend, anders als andere Sittiche. Das bläulich graue Gefieder und der lange blaue Schwanz mit gelber Spitze machen ihn unverwechselbar.",
+  "size": "36–38 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Westghats und angrenzende Berge Südwestindiens",
+  "endemicTo": "Westghats"
+ },
+ "malabar-trogon": {
+  "name": "Malabartrogon",
+  "about": "Sitzt reglos unter dem Kronendach, oft mit dem Rücken zum Betrachter, sodass man ihn trotz der karminroten Unterseite des Männchens leicht übersieht. Er ernährt sich ausschließlich von Insekten.",
+  "size": "29–31 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Westghats, Bergland Zentralindiens, Teile der Ostghats und Sri Lanka",
+  "endemicTo": "Indischer Subkontinent"
+ },
+ "malabar-whistling-thrush": {
+  "name": "Malabarpfeifdrossel",
+  "about": "Wegen ihres sehr menschlich klingenden Pfeifgesangs in der Morgendämmerung als „pfeifender Schuljunge“ bekannt. Sie sucht an felsigen Waldbächen nach Nahrung und nistet meist in Höhlungen am Bachufer.",
+  "size": "25–30 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Westghats und Bergland der indischen Halbinsel",
+  "endemicTo": "Indien"
+ },
+ "nilgiri-flycatcher": {
+  "name": "Nilgirischnäpper",
+  "about": "Ein dunkel indigoblauer Fliegenschnäpper des hoch gelegenen Shola-Walds, der aufrecht sitzt und beim Rufen mit dem Schwanz zuckt. Er startet meist von niedrigen Warten zur Insektenjagd; das Weibchen ist matter gefärbt.",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Höhere Lagen der Westghats, meist oberhalb von 1.200 m",
+  "endemicTo": "Westghats"
+ },
+ "nilgiri-pipit": {
+  "name": "Nilgiripieper",
+  "about": "Kommt nur in kurzem Berggrasland mit sumpfigen Stellen vor, meist oberhalb von 1.000 bis 1.500 m in den südlichen Westghats. Für einen Pieper ist er kräftig gefärbt und stark gestrichelt.",
+  "status": "Gefährdet (IUCN)",
+  "range": "Berggrasland der südlichen Westghats",
+  "endemicTo": "Westghats"
+ },
+ "nilgiri-wood-pigeon": {
+  "name": "Nilgiritaube",
+  "about": "Eine große, dunkle Taube der Sholas und immergrünen Wälder, am besten am schwarz-weiß gewürfelten Nackenfleck zu erkennen. Sie frisst vor allem Früchte im Kronendach.",
+  "size": "Etwa 42 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Bergketten der Westghats",
+  "endemicTo": "Westghats"
+ },
+ "white-bellied-treepie": {
+  "name": "Weißbauch-Baumelster",
+  "about": "Ein langschwänziger Rabenvogel des dichten immergrünen Waldes, der oft mit gemischten Vogeltrupps und Flaggendrongos umherzieht. Beim Rufen verbeugt er sich und lässt die Flügel hängen.",
+  "size": "Etwa 45–48 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Westghats, hauptsächlich südlich von Goa",
+  "endemicTo": "Westghats"
+ },
+ "white-bellied-woodpecker": {
+  "name": "Weißbauchspecht",
+  "about": "Einer der größten Spechte Asiens, auf Englisch auch „great black woodpecker“ genannt. Sein Trommeln und seine Rufe sind lauter als die kleinerer Spechte, und er brütet in großen abgestorbenen Bäumen.",
+  "size": "40–48 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Indischer Subkontinent und Südostasien"
+ },
+ "white-cheeked-barbet": {
+  "name": "Grünbartvogel",
+  "about": "Sein eintöniger Ruf „kot-ruu, kot-ruu“ ist in der Brutzeit laut und unablässig zu hören. Er frisst vor allem Feigen und meißelt seine Bruthöhle in abgestorbene Äste.",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Westghats und Teile der Ostghats",
+  "endemicTo": "Indien"
+ },
+ "yellow-throated-bulbul": {
+  "name": "Goldkehlbülbül",
+  "about": "Ein scheuer Bülbül steiler, felsiger, mit Buschwerk bewachsener Hügel, meist östlich der Westghats, oft an plötzlichen gackernden Rufreihen zu erkennen. Granitabbau bedroht Teile seines Lebensraums.",
+  "size": "Etwa 20 cm lang",
+  "status": "Nicht gefährdet (IUCN)",
+  "range": "Felsige Hügel im Süden der indischen Halbinsel",
+  "endemicTo": "Indien"
+ },
+ "asian-elephant-herd": {
+  "name": "Asiatischer Elefant",
+  "about": "Eine Familiengruppe besteht typischerweise aus etwa drei verwandten ausgewachsenen Weibchen und ihren Jungen. Die Kälber kommen nach 18–22 Monaten Tragzeit zur Welt und werden bis zu drei Jahre gesäugt; junge Bullen verlassen die Gruppe in der Jugend.",
+  "size": "Kalb bei der Geburt etwa 100 kg",
+  "status": "Stark gefährdet (IUCN, 2020)",
+  "range": "Süd- und Südostasien"
+ },
+ "indian-wild-dog": {
+  "name": "Rothund",
+  "about": "Rothunde leben in Clans und jagen gemeinsam, meist am frühen Morgen; Axishirsche sind eine häufige Beute. Mehrere Weibchen können ihre Welpen im selben Bau aufziehen.",
+  "size": "Schulterhöhe 42–50 cm; 10–21 kg",
+  "status": "Stark gefährdet (IUCN, 2015)",
+  "range": "Große Teile Indiens südlich des Ganges; außerdem Ost- und Südostasien"
+ },
+ "jungle-cat": {
+  "name": "Rohrkatze",
+  "about": "Eine ungefleckte, sandfarbene bis graue Katze mit kurzen schwarzen Ohrpinseln, die vor allem in Feuchtgebieten und dichter Ufervegetation lebt. Anders als die meisten Kleinkatzen jagt sie oft am Tag.",
+  "size": "Etwa 36 cm Schulterhöhe; 2–16 kg",
+  "status": "Nicht gefährdet (IUCN, 2021)",
+  "range": "Östlicher Mittelmeerraum bis Süd- und Südostasien"
+ },
+ "nilgiri-tahr-female": {
+  "name": "Nilgiri-Tahr",
+  "about": "Weibchen sind kleiner als Männchen und bleiben heller. Beide Geschlechter tragen gebogene Hörner, bei Weibchen bis zu etwa 30 cm lang, und die Jungen kommen meist im Januar oder Februar zur Welt.",
+  "size": "Hörner bei Weibchen bis zu etwa 30 cm",
+  "status": "Stark gefährdet (IUCN, 2008)",
+  "range": "Nilgiri- und Anamalai-Berge, südliche Westghats",
+  "endemicTo": "Westghats"
+ },
+ "rhesus-macaque": {
+  "name": "Rhesusaffe",
+  "about": "Ein geselliger Makak, der in Gruppen von 20 bis 200 Tieren lebt und sich an Tempeln und in Städten ebenso zu Hause fühlt wie im Wald. Den Kern der Gruppen bilden Familien verwandter Weibchen.",
+  "size": "Kopf-Rumpf-Länge 47–53 cm; 5,3–7,7 kg",
+  "status": "Nicht gefährdet (IUCN, 2024)",
+  "range": "Süd-, Zentral- und Südostasien"
+ },
+ "ruddy-mongoose": {
+  "name": "Indische Rotmanguste",
+  "about": "Eine Waldmanguste mit langem Schwanz, dessen dunkle Spitze meist nach oben gebogen und von Weitem sichtbar ist. Sie hält sich an dichten Wald und Waldränder, wagt sich aber manchmal in Reisfelder und Teeplantagen.",
+  "size": "Kopf-Rumpf-Länge 40–45 cm; Schwanz etwa 36 cm",
+  "status": "Nicht gefährdet (IUCN, 2024)",
+  "range": "Indien und Sri Lanka",
+  "endemicTo": "Indien und Sri Lanka"
+ },
+ "anaimalai-spiny-lizard": {
+  "name": "Anaimalai-Stachelagame",
+  "about": "Eine Echse mit Stachelkamm aus den hohen Bergen um Munnar, die in etwa 1.700–2.300 m Höhe im Bergwald sowie in Büschen, Hecken und Gärten lebt.",
+  "status": "Nicht gefährdet (IUCN, 2013)",
+  "range": "Anamalai- und Palani-Berge",
+  "endemicTo": "Westghats"
+ },
+ "forest-calotes": {
+  "name": "Wald-Schönechse",
+  "about": "Eine tagaktive, baumbewohnende Echse der Bergwälder auf der indischen Halbinsel. In der Fortpflanzungszeit färben sich Kopf, Nacken und Kehlsack der Männchen ziegelrot.",
+  "size": "Bis zu 30 cm einschließlich Schwanz, meist etwa 25 cm",
+  "status": "Nicht gefährdet (IUCN, 2013)",
+  "range": "Westghats, Ostghats und Bergland des Dekkan",
+  "endemicTo": "Indien"
+ },
+ "green-calotes": {
+  "name": "Sägerückenagame",
+  "about": "Eine große, leuchtend grüne Baumechse, meist mit weißen, cremefarbenen oder dunkelgrünen Querbändern am Körper. In der Fortpflanzungszeit färben sich Kopf und Kehle der Männchen rot.",
+  "size": "50–65 cm einschließlich des langen Schwanzes",
+  "status": "Nicht gefährdet (IUCN, 2021)",
+  "range": "Westghats, Shevaroy-Berge und Sri Lanka",
+  "endemicTo": "Südindien und Sri Lanka"
+ },
+ "hump-nosed-pit-viper": {
+  "name": "Indische Nasenotter",
+  "about": "Eine kleine Grubenotter mit aufgeworfener Schnauze, die tagsüber verborgen in der Laubstreu liegt und vor allem nachts aktiv ist. Ihr Biss ist medizinisch bedeutsam, deshalb wird sie nur mit Guide und aus der Entfernung beobachtet.",
+  "size": "Meist 30–45 cm lang",
+  "status": "Nicht gefährdet (IUCN, 2021)",
+  "range": "Westghats und Sri Lanka",
+  "endemicTo": "Westghats und Sri Lanka"
+ },
+ "large-scaled-green-lizard": {
+  "name": "Großschuppige Schönechse",
+  "about": "Eine große Baumechse des immergrünen Regenwalds, verbreitet von Agumbe südwärts bis zu den Agasthyamalai-Bergen. Sie ist tagaktiv und frisst Insekten.",
+  "size": "Kopf-Rumpf-Länge bis zu etwa 13,6 cm, dazu ein langer Schwanz",
+  "status": "Nicht gefährdet (IUCN, 2013)",
+  "range": "Westghats, Agumbe bis Agasthyamalai",
+  "endemicTo": "Westghats"
+ },
+ "large-scaled-pit-viper": {
+  "name": "Großschuppige Grubenotter",
+  "about": "Eine träge, baumkletternde Grubenotter der Hochlagen, selten unterhalb von 1.200 m, im Regenwald sowie in Tee-, Kaffee- und Kardamomplantagen. Giftig, deshalb wird sie nur mit Guide und aus der Entfernung beobachtet.",
+  "size": "Bis zu 68 cm lang",
+  "status": "Potenziell gefährdet (IUCN, 2013)",
+  "range": "Südliche Westghats, südlich der Palghat-Lücke",
+  "endemicTo": "Westghats"
+ },
+ "malabar-pit-viper": {
+  "name": "Malabar-Grubenotter",
+  "about": "Eine Grubenotter der Wälder der Westghats, vor allem nachts aktiv, manchmal aber auch tagsüber beim Sonnen auf Felsen oder Ästen an Bächen zu sehen. Giftig, deshalb wird sie nur mit Guide und aus der Entfernung beobachtet.",
+  "status": "Nicht gefährdet (IUCN, 2013)",
+  "range": "Westghats, etwa 600–2.000 m",
+  "endemicTo": "Westghats"
+ },
+ "saw-scaled-viper": {
+  "name": "Gemeine Sandrasselotter",
+  "about": "Eine kleine Viper in Buschland, Fels und sandigem Gelände, meist in der Dämmerung und nachts aktiv. Sie gehört zu den „Großen Vier“, den medizinisch bedeutsamsten Schlangen Indiens, deshalb wird sie stets nur mit Guide und aus der Entfernung beobachtet.",
+  "size": "Meist unter 60 cm, bis zu 80 cm",
+  "status": "Nicht gefährdet (IUCN, 2021)",
+  "range": "Indischer Subkontinent, Naher Osten und Zentralasien"
+ }
+}

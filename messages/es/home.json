@@ -1,0 +1,181 @@
+{
+  "journeyCta": "Siga la ruta de 10 días",
+  "hero": {
+    "label": "Expediciones guiadas por naturalistas",
+    "title": "Descubra <accent>la India salvaje.</accent>",
+    "lede": "Explore las selvas, los pastizales de montaña y la tierra de tigres de los Ghats occidentales en grupos reducidos y con naturalistas locales.",
+    "tripsCta": "Ver los viajes",
+    "routeCta": "Ruta de 10 días",
+    "photos": {
+      "tiger-cub-resting": "Un joven tigre de Bengala tumbado en el suelo del bosque mira directamente a la cámara",
+      "white-throated-kingfisher": "Un alción de Esmirna de alas azul intenso posado en un tocón",
+      "asian-elephant": "Un elefante asiático en una pista forestal bañada por el sol",
+      "indian-leopard": "Un leopardo indio descansa tendido sobre la rama de un árbol"
+    }
+  },
+  "stats": {
+    "label": "Wildora en cifras",
+    "years": {
+      "label": "Años de trabajo de campo",
+      "note": "Investigación sobre aves, mariposas, mamíferos y bosques tropicales, buena parte de ella en los Ghats."
+    },
+    "species": {
+      "label": "Especies registradas",
+      "note": "Aves, mariposas, mamíferos, reptiles y ranas."
+    },
+    "groupSize": {
+      "label": "Máximo por grupo",
+      "note": "Todo el mundo mira por el telescopio y el ritmo se adapta al grupo."
+    }
+  },
+  "species": {
+    "title": "Quién vive en estas montañas",
+    "lede": "Muchas de estas especies viven solo en los Ghats occidentales. Seleccione una fotografía para leer las notas de campo.",
+    "all": "Todas las especies y fotografías de campo",
+    "items": {
+      "nilgiri-tahr": {
+        "name": "Tahr de los Nilgiri",
+        "where": "Eravikulam, Endemismos, día 4"
+      },
+      "malabar-trogon": {
+        "name": "Trogón malabar",
+        "where": "Thattekad, Endemismos, día 1"
+      },
+      "malabar-pit-viper": {
+        "name": "Víbora de foseta de Malabar",
+        "where": "Noches de selva monzónica"
+      },
+      "nilgiri-flycatcher": {
+        "name": "Papamoscas de los Nilgiri",
+        "where": "Eravikulam y Ooty, Endemismos, días 4 y 8"
+      },
+      "indian-giant-squirrel": {
+        "name": "Ardilla gigante india",
+        "where": "Montes Anamalai, Endemismos, día 6"
+      },
+      "large-scaled-pit-viper": {
+        "name": "Víbora de foseta de escamas grandes",
+        "where": "Noches de selva monzónica"
+      },
+      "malabar-parakeet": {
+        "name": "Cotorra de Malabar",
+        "where": "Ruta Endemismos"
+      },
+      "golden-backed-frog": {
+        "name": "Rana de dorso dorado",
+        "where": "Noches de selva monzónica"
+      }
+    }
+  },
+  "speciesIndex": {
+    "filterLabel": "Filtrar especies",
+    "endemic": "Endémica",
+    "groups": {
+      "all": "Todas",
+      "birds": "Aves",
+      "mammals": "Mamíferos",
+      "reptilesFrogs": "Reptiles y ranas"
+    }
+  },
+  "guides": {
+    "title": "Sus guías",
+    "lede": "Décadas de investigación de campo en los Ghats occidentales, compartidas en un sendero del bosque y a su ritmo.",
+    "cta": "Conozca a los naturalistas"
+  },
+  "field": {
+    "title": "Mucho antes de Wildora",
+    "lede": "Desde hace años llevamos grupos a estos bosques. Con el Heber Au Sable Institute of Environmental Studies, del Bishop Heber College, dirigimos cursos de campo para universitarios de Estados Unidos y el Reino Unido; el curso del instituto «Ecology of Indian Tropics» se imparte desde 1995. Estas fotos son de nuestros cursos de 2010 y 2012.",
+    "link": "Cursos de campo para colegios y universidades",
+    "photos": {
+      "roadside-birding": {
+        "alt": "Un grupo de un curso de campo observa aves al borde de la carretera, bajo árboles altos, con un telescopio terrestre en su trípode",
+        "caption": "Observación de aves junto a la carretera al amanecer, enero de 2012"
+      },
+      "forest-notes": {
+        "alt": "Estudiantes en una pista forestal toman notas de campo alrededor de su profesor",
+        "caption": "Notas de campo en una pista forestal, enero de 2010"
+      },
+      "mangrove-boat": {
+        "alt": "Una barca con estudiantes avanza a pértiga entre los manglares",
+        "caption": "En barca por los manglares, enero de 2012"
+      },
+      "lake-birding": {
+        "alt": "Un naturalista escudriña un lago con prismáticos mientras los estudiantes toman notas junto a un telescopio terrestre",
+        "caption": "Observación de aves en un lago, enero de 2012"
+      },
+      "shared-lunch": {
+        "alt": "Estudiantes y naturalistas comparten una comida del sur de la India en una mesa larga",
+        "caption": "Comida en ruta, enero de 2012"
+      }
+    }
+  },
+  "trips": {
+    "title": "Elija su expedición",
+    "lede": "Grupos reducidos en fechas fijas, o las mismas rutas en privado y en las fechas que prefiera.",
+    "days": "{count, plural, one {# día} other {# días}}",
+    "nextDepartures": "Próximas salidas",
+    "comingSoon": "Próximamente",
+    "difficulty": {
+      "Easy": "Fácil",
+      "Moderate": "Moderado",
+      "Challenging": "Exigente"
+    },
+    "all": "Todos los viajes y fechas"
+  },
+  "seasons": {
+    "title": "Cuándo ir",
+    "lede": "Cada viaje sigue su temporada. El calendario lo marcan los cierres de los parques y el monzón, no nosotros.",
+    "caption": "Meses en los que se realiza cada viaje",
+    "trip": "Viaje",
+    "monthInitials": [
+      "E",
+      "F",
+      "M",
+      "A",
+      "M",
+      "J",
+      "J",
+      "A",
+      "S",
+      "O",
+      "N",
+      "D"
+    ],
+    "months": [
+      "Enero",
+      "Febrero",
+      "Marzo",
+      "Abril",
+      "Mayo",
+      "Junio",
+      "Julio",
+      "Agosto",
+      "Septiembre",
+      "Octubre",
+      "Noviembre",
+      "Diciembre"
+    ],
+    "runs": "{month}: hay salidas",
+    "noDepartures": "{month}: sin salidas",
+    "cta": "Por qué estos meses",
+    "shortTitles": {
+      "western-ghats-endemics": "Endemismos de los Ghats",
+      "monsoon-rainforest-nights": "Noches de selva monzónica",
+      "central-india-big-cats": "Grandes felinos de la India central",
+      "himalaya-birds-mountain-wildlife": "Aves del Himalaya"
+    }
+  },
+  "contact": {
+    "title": "Cuéntenos qué le gustaría ver.",
+    "lede": "Un naturalista le responderá personalmente con fechas, una propuesta de ruta y una opinión sincera de lo que es probable encontrar.",
+    "plan": "Planificar un viaje",
+    "whatsappMessage": "Hola, Wildora: nos gustaría que nos ayudaran a planificar un viaje de naturaleza.",
+    "whatsapp": "Escribir por WhatsApp"
+  },
+  "reviews": {
+    "title": "Qué dicen nuestros viajeros",
+    "lede": "De los cursos de campo universitarios que nuestro equipo dirigió en el sur de la India antes de Wildora.",
+    "preview": "Vista previa de desarrollo: son ejemplos de maquetación, no opiniones reales. El sitio publicado oculta esta sección hasta que se añadan opiniones reales de viajeros a lib/data.ts.",
+    "rated": "Valoración: {rating} de 5"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Viajes y fechas de salida",
+    "description": "{count, plural, one {# viaje} other {# viajes}} de naturaleza en grupo reducido con naturalistas en la India, de los Ghats occidentales al Himalaya: itinerarios y mapas."
+  },
+  "pageNav": {
+    "label": "En esta página"
+  },
+  "head": {
+    "title": "Viajes guiados, <accent>expectativas honestas</accent>",
+    "lede": "Viajes de naturaleza en grupos reducidos y guiados por naturalistas en los Ghats occidentales, la India central y el Himalaya. Cada página de viaje incluye un itinerario día a día y un mapa. Las fechas de salida se publicarán próximamente."
+  },
+  "nav": {
+    "title": "Viajes",
+    "where": "Adónde vamos",
+    "trips": "Viajes y fechas",
+    "private": "Viajes privados y excursiones"
+  },
+  "where": {
+    "title": "Por dónde discurren nuestros viajes",
+    "body": "La ruta Endemismos de los Ghats occidentales va desde el bosque de tierras bajas de Thattekad, en Kerala, pasa por la tierra de sholas sobre Munnar y Ooty y llega a la tierra de tigres de Bandipur, en Karnataka. Seleccione una región en el mapa para abrir su viaje."
+  },
+  "list": {
+    "title": "Elija su viaje",
+    "intro": "Grupos reducidos en fechas fijas. Las nuevas fechas se publicarán próximamente."
+  },
+  "card": {
+    "duration": "Duración",
+    "difficulty": "Dificultad",
+    "season": "Temporada",
+    "nextDepartures": "Próximas salidas",
+    "comingSoon": "Próximamente",
+    "cta": "Itinerario, mapa y fechas"
+  },
+  "private": {
+    "title": "Viajes privados y excursiones de un día",
+    "intro": "Cualquiera de estas rutas puede hacerse en privado en las fechas que le convengan.",
+    "bestFor": "Ideal para:",
+    "plan": "Planificar un viaje privado",
+    "whatsappMessage": "Hola, Wildora: me gustaría planificar un viaje privado o una excursión de un día. Nuestras fechas, tamaño del grupo e intereses son: ",
+    "enquiry": "Enviar una consulta",
+    "groups": "¿Organiza un viaje para un colegio, una universidad o un club?",
+    "groupsLink": "Grupos a medida y colegios"
+  }
+}

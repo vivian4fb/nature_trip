@@ -1,0 +1,255 @@
+{
+  "thattekad": {
+    "caption": "La rivière Periyar à Thattekad",
+    "alt": "Eaux calmes de la rivière Periyar à Thattekad, où se reflète la forêt sempervirente de basse altitude, avec un amas de rochers",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    },
+    "name": "Sanctuaire d’oiseaux de Thattekad",
+    "label": "Thattekad",
+    "stay": "Séjour à Thattekad (2 nuits)"
+  },
+  "pampadum-shola": {
+    "caption": "Shola et prairie, parc national de Pampadum Shola",
+    "alt": "Îlots de forêt de shola et fond de vallée herbeux au pied de collines boisées, dans le parc national de Pampadum Shola",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "eravikulam": {
+    "caption": "Prairie de montagne au pied de l’Anamudi, parc national d’Eravikulam",
+    "alt": "Prairie de montagne dans le parc national d’Eravikulam, avec les pentes rocheuses du massif de l’Anamudi et une vallée embrumée au loin",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    },
+    "name": "Parc national d’Eravikulam (Rajamalai)",
+    "label": "Eravikulam",
+    "stay": "Visite à la journée ; nuit à Munnar"
+  },
+  "chinnar": {
+    "caption": "Fourrés en zone d’ombre pluviométrique, sanctuaire de faune de Chinnar",
+    "alt": "Forêt sèche et broussailleuse du sanctuaire de faune de Chinnar montant vers un dôme de granite nu, sous des nuages de mousson",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    },
+    "name": "Sanctuaire de faune de Chinnar",
+    "label": "Chinnar",
+    "stay": "Nuit à Chinnar"
+  },
+  "valparai": {
+    "caption": "Brume matinale sur le plateau de Valparai",
+    "alt": "Brume du petit matin sur les plantations de thé et les collines boisées du plateau de Valparai, vues depuis Sheikalmudi",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    },
+    "name": "Valparai",
+    "label": "Valparai",
+    "stay": "Séjour à Valparai (2 nuits)"
+  },
+  "ooty": {
+    "caption": "La vallée de Ketti, aux portes d’Ooty",
+    "alt": "Terrasses de thé et champs de légumes dans la vallée de Ketti, près d’Ooty, avec les chaînes bleues des Nilgiri dans la brume au loin",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    },
+    "name": "Ooty (Udhagamandalam)",
+    "label": "Ooty",
+    "stay": "Nuit à Ooty"
+  },
+  "bandipur": {
+    "caption": "Forêt sèche décidue, réserve de tigres de Bandipur",
+    "alt": "Forêt claire, sèche et décidue, du parc national de Bandipur, au feuillage vert tendre",
+    "credit": {
+      "changes": "bords recadrés, redimensionnée et convertie en WebP"
+    },
+    "name": "Réserve de tigres de Bandipur",
+    "label": "Bandipur",
+    "stay": "Nuit à Bandipur (jour 9) ; départ le jour 10"
+  },
+  "ci-meadow": {
+    "caption": "Clairière herbeuse à l’aube, réserve de tigres de Kanha, Madhya Pradesh",
+    "alt": "Une clairière herbeuse à l’aube, encadrée d’arbres dénudés, avec des collines boisées au loin",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "ci-waterhole": {
+    "caption": "Lac Sondar, réserve de tigres de Kanha, Madhya Pradesh",
+    "alt": "Eau calme où se reflète un rideau de sals, avec des herbes sèches le long de la rive",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "ci-rocky-edge": {
+    "caption": "Collines de grès, réserve de tigres de Bandhavgarh, Madhya Pradesh",
+    "alt": "Falaises de grès boisées au-dessus d’une clairière sèche à Bandhavgarh",
+    "credit": {
+      "changes": "bords recadrés, redimensionnée et convertie en WebP"
+    }
+  },
+  "ci-village": {
+    "caption": "Un village de la zone tampon de la réserve de tigres de Kanha, Madhya Pradesh",
+    "alt": "Un chemin de terre longe des maisons de village et de grands arbres dans la brume du matin",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "mo-waterfall": {
+    "caption": "Les chutes de Jog en juillet, district de Shivamogga, Karnataka",
+    "alt": "Les chutes de Jog à plein débit sous la mousson, encadrées de forêt verte et humide",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "mo-spice": {
+    "caption": "Cardamome sous des arbres d’ombrage dans les monts des Cardamomes, Kerala",
+    "alt": "Plants de cardamome poussant à l’ombre de grands arbres forestiers",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "mo-stream": {
+    "caption": "Un ruisseau de forêt tropicale près de Kalpetta, Wayanad, Kerala",
+    "alt": "Eau dévalant des rochers à travers une forêt sempervirente détrempée",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "hi-views": {
+    "caption": "Le Trisul et la Nanda Devi depuis Kausani, Uttarakhand",
+    "alt": "Les sommets enneigés du Trisul et de la Nanda Devi au-dessus des crêtes boisées des contreforts, vus depuis Kausani",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "hi-ridge": {
+    "caption": "Crank’s Ridge, Kasar Devi, près d’Almora, Uttarakhand",
+    "alt": "Un sentier le long d’une crête couverte de pins, près d’Almora",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "hi-forest": {
+    "caption": "Rhododendrons en fleurs sur le sentier de Sandakphu, collines de Darjeeling",
+    "alt": "Deux grands rhododendrons couverts de fleurs rouges, en lisière d’une forêt himalayenne",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "hi-village": {
+    "caption": "Champs en terrasses dans un village du sanctuaire de faune de Binsar, Uttarakhand",
+    "alt": "Un sentier à travers des champs de blé en terrasses mène à une maison kumaonie de pierre et d’ardoise, avec des collines dans la brume",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "hi-highforest": {
+    "caption": "Forêt de sapins près de la limite des arbres, parc national de Singalila, collines de Darjeeling",
+    "alt": "Forêt de sapins d’altitude s’effaçant dans la brume au-dessus de fourrés de rhododendrons",
+    "credit": {
+      "changes": "redimensionnée et convertie en WebP"
+    }
+  },
+  "munnar": {
+    "name": "Munnar",
+    "label": "Munnar",
+    "stay": "Lieu de séjour des jours 3–4 (2 nuits)"
+  },
+  "pampadum": {
+    "name": "Parc national de Pampadum Shola et Vattavada",
+    "label": "Pampadum Shola",
+    "stay": "Visite à la journée ; nuit à Munnar"
+  },
+  "topslip": {
+    "name": "Top Slip, réserve de tigres d’Anamalai",
+    "label": "Top Slip",
+    "stay": "En route vers Valparai"
+  },
+  "cok": {
+    "name": "Aéroport international de Cochin (COK)",
+    "label": "Aéroport de Kochi (COK)"
+  },
+  "mysuru": {
+    "name": "Mysuru",
+    "label": "Mysuru"
+  },
+  "blr": {
+    "name": "Aéroport international Kempegowda, Bengaluru (BLR)",
+    "label": "Aéroport de Bengaluru (BLR)"
+  },
+  "city:Coimbatore": {
+    "name": "Coimbatore"
+  },
+  "monsoon-rainforest-nights": {
+    "regionLabel": [
+      "Forêts tropicales des Ghats occ.",
+      "lieu exact fixé à la réservation"
+    ],
+    "label": [
+      "Mousson",
+      "Forêt tropicale"
+    ]
+  },
+  "city:Mumbai": {
+    "name": "Mumbai"
+  },
+  "city:Pune": {
+    "name": "Pune"
+  },
+  "city:Mangaluru": {
+    "name": "Mangaluru"
+  },
+  "city:Bengaluru": {
+    "name": "Bengaluru"
+  },
+  "city:Kochi": {
+    "name": "Kochi"
+  },
+  "central-india-big-cats": {
+    "regionLabel": [
+      "Réserves de tigres du centre",
+      "parcs exacts fixés à la réservation"
+    ],
+    "label": [
+      "Inde centrale",
+      "Grands félins"
+    ]
+  },
+  "city:Nagpur": {
+    "name": "Nagpur"
+  },
+  "city:Bhopal": {
+    "name": "Bhopal"
+  },
+  "city:Jabalpur": {
+    "name": "Jabalpur"
+  },
+  "city:Raipur": {
+    "name": "Raipur"
+  },
+  "himalaya-birds-mountain-wildlife": {
+    "regionLabel": [
+      "Himalaya indien",
+      "trajet et lieu fixés à la réservation"
+    ],
+    "label": [
+      "Himalaya",
+      "Oiseaux"
+    ]
+  },
+  "city:New Delhi": {
+    "name": "New Delhi"
+  },
+  "city:Kolkata": {
+    "name": "Kolkata"
+  },
+  "city:Chennai": {
+    "name": "Chennai"
+  },
+  "western-ghats-endemics": {
+    "label": [
+      "Ghats occidentaux",
+      "Endémiques"
+    ]
+  }
+}

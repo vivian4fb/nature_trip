@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Praktische Infos",
+    "description": "Was Sie selbst organisieren, Reiseversicherung, nötige Angaben zu Gesundheit und Allergien, Schwierigkeitsgrade, Packliste und enthaltene Leistungen."
+  },
+  "head": {
+    "title": "Vor der Reise",
+    "lede": "Was wann zu tun ist, von der Wahl einer Reise in Ihrem Tempo bis zum Packen, und welche Angaben zu Gesundheit und Versicherung wir von allen Gästen brauchen."
+  },
+  "essentials": {
+    "title": "Drei Dinge, die wir von allen Gästen brauchen",
+    "link": "Einzelheiten lesen"
+  },
+  "nav": {
+    "title": "Praktische Infos",
+    "enquire": "Bei der Anfrage",
+    "book": "Bei der Buchung",
+    "leave": "Vor der Abreise",
+    "trip": "Unterwegs",
+    "faq": "Weitere Fragen"
+  },
+  "stages": {
+    "enquire": {
+      "title": "Bei der Anfrage",
+      "intro": "Wählen Sie eine Reise, die zu Ihrem Tempo passt. Bei einer Privatreise können wir das Tempo auf Ihre Gruppe abstimmen."
+    },
+    "book": {
+      "title": "Bei der Buchung",
+      "intro": "Drei Buchungsvoraussetzungen, die für alle Gäste gelten. Viele unserer Routen sind abgelegen, und das nächste Krankenhaus kann Stunden entfernt sein. Deshalb richten wir das Tempo und unsere Notfallplanung nach dem, was Sie uns mitteilen."
+    },
+    "leave": {
+      "title": "Vor der Abreise",
+      "intro": "Darum kümmern Sie sich selbst, und das bringen Sie mit. Auf jeder Reiseseite steht, was zwischen Start- und Endpunkt enthalten ist."
+    },
+    "trip": {
+      "title": "Unterwegs",
+      "intro": "Wir übernachten in Wildlife-Lodges, Gästehäusern und naturnahen Unterkünften, die wir nach Komfort und Nähe zu den Beobachtungsgebieten auswählen. Die Mahlzeiten sind bei jeder Reise enthalten; bitte teilen Sie uns Allergien oder besondere Ernährungsbedürfnisse bei der Buchung mit."
+    }
+  },
+  "health": {
+    "required": "Bei der Buchung erforderlich",
+    "notSure": "Sind Sie unsicher, ob eine Reise mit einer Erkrankung, einer Allergie oder Ihrer Mobilität vereinbar ist? Fragen Sie uns, bevor Sie buchen.",
+    "ask": "Gesundheitsfrage stellen",
+    "whatsappMessage": "Hallo Wildora, ich habe vor der Buchung eine Frage zur Gesundheit: "
+  },
+  "difficulty": {
+    "title": "Ihr Tempo",
+    "none": "Derzeit ist keine Reise mit festem Termin als „{grade}“ eingestuft. Auf Anfrage ist das bei einer Privatroute möglich."
+  },
+  "packing": {
+    "title": "Was Sie einpacken sollten",
+    "intro": "Eine allgemeine Liste für alle unsere Routen. Auf jeder <link>Reiseseite</link> finden Sie zusätzlich eine eigene Liste „Was Sie mitbringen“, passend zu Jahreszeit und Gelände.",
+    "hint": "Haken Sie beim Packen ab, was schon dabei ist. Die Häkchen verschwinden, wenn Sie die Seite verlassen.",
+    "essential": {
+      "title": "Unverzichtbar",
+      "items": [
+        "Feste, eingelaufene Wanderschuhe oder -stiefel mit gutem Profil",
+        "Eine Regenjacke, die wasserdicht ist, nicht nur wasserabweisend",
+        "Lange Hosen und langärmelige Oberteile in gedeckten Farben",
+        "Eine warme Schicht für den frühen Morgen und höhere Lagen",
+        "Hut, Sonnenbrille und Sonnenschutzmittel",
+        "Insektenschutzmittel",
+        "Eine wiederverwendbare Trinkflasche",
+        "Stirn- oder Taschenlampe mit Ersatzbatterien"
+      ]
+    },
+    "extras": {
+      "title": "Nützliche Extras",
+      "items": [
+        "Fernglas (8× oder 10×)",
+        "Kamera mit Tele- oder Makroobjektiv, Ersatzakkus und Speicherkarten",
+        "Feldnotizbuch und Stift",
+        "Ihr eigenes Bestimmungsbuch (wir haben Nachschlagewerke für alle dabei)",
+        "Wasserdichte Beutel für Elektronik",
+        "Ein kleiner Tagesrucksack",
+        "Powerbank und Reiseadapter für indische Steckdosen (Typ C, D und M; 230 V): In abgelegenen Lodges kann der Strom zeitweise ausfallen",
+        "Beutel für nasse Kleidung",
+        "Taschentücher, Handdesinfektionsmittel und Feuchttücher für unterwegs"
+      ]
+    }
+  },
+  "included": {
+    "title": "Was wir organisieren",
+    "seeTrip": "Zur Reise",
+    "notIncluded": "Bei keiner Reise enthalten",
+    "notIncludedBody": "Auslandsreisekrankenversicherung und alles, was unter <link>Vor der Abreise</link> steht."
+  },
+  "faq": {
+    "title": "Weitere Fragen",
+    "intro": "{answers, plural, one {# Antwort} other {# Antworten}} zu {topics, plural, one {# Thema} other {# Themen}} finden Sie auf der <link>FAQ-Seite</link>."
+  }
+}

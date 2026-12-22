@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Beste Reisezeit",
+    "description": "Wann welche Wildora-Reise stattfindet, Monat für Monat, und warum: Jahreszeiten, Schließzeiten der Parks und die besten Monate für Wildtiere."
+  },
+  "monthStrip": {
+    "months": ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"]
+  },
+  "hero": {
+    "title": "Die richtige Reise für Ihren Reisemonat",
+    "lede": "Jede unserer Reisen findet nur in den Monaten statt, die zu ihrer Tierwelt, zum Wetter und zu den Regeln der Parks passen. Hier lesen Sie, wann es jeweils losgeht und warum."
+  },
+  "homeGround": "Unser Heimatrevier",
+  "cta": {
+    "title": "Unsicher, welcher Monat passt?",
+    "lede": "Schicken Sie uns Ihre Reisedaten und sagen Sie uns, welche Tiere Sie gern sehen möchten. Wir sagen Ihnen, welche Reise passt oder ob eine Privatreise besser wäre.",
+    "whatsappMessage": "Hallo Wildora, können Sie mir helfen, den richtigen Monat für eine Reise zu finden?",
+    "askWhatsApp": "Per WhatsApp fragen"
+  },
+  "legend": {
+    "label": "Legende",
+    "on": "Reise findet statt: feste Termine in diesem Monat",
+    "off": "Keine Termine: Nebensaison, Monsun oder Park geschlossen"
+  }
+}

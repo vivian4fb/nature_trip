@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "O dzikich Indiach",
+    "description": "Dlaczego powstała Wildora, dokąd jeździmy w Indiach i co kryją Ghaty Zachodnie: las deszczowy, murawy, lasy shola i gatunki niespotykane nigdzie indziej."
+  },
+  "hero": {
+    "title": "Jeden kraj, wiele dzikich światów",
+    "lede": "W granicach jednego kraju mieszczą się lasy deszczowe, murawy w chmurach, lasy tygrysów i himalajskie doliny. Prowadzimy wyprawy w trzy regiony Indii, a jeden z nich znamy najlepiej: Ghaty Zachodnie na południu kraju.",
+    "caption": "Lasy shola i murawy: wysokogórska mozaika południowych Ghatów Zachodnich.",
+    "imageAlt": "Grupa z kursu terenowego idzie gęsiego przez murawy poniżej zalesionych wzgórz",
+    "photoNote": "Jeden z naszych kursów terenowych, styczeń 2012."
+  },
+  "origin": {
+    "title": "Dlaczego powstała Wildora",
+    "paragraphs": [
+      "Zanim powstała nazwa Wildora, nasi przyrodnicy od dawna pracowali w terenie: badali hieny pręgowane w Rezerwacie Tygrysów Sanjay Dubri, dokumentowali motyle Ghatów Wschodnich, prowadzili inwentaryzacje lasów i mokradeł Ghatów Zachodnich i uczyli nauk o środowisku w Bishop Heber College w Tiruchirappalli. Oprowadzanie gości przyszło później. Najpierw był teren.",
+      "Założyliśmy Wildorę, żeby proponować wyprawy, na które sami chcielibyśmy pojechać: z trasami zaplanowanymi przez przyrodników, którzy je prowadzą, w małych grupach i z czasem na to, by w każdym miejscu patrzeć, a nie tylko odhaczać kolejne punkty."
+    ],
+    "link": "Poznaj przyrodników"
+  },
+  "regions": {
+    "title": "Dokąd jeździmy",
+    "lede": "Do każdego regionu w porze roku, która sprzyja jego przyrodzie.",
+    "items": {
+      "westernGhats": {
+        "name": "Ghaty Zachodnie",
+        "note": "Nasz macierzysty teren na południu Indii, gdzie nasi przyrodnicy prowadzili dużą część swoich badań. Nizinny las deszczowy, wysoko położone murawy i lasy shola oraz rezerwaty tygrysów, a w nich gatunki niespotykane nigdzie indziej."
+      },
+      "centralIndia": {
+        "name": "Indie Środkowe",
+        "note": "Kraina tygrysów: suche lasy, brzegi rzek, łąki i strefy buforowe pełne ptaków."
+      },
+      "himalaya": {
+        "name": "Himalaje",
+        "note": "Bażanty, ptaki wysokogórskie, leśne ssaki i górskie widoki."
+      }
+    }
+  },
+  "habitats": {
+    "title": "Nasz teren, siedlisko po siedlisku",
+    "intro": "Ghaty Zachodnie, wpisane na listę światowego dziedzictwa UNESCO, są starsze od Himalajów. Na trasie wyprawy „{trip}” las z dnia na dzień zmienia się nie do poznania. Oto siedliska w kolejności, w jakiej się je poznaje.",
+    "items": {
+      "lowland": {
+        "title": "Las nizinny",
+        "places": "Rezerwat Ptaków Thattekad i rzeka Periyar, Kerala"
+      },
+      "shola": {
+        "title": "Lasy shola i murawy",
+        "places": "Pampadum Shola i Eravikulam (Rajamalai)"
+      },
+      "rainShadow": {
+        "title": "Las w cieniu opadowym",
+        "places": "Rezerwat Dzikiej Przyrody Chinnar na suchych wschodnich stokach"
+      },
+      "fragments": {
+        "title": "Płaty lasu deszczowego i plantacje herbaty",
+        "places": "Rezerwat Tygrysów Anamalai, Valparai, Nallamudi i Sholayar"
+      },
+      "nilgiris": {
+        "title": "Góry Nilgiri",
+        "places": "Doddabetta, Wenlock Downs i rządowy ogród botaniczny w Ooty"
+      },
+      "tigerCountry": {
+        "title": "Kraina tygrysów",
+        "places": "Rezerwat Tygrysów Bandipur, Karnataka"
+      }
+    },
+    "link": "Zobacz 10-dniową trasę dzień po dniu"
+  },
+  "endemics": {
+    "title": "Nigdzie indziej na świecie",
+    "intro": "Makak lwi, nilgiritar i te ptaki żyją wyłącznie w Ghatach Zachodnich. Całej szóstki szukamy na trasie wyprawy „{trip}”.",
+    "link": "Zobacz galerię z terenu"
+  },
+  "howWeTravel": {
+    "title": "Jak podróżujemy",
+    "body": "Podróże przyrodnicze mają sens tylko wtedy, gdy szanują przepisy parków, lokalne społeczności, zachowanie zwierząt i granice wytrzymałości siedlisk. Naszą rolą jest zaplanować dobrą trasę, uczciwie powiedzieć, czego się spodziewać, i pomóc Państwu zobaczyć las bez traktowania zwierząt jak rekwizytów.",
+    "link": "Co robimy w terenie, a czego nie"
+  }
+}

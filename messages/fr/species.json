@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Espèces et galerie de terrain",
+    "description": "La faune que cherchent nos naturalistes, des endémiques des Ghats occidentaux aux grands félins des réserves de tigres, en photos de terrain."
+  },
+  "hero": {
+    "title": "La faune <accent>que nous cherchons</accent>",
+    "lede": "Oiseaux et mammifères endémiques des Ghats occidentaux, grenouilles et reptiles de la mousson, papillons de jour et de nuit, plantes forestières et grands mammifères des réserves de tigres. Choisissez un groupe pour filtrer {count} {count, plural, one {photo} other {photos}} de terrain."
+  },
+  "credits": "Photos de terrain fournies par l’équipe Wildora. <link>Crédits photos</link>",
+  "filter": {
+    "label": "Filtrer par groupe"
+  },
+  "tabs": {
+    "All": "Toutes",
+    "Birds": "Oiseaux",
+    "Mammals": "Mammifères",
+    "Reptiles": "Reptiles",
+    "Amphibians": "Amphibiens",
+    "Butterflies & Moths": "Papillons",
+    "Invertebrates": "Invertébrés",
+    "Flora": "Flore"
+  },
+  "categories": {
+    "Birds": "Oiseaux",
+    "Mammals": "Mammifères",
+    "Reptiles": "Reptiles",
+    "Amphibians": "Amphibiens",
+    "Butterflies": "Papillons",
+    "Flora": "Flore"
+  },
+  "focus": {
+    "title": "Espèces à la une",
+    "endemic": "Endémique",
+    "threatened": "Menacée",
+    "habitat": "Habitat",
+    "fieldNote": "Note de terrain",
+    "show": "Afficher : {name}",
+    "pause": "Mettre le défilement en pause",
+    "resume": "Reprendre le défilement"
+  },
+  "gallery": {
+    "allTitle": "Photos de terrain",
+    "count": "{count} {count, plural, one {photo} other {photos}}. Choisissez-en une pour l’agrandir."
+  },
+  "why": {
+    "title": "Pourquoi les spécialités locales comptent",
+    "paragraphs": [
+      "Certaines espèces emblématiques sont largement répandues ; d’autres sont liées à une seule région, à un habitat, à une altitude ou à une saison. Dans les Ghats occidentaux, le macaque à queue de lion et le tahr des Nilgiri ne vivent nulle part ailleurs sur Terre.",
+      "Les espèces endémiques et menacées sont particulièrement importantes, car elles dépendent d’habitats bien précis. Quand ces habitats sont dégradés, il n’y a parfois pas de seconde chance ailleurs.",
+      "Pendant nos voyages, nous cherchons les espèces endémiques et les spécialités locales que chaque itinéraire et chaque saison rendent probables, et nous veillons à une observation éthique et à faible impact."
+    ]
+  },
+  "ethics": {
+    "title": "Une observation éthique de la faune",
+    "doTitle": "Ce que nous faisons",
+    "do": [
+      "Garder une distance sûre et respectueuse avec les animaux",
+      "Photographier de façon éthique, sans importuner les animaux pour une image",
+      "Apprendre à identifier à la vue et à l’oreille",
+      "Respecter le comportement des animaux et leurs habitats",
+      "Suivre les règles des parcs sur les véhicules, les itinéraires et les horaires"
+    ],
+    "dontTitle": "Ce que nous ne faisons pas",
+    "dont": [
+      "Diffuser des enregistrements de chants pour attirer les oiseaux",
+      "Déranger des animaux au nid ou en période de reproduction",
+      "Manipuler les animaux, les appâter ou trop s’en approcher",
+      "Prélever des spécimens ou des œufs",
+      "Piétiner la végétation pour une photo"
+    ]
+  },
+  "cta": {
+    "title": "Vous cherchez une espèce en particulier ?",
+    "lede": "Dites-nous quelles espèces vous espérez voir avant tout. Nous vous indiquerons quel voyage et quelle saison offrent les meilleures chances.",
+    "browseTrips": "Parcourir les voyages",
+    "askWhatsApp": "Poser la question sur WhatsApp",
+    "whatsappMessage": "Bonjour Wildora, j’espère voir une espèce en particulier. Quel voyage conviendrait ?"
+  },
+  "index": {
+    "summary": "Les {count} espèces et habitats photographiés : noms, statut et répartition",
+    "intro": "Les notes qui accompagnent chaque photo ci-dessus, réunies dans une seule liste. Le statut suit la Liste rouge de l’UICN lorsqu’il existe."
+  }
+}

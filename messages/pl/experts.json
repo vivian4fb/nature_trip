@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "Nasi przyrodnicy",
+    "description": "Poznaj przyrodników, którzy prowadzą wyprawy Wildory: badaczy i edukatorów zajmujących się ptakami, motylami, ssakami i ekosystemami tropikalnymi."
+  },
+  "hero": {
+    "title": "Prowadzą ludzie, którzy <accent>badają te lasy</accent>",
+    "lede": "Nasi przewodnicy to przyrodnicy, badacze i edukatorzy, którzy przez lata poznawali ptaki, motyle, ssaki i lasy Indii. Tę wiedzę terenową wnoszą do wypraw, które prowadzą, a przy tym dbają, by każdy dzień był spokojny, dobrze zorganizowany i przyjemny."
+  },
+  "card": {
+    "portraitAlt": "Portret: {name}",
+    "specialism": "Specjalizacja",
+    "experience": "Doświadczenie"
+  },
+  "why": {
+    "title": "Co daje przewodnik przyrodnik",
+    "items": [
+      {
+        "title": "Znaleźć i nazwać",
+        "body": "Pomaga wypatrzyć zwierzęta, rozpoznać je po wyglądzie i głosie oraz zrozumieć, jak żyją: od dzioborożców nad głową po żaby przy strumieniu."
+      },
+      {
+        "title": "Zrozumiale dla każdego",
+        "body": "Jasno objaśnia, co widać w terenie, zarówno osobom na pierwszej takiej wyprawie, jak i doświadczonym przyrodnikom, w tempie, które zostawia czas na patrzenie i słuchanie."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Pytania o gatunek lub trasę?",
+    "lede": "Prosimy napisać, co chcieliby Państwo zobaczyć i kiedy mogą Państwo przyjechać. Uczciwie powiemy, na co jest szansa i która wyprawa będzie odpowiednia.",
+    "whatsappMessage": "Dzień dobry, mam pytanie do jednego z przyrodników Wildory.",
+    "askWhatsApp": "Zapytaj na WhatsApp",
+    "trips": "Zobacz wyprawy i terminy"
+  }
+}

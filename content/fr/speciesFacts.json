@@ -1,0 +1,718 @@
+{
+  "common-indian-toad": {
+    "name": "Crapaud commun asiatique",
+    "about": "Un crapaud des jardins, des terres agricoles et des villes, qui se reproduit pendant la mousson, quand ses têtards noirs emplissent les mares. Les jeunes apparaissent en grand nombre à la fin des pluies.",
+    "status": "Préoccupation mineure (UICN, 2023)",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "green-frog": {
+    "name": "Grenouille verte indienne",
+    "about": "Une grenouille surtout aquatique des étangs, des réservoirs et des rizières, que l’on trouve rarement loin de l’eau.",
+    "range": "Asie du Sud"
+  },
+  "painted-frog": {
+    "name": "Grenouille peinte",
+    "about": "Une grenouille fouisseuse et rebondie qui se cache le jour dans le sol ou la litière de feuilles et se nourrit de fourmis et de termites. Les grenouilles de ce type se reproduisent au début des pluies, quand les mâles chantent depuis les mares.",
+    "range": "Asie du Sud"
+  },
+  "bar-headed-goose": {
+    "name": "Oie à tête barrée",
+    "about": "Elle niche au bord des lacs de montagne d’Asie centrale et franchit l’Himalaya pour hiverner en Inde, où elle broute souvent dans les cultures. Son sang transporte l’oxygène avec une efficacité inhabituelle, ce qui l’aide à voler à haute altitude.",
+    "size": "71–76 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Niche en Asie centrale ; hiverne en Asie du Sud, jusqu’à l’Inde péninsulaire au sud"
+  },
+  "blue-bearded-bee-eater": {
+    "name": "Guêpier à barbe bleue",
+    "about": "Un grand guêpier des clairières forestières de colline, plutôt que des milieux ouverts. Ses longues plumes bleues de la gorge peuvent se gonfler en une barbe, d’où son nom.",
+    "size": "31–35 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Sous-continent indien et certaines parties de l’Asie du Sud-Est"
+  },
+  "blue-tailed-bee-eater": {
+    "name": "Guêpier à queue d’azur",
+    "about": "On le voit d’ordinaire près de l’eau, où il capture en vol abeilles, guêpes et libellules, qu’il frappe contre un perchoir avant de les avaler. Il niche en colonies et creuse des galeries dans les berges sableuses.",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "collared-dove": {
+    "name": "Tourterelle turque",
+    "about": "C’est la même tourterelle qui a colonisé l’Europe au XXe siècle, atteignant la Grande-Bretagne en 1952. Son nom latin, decaocto, « dix-huit » en grec, imite son roucoulement à trois notes.",
+    "size": "Environ 32 cm de long ; envergure 47–55 cm",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Europe, Afrique du Nord et Asie ; introduite en Amérique du Nord"
+  },
+  "dusky-eagle-owl": {
+    "name": "Grand-duc de Coromandel",
+    "about": "Un grand hibou brun-gris à aigrettes, souvent présent dans les vieux arbres près de l’eau, des villages et le long des routes. Il niche dans les anciens nids de branchages d’autres grands oiseaux.",
+    "size": "48–53 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Du Pakistan et de l’Inde à l’Asie du Sud-Est, vers l’est"
+  },
+  "himalayan-whistling-thrush": {
+    "name": "Arrenga siffleur",
+    "about": "Un oiseau d’un bleu-violet sombre, pailleté de bleu plus pâle, que l’on trouve le long des torrents de montagne, où il se nourrit d’escargots, de crabes et d’insectes. Son chant sifflé, puissant et presque humain, s’entend à l’aube et au crépuscule.",
+    "size": "29–35 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Montagnes d’Asie centrale et d’Asie du Sud, Himalaya compris, jusqu’à la Chine et à l’Asie du Sud-Est"
+  },
+  "hoopoe": {
+    "name": "Huppe fasciée",
+    "about": "Elle arpente les terrains dégagés et s’arrête pour sonder le sol de toute la longueur de son long bec courbe. Son doux « oup-oup-oup » est probablement à l’origine de son nom.",
+    "size": "25–32 cm de long ; envergure 44–48 cm",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Europe, Asie et Afrique"
+  },
+  "indian-roller": {
+    "name": "Rollier indien",
+    "about": "Il se perche souvent sur les fils et les arbres au bord des routes, en milieu ouvert ; le bleu de ses ailes paraît terne au repos, mais éclatant en vol. C’est l’oiseau emblème de trois États indiens.",
+    "size": "30–34 cm de long ; envergure 65–74 cm",
+    "status": "Quasi menacé (UICN)",
+    "range": "De l’Asie de l’Ouest au sous-continent indien"
+  },
+  "white-throated-kingfisher": {
+    "name": "Martin-chasseur de Smyrne",
+    "about": "Il chasse souvent loin de l’eau et capture crabes, lézards, grenouilles, rongeurs et même de petits oiseaux. En période de reproduction, les mâles lancent des cris sonores tôt le matin depuis les toits, les fils et d’autres perchoirs élevés.",
+    "size": "27–28 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Du Sinaï à la Chine et à l’Indonésie, à travers le sous-continent indien"
+  },
+  "legge-s-hawk-eagle": {
+    "name": "Aigle de Legge",
+    "about": "Un grand aigle forestier huppé du sud-ouest de l’Inde et du Sri Lanka, autrefois considéré comme une sous-espèce de l’aigle montagnard. Il peut capturer des proies aussi lourdes qu’un paon bleu.",
+    "size": "67–86 cm de long ; femelles plus grandes que les mâles",
+    "range": "Sud-ouest de l’Inde et Sri Lanka",
+    "endemicTo": "Ghats occidentaux et Sri Lanka"
+  },
+  "lesser-yellownape-woodpecker": {
+    "name": "Pic à huppe jaune",
+    "about": "Il doit son nom à la touffe jaune vif de sa nuque ; les mâles ont aussi du rouge au-dessus de l’œil et une moustache rouge. Il peut projeter sa longue langue pour attraper des insectes.",
+    "size": "Environ 27 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Sous-continent indien et Asie du Sud-Est"
+  },
+  "montagu-s-harrier": {
+    "name": "Busard cendré",
+    "about": "Son nom anglais, Montagu’s harrier, rend hommage au naturaliste britannique George Montagu. Les oiseaux de l’est de son aire de nidification hivernent en Inde, où ils chassent d’un vol bas et léger au-dessus des prairies et des cultures, en suivant des parcours réguliers.",
+    "size": "43–47 cm de long ; envergure 97–115 cm",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Niche en Europe et en Asie centrale ; hiverne en Afrique et dans le sous-continent indien"
+  },
+  "mottled-wood-owl": {
+    "name": "Chouette ocellée",
+    "about": "Une grande chouette sans aigrettes, à la face marquée de fines barres concentriques. Les couples sont surtout bavards à l’aube et au crépuscule, quand mâle et femelle chantent en duo.",
+    "size": "41–48 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Surtout en Inde, dans les bosquets, les jardins et les forêts claires"
+  },
+  "osprey": {
+    "name": "Balbuzard pêcheur",
+    "about": "Spécialiste du poisson, il fait du surplace puis plonge les serres en avant, et agrippe sa proie grâce à un doigt externe réversible. Il hiverne dans toute l’Asie du Sud ; un oiseau équipé d’une balise en Norvège a été suivi jusque dans l’ouest de l’Inde.",
+    "size": "50–66 cm de long ; envergure 127–180 cm",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Presque mondiale ; visiteur d’hiver dans toute l’Asie du Sud"
+  },
+  "indian-paradise-flycatcher": {
+    "name": "Tchitrec de paradis",
+    "about": "Les mâles adultes portent des rubans caudaux qui peuvent atteindre 30 cm et existent en forme rousse et en forme blanche ; les femelles et les jeunes mâles sont roux, à queue courte.",
+    "size": "19–22 cm de long ; jusqu’à 30 cm de rubans caudaux en plus chez les mâles adultes",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Sous-continent indien, avec des populations nicheuses jusqu’en Asie centrale, au nord"
+  },
+  "indian-peafowl": {
+    "name": "Paon bleu",
+    "about": "L’oiseau national de l’Inde. La traîne du mâle n’est pas sa queue, mais les plumes très allongées qui la recouvrent (les sus-caudales) ; elle tombe chaque année après la mousson et repousse vers février.",
+    "size": "Mâles : environ 1,0–1,2 m de long, ou 2,0–2,3 m avec la traîne ; femelles : environ 95 cm",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Originaire du sous-continent indien ; introduit ailleurs"
+  },
+  "pied-cuckoo": {
+    "name": "Coucou jacobin",
+    "about": "En Inde, son arrivée est considérée depuis longtemps comme un signe annonciateur de la mousson. C’est un parasite de couvée : il pond surtout dans les nids de cratéropes, qui élèvent le poussin.",
+    "size": "Environ 33–34 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Afrique et sud de l’Asie"
+  },
+  "plain-prinia": {
+    "name": "Prinia simple",
+    "about": "Une petite fauvette à longue queue qui se faufile dans les hautes herbes, les roseaux et les broussailles, et que trahit d’ordinaire son chant répétitif, « tli-tli-tli ». Sa queue est plus longue en hiver qu’en période de reproduction.",
+    "size": "13–14 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Du Pakistan et de l’Inde au sud de la Chine et à l’Asie du Sud-Est"
+  },
+  "purple-heron": {
+    "name": "Héron pourpré",
+    "about": "Plus discret que le héron cendré, il se cache dans les roselières et guette, immobile, poissons et grenouilles. Ses longs doigts lui permettent de marcher sur la végétation flottante.",
+    "size": "78–97 cm de long ; envergure 120–152 cm",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Afrique, Europe et Asie"
+  },
+  "red-whiskered-bulbul": {
+    "name": "Bulbul orphée",
+    "about": "Un bulbul huppé, avec une tache rouge derrière l’œil et le dessous de la queue rouge, commun dans les forêts de colline et les jardins. Des populations introduites vivent jusqu’en Australie, à l’île Maurice et en Floride.",
+    "size": "Environ 20 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Asie tropicale ; introduit dans plusieurs autres pays"
+  },
+  "indian-rock-eagle-owl": {
+    "name": "Grand-duc indien",
+    "about": "Un grand hibou à aigrettes des collines rocheuses, des ravins et des broussailles, que l’on voit d’ordinaire en couple. Son cri grave et sonore, sur deux notes, porte loin au crépuscule en période de reproduction.",
+    "size": "50–56 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Sous-continent indien, au sud de l’Himalaya"
+  },
+  "sri-lanka-bay-owl": {
+    "name": "Phodile du Sri Lanka",
+    "about": "Un petit rapace strictement nocturne des forêts sempervirentes humides, au disque facial en forme de cœur. Il est si discret dans les Ghats occidentaux que sa présence n’est souvent décelée que lorsqu’on trouve un oiseau blessé.",
+    "size": "23–27 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Ghats occidentaux (surtout au sud de Goa) et Sri Lanka",
+    "endemicTo": "Ghats occidentaux et Sri Lanka"
+  },
+  "woolly-necked-stork": {
+    "name": "Cigogne épiscopale",
+    "about": "Elle se nourrit surtout dans les terres agricoles et les zones humides non protégées, plutôt que dans les réserves. Des recensements montrant qu’elle était bien plus commune en Asie du Sud qu’on ne le pensait lui ont valu de passer de Vulnérable à Quasi menacé.",
+    "size": "86–95 cm de long",
+    "status": "Quasi menacé (UICN)",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "baronet": {
+    "name": "Papillon baronnet",
+    "about": "Ses chenilles se nourrissent de sal et de tendu (Diospyros melanoxylon), l’arbre dont les feuilles servent à rouler les bidis. La chenille, verte, porte de longues épines plumeuses de chaque côté.",
+    "range": "Du bas Himalaya au sud de l’Inde ; Sri Lanka",
+    "endemicTo": "Sous-continent indien"
+  },
+  "common-map": {
+    "name": "Papillon-carte d’Asie",
+    "about": "Il doit son nom aux fines lignes noires de ses ailes pâles, qui évoquent une carte. Il boit sur les sols humides, et des migrations ont été signalées dans le sud de l’Inde.",
+    "size": "Envergure 58–70 mm",
+    "range": "Forêts de colline, de l’Himalaya à l’extrême sud de l’Inde, et vers l’est jusqu’en Chine et au Japon ; évite les plaines sèches"
+  },
+  "crimson-tip": {
+    "name": "Colotis à pointes cramoisies",
+    "about": "Un petit papillon blanc à la pointe des ailes antérieures tachée de rouge, de couleur très variable, surtout chez les femelles. Ses chenilles se nourrissent d’arbustes de la famille du câprier, comme Capparis, Cadaba et Maerua.",
+    "size": "Envergure 45–52 mm",
+    "range": "De l’Afrique, de l’Arabie et de l’Iran à l’ouest et au sud de l’Inde et au Sri Lanka"
+  },
+  "large-salmon-arab": {
+    "name": "Grand colotis saumon",
+    "about": "Les mâles sont plus pâles dans les régions désertiques et plus sombres là où les pluies sont régulières. En Inde, ses chenilles ont été signalées sur des arbustes de la famille du câprier, comme Cadaba fruticosa ; ailleurs, sur Capparis.",
+    "range": "De la Méditerranée orientale et de l’Arabie à l’Inde et au Sri Lanka"
+  },
+  "common-leopard-butterfly": {
+    "name": "Papillon léopard",
+    "about": "Un papillon amateur de soleil, qui se chauffe les ailes grandes ouvertes et boit souvent en groupe sur les sols humides. Il est absent des régions les plus humides de l’Inde pendant la mousson.",
+    "size": "Envergure 50–55 mm",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Afrique subsaharienne, Asie du Sud et du Sud-Est, jusqu’à 3 000 m dans l’Himalaya"
+  },
+  "southern-birdwing": {
+    "name": "Ornithoptère du sud de l’Inde",
+    "about": "Ses chenilles se nourrissent d’aristoloches grimpantes et en stockent les toxines, si bien que les adultes ont mauvais goût pour les prédateurs. Les adultes planent haut au-dessus des clairières et descendent sur des fleurs comme Ixora et Lantana.",
+    "size": "Envergure 140–190 mm",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Ghats occidentaux et autres parties du sud de l’Inde",
+    "endemicTo": "Inde"
+  },
+  "tawny-coster": {
+    "name": "Acrée fauve",
+    "about": "Un papillon au vol lent et bas, que les prédateurs évitent : il a mauvais goût et, lorsqu’il est attaqué, fait le mort et laisse suinter un liquide jaune nauséabond. Ses chenilles se nourrissent de passiflores et d’autres plantes toxiques.",
+    "size": "Envergure 53–64 mm",
+    "range": "Asie du Sud et du Sud-Est ; a récemment atteint l’Australie"
+  },
+  "yellow-pansy": {
+    "name": "Junonie jaune",
+    "about": "Les mâles portent sur chaque aile postérieure une tache d’un bleu brillant, cernée de noir. On le voit d’ordinaire dans les broussailles claires et les prairies.",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Afrique et Asie tropicale, dont l’Inde"
+  },
+  "black-faced-langur": {
+    "name": "Langur gris",
+    "about": "Les langurs gris vivent en troupes et se nourrissent surtout de feuilles, au sol comme dans les arbres. Les cerfs axis restent souvent près d’eux, et les deux espèces réagissent aux cris d’alarme l’une de l’autre.",
+    "size": "Tête et corps 51–79 cm, avec une queue plus longue que le corps",
+    "range": "Sous-continent indien"
+  },
+  "blackbuck": {
+    "name": "Antilope cervicapre",
+    "about": "Une antilope des plaines herbeuses ouvertes, que l’on voit d’ordinaire en hardes. Les mâles adultes deviennent brun foncé à noirs et portent de longues cornes en spirale ; les femelles sont fauves et généralement sans cornes.",
+    "size": "Hauteur au garrot 74–84 cm",
+    "status": "Préoccupation mineure (UICN, 2017)",
+    "range": "Inde et Népal",
+    "endemicTo": "Sous-continent indien"
+  },
+  "chital-herd": {
+    "name": "Cerf axis (chital)",
+    "about": "Les hardes de cerfs axis sont peu structurées et changent souvent de composition ; seuls les mâles portent des bois. Quand ils repèrent un prédateur, les femelles et les jeunes aboient avec insistance, ce qui indique souvent aux guides où regarder.",
+    "size": "Hauteur au garrot : mâles 90–100 cm, femelles 65–75 cm",
+    "status": "Préoccupation mineure (UICN, 2015)",
+    "range": "Inde, Népal, Bhoutan, Bangladesh et Sri Lanka",
+    "endemicTo": "Sous-continent indien"
+  },
+  "asian-elephant": {
+    "name": "Éléphant d’Asie",
+    "about": "Le plus grand animal terrestre d’Asie. Les femelles et les petits se déplacent en petits groupes de femelles apparentées, reliés par des réseaux sociaux lâches, tandis que les mâles adultes vivent seuls ou en groupes de célibataires temporaires.",
+    "size": "Hauteur au garrot : mâles environ 2,75 m, femelles environ 2,4 m",
+    "status": "En danger (UICN, 2020)",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "asian-elephant-tusker": {
+    "name": "Éléphant d’Asie",
+    "about": "Chez l’éléphant d’Asie, seuls les mâles développent de grandes défenses. Les femelles n’en ont pas, ou seulement de petites défenses visibles quand la bouche est ouverte, et certains mâles, appelés makhnas, en sont eux aussi dépourvus.",
+    "size": "Les mâles pèsent en moyenne environ 4 tonnes",
+    "status": "En danger (UICN, 2020)",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "nilgiri-tahr": {
+    "name": "Tahr des Nilgiri",
+    "about": "Une chèvre sauvage des pentes herbeuses et des falaises du sud des Ghats occidentaux. Les troupeaux se nourrissent le matin et le soir et se reposent sur les crêtes en journée ; Eravikulam abrite la plus grande population. Les mâles adultes, comme celui-ci, sont plus sombres que les femelles, avec une tache pâle en forme de selle sur le dos, d’où leur surnom anglais de « saddlebacks » (dos sellés).",
+    "size": "Mâles : environ 100 cm au garrot",
+    "status": "En danger (UICN, 2008)",
+    "range": "Monts Nilgiri et Anamalai, sud des Ghats occidentaux",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "indian-gaur": {
+    "name": "Gaur",
+    "about": "Le plus grand des bovins sauvages, brun foncé avec le bas des pattes blanc ou beige et une haute crête derrière les épaules. Là où ils ne sont pas dérangés, les troupeaux se nourrissent de jour et sont menés par une vieille femelle.",
+    "size": "Hauteur moyenne au garrot : de 1,68 m (femelles) à 1,88 m (mâles)",
+    "status": "Vulnérable (UICN, 2016)",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "indian-giant-squirrel": {
+    "name": "Écureuil géant de l’Inde",
+    "about": "Un grand écureuil multicolore de la canopée supérieure, qui descend rarement au sol. Il bondit d’arbre en arbre jusqu’à 6 m et construit ses nids tout en haut des grands arbres.",
+    "size": "Tête et corps 25–50 cm, queue à peu près aussi longue ou plus longue",
+    "status": "Préoccupation mineure (UICN, 2016)",
+    "range": "Ghats occidentaux, Ghats orientaux et Inde centrale",
+    "endemicTo": "Inde"
+  },
+  "indian-leopard": {
+    "name": "Léopard indien",
+    "about": "Là où vivent des tigres, les léopards chassent de plus petites proies et se tiennent en marge, entre les meilleurs habitats du tigre et les terres des villages. Ils grimpent avec agilité, et les observations sont souvent brèves.",
+    "size": "Mâles : environ 50–77 kg ; femelles : environ 29–34 kg",
+    "status": "Quasi menacé (UICN, 2025)",
+    "range": "Sous-continent indien"
+  },
+  "lion-tailed-macaque": {
+    "name": "Macaque à queue de lion",
+    "about": "Un macaque noir de forêt tropicale humide, à la face encadrée d’une crinière grise ou argentée et à la queue terminée par une touffe, comme celle d’un lion. Les troupes se voient d’ordinaire très haut dans la canopée des forêts sempervirentes et ne sont actives que le jour.",
+    "size": "Tête et corps 42–61 cm ; 2–10 kg",
+    "status": "En danger (UICN, 2020)",
+    "range": "Ghats occidentaux",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "slender-loris": {
+    "name": "Loris grêle",
+    "about": "Un petit primate actif uniquement la nuit, qui se déplace lentement et avec précaution le long de fines branches. Dans le sud de l’Inde, on le trouve souvent dans les fourrés d’acacias et de tamariniers, près des terres agricoles.",
+    "size": "Tête et corps 18–26 cm",
+    "status": "Quasi menacé (UICN, 2022)",
+    "range": "Sud de l’Inde et Sri Lanka",
+    "endemicTo": "Inde et Sri Lanka"
+  },
+  "sloth-bear": {
+    "name": "Ours lippu",
+    "about": "Un ours noir au poil hirsute, qui se nourrit en grande partie de termites et de fourmis. Il n’a pas d’incisives supérieures, mais de longues lèvres mobiles pour aspirer les insectes, et les mères portent leurs jeunes oursons sur le dos.",
+    "size": "Hauteur au garrot 60–92 cm ; mâles 80–145 kg",
+    "status": "Vulnérable (UICN, 2020)",
+    "range": "Inde, Népal et Sri Lanka",
+    "endemicTo": "Sous-continent indien"
+  },
+  "smooth-coated-otter": {
+    "name": "Loutre à pelage lisse",
+    "about": "Elle vit en groupes de 11 individus au plus le long des rivières, des lacs et des retenues d’eau, et se nourrit surtout de poisson. Sur la rivière Moyar, au pied des Nilgiri, elle préfère les tronçons rocheux et rapides aux berges sableuses.",
+    "size": "Tête et corps 59–64 cm ; 7–11 kg",
+    "status": "Vulnérable (UICN, 2021)",
+    "range": "Asie du Sud et du Sud-Est, avec une population isolée en Irak"
+  },
+  "stripe-necked-mongoose": {
+    "name": "Mangouste à cou rayé",
+    "about": "Une mangouste à la rayure sombre sur le côté du cou. Active le jour, elle se nourrit de grenouilles, de crabes, de rongeurs, de reptiles et d’oiseaux, et parfois de proies plus grosses comme des chevrotains et des lièvres.",
+    "size": "Tête et corps 46–50 cm",
+    "status": "Préoccupation mineure (UICN, 2024)",
+    "range": "Ghats occidentaux et Sri Lanka",
+    "endemicTo": "Ghats occidentaux et Sri Lanka"
+  },
+  "bengal-tiger-on-the-move": {
+    "name": "Tigre du Bengale",
+    "about": "Les tigres adultes sont solitaires et patrouillent sur des domaines vitaux qu’ils marquent de leur odeur. En safari, les aboiements d’alarme des cerfs axis et les cris des langurs sont souvent le premier signe qu’un tigre se déplace à proximité.",
+    "size": "Hauteur au garrot 90–110 cm",
+    "status": "En danger (UICN, 2022)",
+    "range": "Inde, Népal, Bhoutan et Bangladesh"
+  },
+  "tiger-cub-resting": {
+    "name": "Tigre du Bengale",
+    "about": "Les jeunes tigres restent avec leur mère jusqu’à deux ans environ, le temps d’apprendre à chasser, avant de partir chercher leur propre territoire.",
+    "size": "Adultes : 90–110 cm au garrot",
+    "status": "En danger (UICN, 2022)",
+    "range": "Inde, Népal, Bhoutan et Bangladesh"
+  },
+  "tiger-cub": {
+    "name": "Tigre du Bengale",
+    "about": "Un jeune tigre peut tuer sa première proie vers 11 mois, mais il reste avec sa mère jusqu’à l’âge de 18 à 24 mois. Les jeunes mâles deviennent en général indépendants plus tôt que les femelles.",
+    "size": "En Inde centrale, les mâles adultes pèsent en moyenne environ 190 kg",
+    "status": "En danger (UICN, 2022)",
+    "range": "Inde, Népal, Bhoutan et Bangladesh"
+  },
+  "tigress-with-cubs": {
+    "name": "Tigre du Bengale",
+    "about": "La tigresse élève seule ses petits, d’ordinaire deux ou trois par portée. Ils restent avec elle environ deux ans, puis quittent son domaine vital pour établir le leur.",
+    "size": "En Inde centrale, les femelles adultes pèsent en moyenne environ 132 kg",
+    "status": "En danger (UICN, 2022)",
+    "range": "Inde, Népal, Bhoutan et Bangladesh"
+  },
+  "bengal-tiger": {
+    "name": "Tigre du Bengale",
+    "about": "L’estimation de 2022 évaluait les tigres sauvages de l’Inde entre 3 167 et 3 682 individus, avec des populations plus petites au Népal, au Bhoutan et au Bangladesh. Chaque adulte occupe un domaine vital qu’il marque de son odeur.",
+    "size": "Longueur totale, queue comprise : mâles 2,8–3,1 m, femelles 2,6–2,9 m",
+    "status": "En danger (UICN, 2022)",
+    "range": "Inde, Népal, Bhoutan et Bangladesh"
+  },
+  "atlas-moth": {
+    "name": "Papillon atlas",
+    "about": "Les adultes n’ont pas de pièces buccales fonctionnelles et ne vivent que peu de temps, sur la graisse accumulée par la chenille. Les pointes recourbées des ailes antérieures évoquent des têtes de serpent, et les mouvements d’ailes renforcent la ressemblance.",
+    "size": "Envergure 250–300 mm",
+    "range": "Asie du Sud, de l’Est et du Sud-Est"
+  },
+  "indian-moon-moth": {
+    "name": "Papillon lune indien",
+    "about": "Les adultes n’ont pas de pièces buccales fonctionnelles et ne vivent qu’une semaine environ. Ses chenilles se nourrissent de nombreux arbres et arbustes, dont le rhododendron, le cerisier, le noyer et le liquidambar.",
+    "range": "De l’Inde au Japon à l’est, au Sri Lanka et à Bornéo au sud"
+  },
+  "bamboo-forest": {
+    "name": "Forêt de bambous",
+    "about": "Les bambous sont des herbes géantes qui poussent en touffes dans les forêts décidues humides et sèches. Beaucoup d’espèces ne fleurissent qu’après des décennies, souvent toutes ensemble, puis dépérissent.",
+    "range": "Forêts décidues humides et sèches de toute l’Inde",
+    "feature": "Le bambou mâle (Dendrocalamus strictus), commun en forêt sèche, atteint 6–18 m de haut"
+  },
+  "dry-deciduous-forest": {
+    "name": "Forêt sèche décidue",
+    "about": "Des arbres comme le teck, l’Anogeissus latifolia et l’arbre à encens indien (Boswellia serrata) perdent leurs feuilles au fil de l’hiver et du printemps, la saison sèche. L’essentiel de la pluie tombe pendant la mousson, de juin à septembre.",
+    "range": "Plateau du Deccan et Inde centrale, dans l’ombre pluviométrique des Ghats occidentaux",
+    "feature": "En Inde centrale, abrite le tigre, le dhole, l’ours lippu et le gaur"
+  },
+  "indian-coral-tree": {
+    "name": "Arbre corail indien",
+    "about": "Un arbre épineux et décidu qui fleurit à la fin de l’hiver ou au début du printemps, avant l’apparition de ses nouvelles feuilles, en grappes denses de fleurs cramoisies.",
+    "size": "Jusqu’à 27 m de haut",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "De l’Afrique de l’Est et du sous-continent indien au nord de l’Australie et aux Fidji"
+  },
+  "evergreen-forest": {
+    "name": "Forêt sempervirente",
+    "about": "Une forêt haute, à plusieurs étages, dont la canopée reste verte toute l’année. Dans les Ghats occidentaux, elle pousse sur les versants ouest gorgés de pluie, qui reçoivent de plein fouet la mousson du sud-ouest.",
+    "range": "Ghats occidentaux, nord-est de l’Inde et îles Andaman-et-Nicobar",
+    "feature": "Canopée fermée, sans saison dénudée ; dans les Ghats occidentaux, il tombe environ 1 à 9 m de pluie par an"
+  },
+  "flame-of-the-forest": {
+    "name": "Flamme de la forêt",
+    "about": "Elle fleurit à la fin de l’hiver et au printemps, une fois la plupart de ses feuilles tombées, mais pas tous les ans. Ses fleurs rouge orangé servaient autrefois à fabriquer les couleurs de la fête de Holi.",
+    "size": "Jusqu’à 15 m de haut",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "glory-lily": {
+    "name": "Lis de Malabar",
+    "about": "Une plante grimpante qui s’accroche par des vrilles au bout de ses feuilles et fleurit à la saison des pluies. C’est la fleur emblème du Tamil Nadu, et la plupart de ses parties sont très toxiques.",
+    "size": "Tiges grimpantes jusqu’à 3–4 m de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Afrique et Asie tropicale du Sud et du Sud-Est"
+  },
+  "grassland-shola-mosaic": {
+    "name": "Mosaïque de prairies et de sholas",
+    "about": "La forêt de shola occupe les vallons abrités et la prairie couvre les pentes. Cette mosaïque, où vit le tahr des Nilgiri, est menacée par les acacias et les eucalyptus qui se propagent depuis les plantations.",
+    "range": "Hautes chaînes du sud des Ghats occidentaux, comme les monts Nilgiri, Anamalai et Palani",
+    "endemicTo": "Ghats occidentaux",
+    "feature": "Les pollens des tourbières des Nilgiri suggèrent que la mosaïque existait déjà il y a 35 000 ans"
+  },
+  "montane-shola-forest": {
+    "name": "Forêt de shola de montagne",
+    "about": "Des îlots de forêt sempervirente rabougrie, dans des vallons d’altitude abrités. Les sholas retiennent bien l’eau, et de nombreux ruisseaux et rivières des Ghats occidentaux y prennent leur source.",
+    "range": "Sud et centre des Ghats occidentaux, des monts Nilgiri, Anamalai et Palani au Kudremukh",
+    "endemicTo": "Ghats occidentaux",
+    "feature": "Forêt de montagne rabougrie, surtout au-dessus de 2 000 m, localement dès 1 600 m environ"
+  },
+  "nilgiri-rhododendron": {
+    "name": "Rhododendron des Nilgiri",
+    "about": "Il pousse de façon dispersée dans les prairies d’altitude ouvertes, où il résiste aux vents violents et aux feux d’herbe. On pense qu’il a gagné ces montagnes depuis l’Himalaya pendant les périodes froides de l’ère glaciaire.",
+    "size": "Arbre jusqu’à 10 m",
+    "range": "Monts Nilgiri, Anamalai et Palani",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "bronze-backed-tree-snake": {
+    "name": "Serpent arboricole à dos bronzé",
+    "about": "Un serpent arboricole élancé, actif le jour, qui chasse geckos, lézards, grenouilles et petits oiseaux dans les branches. Il n’est pas venimeux et est inoffensif pour l’être humain.",
+    "size": "Jusqu’à environ 1,15 m de long",
+    "status": "Préoccupation mineure (UICN, 2021)",
+    "range": "Inde, Sri Lanka, Népal, Bangladesh et Pakistan"
+  },
+  "indian-chameleon": {
+    "name": "Caméléon indien",
+    "about": "Un grimpeur lent, au pas balancé, des arbustes et des arbres, qui attrape les insectes avec une longue langue collante. Comme les autres caméléons, il s’agrippe avec des pattes en forme de pince et une queue préhensile, et bouge chaque œil indépendamment.",
+    "size": "Corps jusqu’à 18 cm environ, plus une queue jusqu’à 20 cm environ",
+    "status": "Préoccupation mineure (UICN, 2014)",
+    "range": "Inde, Sri Lanka et Pakistan",
+    "endemicTo": "Sous-continent indien"
+  },
+  "common-skink": {
+    "name": "Scinque commun",
+    "about": "Un scinque amateur de soleil, actif le jour, que l’on voit souvent se chauffer ou chercher sa nourriture sur les rochers et les sols dégagés, avant de filer à couvert. Plusieurs espèces semblables du genre Eutropis vivent en Inde.",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "monitor-lizard": {
+    "name": "Varan",
+    "about": "Un grand lézard actif le jour, qui se chauffe souvent au soleil du matin sur un tronc ou un rocher. Les varans ont une vue perçante et s’éloignent en général bien avant que l’on s’approche."
+  },
+  "indian-star-tortoise": {
+    "name": "Tortue étoilée d’Inde",
+    "about": "Une tortue des régions sèches et des forêts broussailleuses, à la haute carapace ornée d’étoiles, qui l’aide à se remettre sur ses pattes si elle est retournée. Le braconnage pour le commerce d’animaux de compagnie lui a valu en 2019 la protection complète de l’Annexe I de la CITES.",
+    "size": "Jusqu’à environ 25 cm de long",
+    "status": "Vulnérable (UICN, 2020)",
+    "range": "Inde, Sri Lanka et Pakistan",
+    "endemicTo": "Sous-continent indien"
+  },
+  "giant-wood-spider": {
+    "name": "Néphile géante",
+    "about": "Les femelles tissent de grandes toiles verticales de soie jaune d’or, en général de 0,5 à 1 m de diamètre. Les mâles, minuscules en comparaison, passent facilement inaperçus.",
+    "size": "Corps de la femelle jusqu’à 50 mm ; mâles 4–10 fois plus petits",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "De l’Asie du Sud, de l’Est et du Sud-Est à l’Australie"
+  },
+  "indian-red-scorpion": {
+    "name": "Scorpion rouge indien",
+    "about": "Nocturne, il est souvent présent dans les villages et à leurs abords. Sa piqûre est une urgence médicale, surtout chez l’enfant, mais le traitement hospitalier par la prazosine a fortement réduit le nombre de décès.",
+    "size": "Longueur du corps 50–90 mm",
+    "range": "Presque toute l’Inde, est du Pakistan et basses terres du Népal ; signalé récemment au Sri Lanka",
+    "endemicTo": "Sous-continent indien"
+  },
+  "man-faced-stink-bug": {
+    "name": "Punaise à face humaine",
+    "about": "Elle doit son nom au dessin en forme de visage qu’elle porte sur le dos. Elle se rassemble en grands groupes sur les arbustes ; dans le nord des Ghats occidentaux, de tels groupes ont été signalés sur des Ixora et d’autres plantes forestières.",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "bronze-frog": {
+    "name": "Grenouille bronzée",
+    "about": "Les grenouilles de ce type portaient autrefois toutes le nom de grenouille bronzée. En 2014, une étude les a réparties en plusieurs espèces : la vraie grenouille bronzée ne vit qu’au Sri Lanka, et celles de l’Inde appartiennent à des espèces voisines du genre Indosylvirana."
+  },
+  "golden-backed-frog": {
+    "name": "Grenouille à dos doré",
+    "about": "L’une des grenouilles à dos doré, très semblables entre elles, du sud de l’Inde et du Sri Lanka, que l’on trouve d’ordinaire près de l’eau. Plusieurs n’ont été décrites qu’en 2014, et beaucoup sont difficiles à identifier sur le terrain.",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "broad-tailed-grassbird": {
+    "name": "Graminicole à queue large",
+    "about": "Une fauvette discrète des hautes herbes, sur les reliefs les plus élevés. En période de reproduction, les mâles s’élèvent dans les airs pour lancer un trille d’alouette, d’un vol papillonnant, la queue en éventail.",
+    "size": "Environ 18 cm de long",
+    "status": "Quasi menacé (UICN)",
+    "range": "Prairies de montagne des Ghats occidentaux",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "flame-throated-bulbul": {
+    "name": "Bulbul à gorge rubis",
+    "about": "L’oiseau emblème de Goa, à la tête noire, à l’œil blanc et à la gorge rouge orangé. De petits groupes se nourrissent de baies et d’insectes dans les forêts sempervirentes, parfois dans des rondes de plusieurs espèces.",
+    "size": "Environ 18 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Ghats occidentaux, du sud du Maharashtra et de Goa vers le sud",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "great-cormorant": {
+    "name": "Grand cormoran",
+    "about": "On le voit souvent perché, ailes déployées, après avoir plongé pour pêcher. En période de reproduction, les adultes arborent des taches blanches sur les cuisses et des plumes blanches sur la tête et le cou.",
+    "size": "70–102 cm de long ; envergure 121–160 cm",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Une grande partie de l’Europe, de l’Asie et de l’Afrique, Australasie et côte atlantique de l’Amérique du Nord"
+  },
+  "great-indian-hornbill": {
+    "name": "Calao bicorne",
+    "about": "La femelle s’emmure dans un arbre creux pour nicher, et le mâle la nourrit par une étroite fente. Ses lourds battements d’ailes s’entendent de très loin ; on les compare au bruit d’un train à vapeur.",
+    "size": "95–130 cm de long ; envergure environ 152 cm",
+    "status": "Vulnérable (UICN)",
+    "range": "Des Ghats occidentaux et des contreforts de l’Himalaya à Sumatra, à travers l’Asie du Sud-Est"
+  },
+  "malabar-grey-hornbill": {
+    "name": "Calao gris",
+    "about": "Un petit calao sans casque, d’ordinaire en couple ou en petits groupes, qui se nourrit de figues. Ses cris sonores, caquètements et éclats de rire, sont souvent le premier signe de sa présence en forêt.",
+    "size": "45–58 cm de long",
+    "status": "Vulnérable (UICN)",
+    "range": "Ghats occidentaux, à partir des environs de Nashik vers le sud",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "malabar-parakeet": {
+    "name": "Perruche de Malabar",
+    "about": "De petites bandes traversent les clairières d’un vol rapide, en lançant des cris stridents différents de ceux des autres perruches. Son plumage gris bleuté et sa longue queue bleue à pointe jaune la distinguent.",
+    "size": "36–38 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Ghats occidentaux et collines voisines du sud-ouest de l’Inde",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "malabar-trogon": {
+    "name": "Trogon de Malabar",
+    "about": "Il se tient immobile sous la canopée, souvent de dos, et passe donc facilement inaperçu malgré le dessous cramoisi du mâle. Il se nourrit exclusivement d’insectes.",
+    "size": "29–31 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Ghats occidentaux, collines de l’Inde centrale, certaines parties des Ghats orientaux et Sri Lanka",
+    "endemicTo": "Sous-continent indien"
+  },
+  "malabar-whistling-thrush": {
+    "name": "Arrenga de Malabar",
+    "about": "On le surnomme en anglais « whistling schoolboy », l’écolier siffleur, pour son chant sifflé à l’aube, d’allure très humaine. Il se nourrit le long des ruisseaux forestiers rocheux et niche d’ordinaire dans des cavités de la berge.",
+    "size": "25–30 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Ghats occidentaux et collines de l’Inde péninsulaire",
+    "endemicTo": "Inde"
+  },
+  "nilgiri-flycatcher": {
+    "name": "Gobemouche des Nilgiri",
+    "about": "Un gobemouche bleu indigo sombre des forêts de shola d’altitude, qui se perche droit et agite la queue en criant. Il s’élance pour attraper des insectes, surtout depuis des perchoirs bas ; la femelle est plus terne.",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Hautes collines des Ghats occidentaux, surtout au-dessus de 1 200 m",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "nilgiri-pipit": {
+    "name": "Pipit des Nilgiri",
+    "about": "Cantonné aux prairies de montagne rases avec des zones marécageuses, surtout au-dessus de 1 000 à 1 500 m, dans le sud des Ghats occidentaux. Il est richement coloré et fortement strié pour un pipit.",
+    "status": "Vulnérable (UICN)",
+    "range": "Prairies de montagne du sud des Ghats occidentaux",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "nilgiri-wood-pigeon": {
+    "name": "Pigeon d’Elphinstone",
+    "about": "Un grand pigeon sombre des sholas et des forêts sempervirentes, qui se reconnaît surtout au damier noir et blanc de sa nuque. Il se nourrit principalement de fruits dans la canopée.",
+    "size": "Environ 42 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Chaînes de collines des Ghats occidentaux",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "white-bellied-treepie": {
+    "name": "Témia à ventre blanc",
+    "about": "Un corvidé à longue queue des forêts sempervirentes denses, qui se déplace souvent avec des rondes de plusieurs espèces et des drongos à raquettes. Lorsqu’il crie, il s’incline et laisse pendre ses ailes.",
+    "size": "Environ 45–48 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Ghats occidentaux, surtout au sud de Goa",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "white-bellied-woodpecker": {
+    "name": "Pic à ventre blanc",
+    "about": "L’un des plus grands pics d’Asie, aussi appelé en anglais great black woodpecker (grand pic noir). Son tambourinage et ses cris sont plus puissants que ceux des pics plus petits, et il niche dans de grands arbres morts.",
+    "size": "40–48 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Sous-continent indien et Asie du Sud-Est"
+  },
+  "white-cheeked-barbet": {
+    "name": "Barbu vert",
+    "about": "Son « kot-rou, kot-rou » monotone devient sonore et incessant en période de reproduction. Il se nourrit surtout de figues et creuse son nid dans des branches mortes.",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Ghats occidentaux et certaines parties des Ghats orientaux",
+    "endemicTo": "Inde"
+  },
+  "yellow-throated-bulbul": {
+    "name": "Bulbul à menton jaune",
+    "about": "Un bulbul farouche des collines escarpées, rocheuses et broussailleuses, surtout à l’est des Ghats occidentaux, que trahissent souvent de soudaines salves de cris caquetants. Les carrières de granite menacent une partie de son habitat.",
+    "size": "Environ 20 cm de long",
+    "status": "Préoccupation mineure (UICN)",
+    "range": "Collines rocheuses du sud de l’Inde péninsulaire",
+    "endemicTo": "Inde"
+  },
+  "asian-elephant-herd": {
+    "name": "Éléphant d’Asie",
+    "about": "Un groupe familial réunit en général environ trois femelles adultes apparentées et leurs petits. Les éléphanteaux naissent après une gestation de 18 à 22 mois et tètent jusqu’à trois ans ; les jeunes mâles partent à l’adolescence.",
+    "size": "Éléphanteau : environ 100 kg à la naissance",
+    "status": "En danger (UICN, 2020)",
+    "range": "Asie du Sud et du Sud-Est"
+  },
+  "indian-wild-dog": {
+    "name": "Dhole",
+    "about": "Les dholes vivent en clans et chassent ensemble, surtout au petit matin ; le cerf axis est une proie fréquente. Plusieurs femelles peuvent élever leurs petits dans la même tanière.",
+    "size": "Hauteur au garrot 42–50 cm ; 10–21 kg",
+    "status": "En danger (UICN, 2015)",
+    "range": "Une grande partie de l’Inde au sud du Gange ; aussi en Asie de l’Est et du Sud-Est"
+  },
+  "jungle-cat": {
+    "name": "Chat de jungle",
+    "about": "Un félin sans taches, de couleur sable à gris, avec de courtes touffes noires aux oreilles, présent surtout dans les zones humides et la végétation dense au bord de l’eau. Contrairement à la plupart des petits félins, il chasse souvent le jour.",
+    "size": "Environ 36 cm au garrot ; 2–16 kg",
+    "status": "Préoccupation mineure (UICN, 2021)",
+    "range": "De la Méditerranée orientale à l’Asie du Sud et du Sud-Est"
+  },
+  "nilgiri-tahr-female": {
+    "name": "Tahr des Nilgiri",
+    "about": "Les femelles sont plus petites que les mâles et restent plus claires. Les deux sexes ont des cornes courbes, jusqu’à 30 cm de long environ chez les femelles, et les petits naissent d’ordinaire en janvier ou février.",
+    "size": "Cornes jusqu’à 30 cm environ chez les femelles",
+    "status": "En danger (UICN, 2008)",
+    "range": "Monts Nilgiri et Anamalai, sud des Ghats occidentaux",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "rhesus-macaque": {
+    "name": "Macaque rhésus",
+    "about": "Un macaque sociable qui vit en troupes de 20 à 200 individus, aussi à l’aise autour des temples et des villes qu’en forêt. Les troupes s’organisent autour de familles de femelles apparentées.",
+    "size": "Tête et corps 47–53 cm ; 5,3–7,7 kg",
+    "status": "Préoccupation mineure (UICN, 2024)",
+    "range": "Asie du Sud, centrale et du Sud-Est"
+  },
+  "ruddy-mongoose": {
+    "name": "Mangouste rousse",
+    "about": "Une mangouste forestière dont la longue queue se termine par une pointe sombre, d’ordinaire relevée et visible de loin. Elle reste dans la forêt dense et ses lisières, mais s’aventure parfois dans les rizières et les plantations de thé.",
+    "size": "Tête et corps 40–45 cm ; queue environ 36 cm",
+    "status": "Préoccupation mineure (UICN, 2024)",
+    "range": "Inde et Sri Lanka",
+    "endemicTo": "Inde et Sri Lanka"
+  },
+  "anaimalai-spiny-lizard": {
+    "name": "Lézard épineux d’Anaimalai",
+    "about": "Un lézard à crête épineuse des hautes montagnes autour de Munnar, qui vit à environ 1 700–2 300 m dans la forêt de montagne ainsi que dans les buissons, les haies et les jardins.",
+    "status": "Préoccupation mineure (UICN, 2013)",
+    "range": "Monts Anaimalai et Palni",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "forest-calotes": {
+    "name": "Calote forestier",
+    "about": "Un lézard arboricole des forêts de colline de l’Inde péninsulaire, actif le jour. En période de reproduction, la tête, la nuque et la poche gulaire des mâles deviennent rouge brique.",
+    "size": "Jusqu’à 30 cm queue comprise, en général environ 25 cm",
+    "status": "Préoccupation mineure (UICN, 2013)",
+    "range": "Ghats occidentaux, Ghats orientaux et collines du Deccan",
+    "endemicTo": "Inde"
+  },
+  "green-calotes": {
+    "name": "Calote vert",
+    "about": "Un grand lézard arboricole vert vif, portant en général sur le corps des bandes transversales blanches, crème ou vert foncé. En période de reproduction, la tête et la gorge des mâles deviennent rouges.",
+    "size": "50–65 cm, longue queue comprise",
+    "status": "Préoccupation mineure (UICN, 2021)",
+    "range": "Ghats occidentaux, monts Shevaroy et Sri Lanka",
+    "endemicTo": "Sud de l’Inde et Sri Lanka"
+  },
+  "hump-nosed-pit-viper": {
+    "name": "Vipère à fossettes à nez bossu",
+    "about": "Une petite vipère à fossettes au museau retroussé, cachée le jour dans la litière de feuilles et active surtout la nuit. Sa morsure peut avoir de graves conséquences médicales : on ne l’observe donc qu’avec un guide, à distance.",
+    "size": "En général 30–45 cm de long",
+    "status": "Préoccupation mineure (UICN, 2021)",
+    "range": "Ghats occidentaux et Sri Lanka",
+    "endemicTo": "Ghats occidentaux et Sri Lanka"
+  },
+  "large-scaled-green-lizard": {
+    "name": "Calote à grandes écailles",
+    "about": "Un grand lézard arboricole des forêts tropicales sempervirentes, présent d’Agumbe jusqu’aux monts Agasthyamalai, au sud. Actif le jour, il se nourrit d’insectes.",
+    "size": "Du museau au cloaque : jusqu’à 13,6 cm environ, plus une longue queue",
+    "status": "Préoccupation mineure (UICN, 2013)",
+    "range": "Ghats occidentaux, d’Agumbe à l’Agasthyamalai",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "large-scaled-pit-viper": {
+    "name": "Vipère à fossettes à grandes écailles",
+    "about": "Une vipère à fossettes arboricole et lente des hautes montagnes, rarement présente au-dessous de 1 200 m, en forêt tropicale humide et dans les plantations de thé, de café et de cardamome. Elle est venimeuse : on ne l’observe donc qu’avec un guide, à distance.",
+    "size": "Jusqu’à 68 cm de long",
+    "status": "Quasi menacé (UICN, 2013)",
+    "range": "Sud des Ghats occidentaux, au sud de la trouée de Palghat",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "malabar-pit-viper": {
+    "name": "Vipère à fossettes de Malabar",
+    "about": "Une vipère à fossettes des forêts des Ghats occidentaux, active surtout la nuit, mais que l’on voit parfois de jour se chauffer sur des rochers ou des branches près des ruisseaux. Elle est venimeuse : on ne l’observe donc qu’avec un guide, à distance.",
+    "status": "Préoccupation mineure (UICN, 2013)",
+    "range": "Ghats occidentaux, à environ 600–2 000 m",
+    "endemicTo": "Ghats occidentaux"
+  },
+  "saw-scaled-viper": {
+    "name": "Échide carénée",
+    "about": "Une petite vipère des broussailles, des rochers et des sols sableux, active surtout au crépuscule et la nuit. C’est l’un des « quatre grands » serpents d’importance médicale en Inde : on ne l’observe donc jamais qu’avec un guide, à distance.",
+    "size": "En général moins de 60 cm, jusqu’à 80 cm",
+    "status": "Préoccupation mineure (UICN, 2021)",
+    "range": "Sous-continent indien, Moyen-Orient et Asie centrale"
+  }
+}

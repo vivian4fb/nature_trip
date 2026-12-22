@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
 import { LOCALE_META, LOCALE_STORAGE_KEY, type Locale } from '@/i18n/locales';
 import { routing } from '@/i18n/routing';
+import Flag from './Flag';
 
 /** Remember a visitor's chosen language, so the bare site address (app/page.tsx) opens it next time. */
 export function rememberLocale(l: Locale) {
@@ -33,6 +34,7 @@ export default function LanguageSwitcher() {
           aria-label={l === locale ? undefined : t('switchTo', { language: LOCALE_META[l].name })}
           onClick={() => rememberLocale(l)}
         >
+          <Flag locale={l} />
           {LOCALE_META[l].name}
         </Link>
       ))}

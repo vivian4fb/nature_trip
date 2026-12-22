@@ -1,0 +1,18 @@
+{
+ "Travel medical insurance is essential": {
+  "title": "Eine Auslandsreisekrankenversicherung ist Pflicht",
+  "detail": "Alle Gäste müssen für die gesamte Reise eine umfassende Auslandsreisekrankenversicherung haben, die medizinische Behandlung, Krankenhausaufenthalte und die Notfallevakuierung aus abgelegenen Gebieten abdeckt. Prüfen Sie, ob sie die Aktivitäten Ihrer Reise und, soweit zutreffend, Ihr Alter und bestehende Vorerkrankungen einschließt."
+ },
+ "Tell us about any allergies": {
+  "title": "Informieren Sie uns über Allergien",
+  "detail": "Teilen Sie uns bei der Buchung jede Allergie mit, ob gegen Lebensmittel, Insektenstiche oder Medikamente. Lebensmittelallergien geben wir an jede Küche auf der Route weiter. Wenn Sie einen Adrenalin-Autoinjektor oder Antihistaminika bei sich tragen, bringen Sie Ersatz mit und zeigen Sie Ihrem Guide, wo Sie sie aufbewahren."
+ },
+ "Declare medical conditions before you book": {
+  "title": "Erkrankungen vor der Buchung angeben",
+  "detail": "Informieren Sie uns vor der Buchung über jede Erkrankung, Behinderung oder Mobilitätseinschränkung, über eine Schwangerschaft sowie über alle Medikamente, die Sie regelmäßig einnehmen. Wir bitten Sie, ein kurzes Gesundheitsformular auszufüllen, damit wir einschätzen können, ob eine Reise für Sie geeignet ist, das Tempo planen und im Notfall richtig reagieren können."
+ },
+ "Remote places, distant hospitals": {
+  "title": "Abgelegene Orte, weite Wege zum Krankenhaus",
+  "detail": "Viele unserer Routen sind abgelegen. Das nächste Krankenhaus kann mehrere Fahrstunden entfernt sein, und der Mobilfunkempfang kann lückenhaft sein oder ganz fehlen. Deshalb sind Versicherung und ehrliche Gesundheitsangaben so wichtig."
+ }
+}

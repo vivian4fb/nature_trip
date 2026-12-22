@@ -1,0 +1,26 @@
+{
+ "guided-day-tours": {
+  "title": "Wycieczki jednodniowe z przewodnikiem",
+  "tagline": "Ptaki, safari, szlaki i mokradła",
+  "description": "Pół dnia lub cały dzień z przewodnikiem dla gości, którzy są już w regionie, na trasach dopasowanych do pory roku, miejscowej przyrody i Państwa tempa.",
+  "forWho": "Podróżni, goście hoteli, rodziny"
+ },
+ "private-custom": {
+  "title": "Wyprawy prywatne i na zamówienie",
+  "tagline": "Państwa termin, tempo i poziom komfortu",
+  "description": "Prywatny program ułożony według Państwa zainteresowań, kondycji, wymarzonych gatunków, preferowanego noclegu i dostępnego terminu.",
+  "forWho": "Pary, przyjaciele, osoby podróżujące samotnie"
+ },
+ "target-species": {
+  "title": "Trasy śladem wybranych gatunków",
+  "tagline": "Obserwacje z jasno określonym celem",
+  "description": "Trasy planowane wokół gatunków, których najbardziej chcą Państwo szukać: endemitów Ghatów Zachodnich, dzioborożców, tygrysów, lampartów, słoni, żab, motyli i innych. Planujemy tak, by szanse były jak największe, ale nigdy nie dajemy gwarancji.",
+  "forWho": "Obserwatorzy ptaków, przyrodnicy, fotografowie"
+ },
+ "custom-groups": {
+  "title": "Programy dla grup",
+  "tagline": "Ułożone pod Państwa grupę",
+  "description": "Elastyczne programy dla grup prywatnych, klubów, firm, rodzin, szkół, uczelni i międzynarodowych grup turystycznych.",
+  "forWho": "Grupy od 6 osób"
+ }
+}

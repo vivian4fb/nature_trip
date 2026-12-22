@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "Nos naturalistes",
+    "description": "Les naturalistes qui guident les voyages Wildora : chercheurs et enseignants, spécialistes des oiseaux, papillons, mammifères et écosystèmes tropicaux."
+  },
+  "hero": {
+    "title": "Guidés par des personnes qui <accent>étudient ces forêts</accent>",
+    "lede": "Nos guides sont des naturalistes, des chercheurs et des enseignants qui ont passé des années à étudier les oiseaux, les papillons, les mammifères et les forêts de l’Inde. Ils mettent cette connaissance du terrain au service des voyages qu’ils guident, tout en gardant chaque journée détendue, pratique et agréable."
+  },
+  "card": {
+    "portraitAlt": "Portrait de {name}",
+    "specialism": "Spécialité",
+    "experience": "Expérience"
+  },
+  "why": {
+    "title": "L’intérêt d’un guide naturaliste",
+    "items": [
+      {
+        "title": "Trouver et nommer",
+        "body": "Une aide pour repérer ce qui est là, l’identifier à la vue et au cri, et comprendre comment il vit, des calaos au-dessus de vos têtes aux grenouilles au bord d’un ruisseau."
+      },
+      {
+        "title": "Des explications pour tous",
+        "body": "Des explications claires sur le terrain, pour une première visite comme pour les naturalistes confirmés, à un rythme qui laisse le temps de regarder et d’écouter."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Une question sur une espèce ou un itinéraire ?",
+    "lede": "Écrivez-nous ce que vous espérez voir et quand vous pouvez voyager. Nous vous dirons honnêtement ce qui est probable et quel voyage convient.",
+    "whatsappMessage": "Bonjour Wildora, j’ai une question pour l’un de vos naturalistes.",
+    "askWhatsApp": "Poser la question sur WhatsApp",
+    "trips": "Voir les voyages et dates"
+  }
+}

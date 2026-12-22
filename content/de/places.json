@@ -1,0 +1,255 @@
+{
+ "thattekad": {
+  "caption": "Der Fluss Periyar bei Thattekad",
+  "alt": "Stilles Wasser des Periyar bei Thattekad, in dem sich immergrüner Tieflandwald spiegelt, mit einer Gruppe von Felsblöcken",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  },
+  "name": "Vogelschutzgebiet Thattekad",
+  "label": "Thattekad",
+  "stay": "Übernachtung in Thattekad (2 Nächte)"
+ },
+ "pampadum-shola": {
+  "caption": "Shola und Grasland, Nationalpark Pampadum Shola",
+  "alt": "Shola-Waldstücke und ein grasbewachsener Talboden unterhalb bewaldeter Berge im Nationalpark Pampadum Shola",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "eravikulam": {
+  "caption": "Berggrasland unterhalb des Anamudi, Nationalpark Eravikulam",
+  "alt": "Berggrasland im Nationalpark Eravikulam, dahinter die Felshänge des Anamudi-Massivs und ein Tal im Dunst",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  },
+  "name": "Nationalpark Eravikulam (Rajamalai)",
+  "label": "Eravikulam",
+  "stay": "Tagesbesuch; Übernachtung in Munnar"
+ },
+ "chinnar": {
+  "caption": "Buschland im Regenschatten, Wildschutzgebiet Chinnar",
+  "alt": "Trockener Buschwald im Wildschutzgebiet Chinnar, der sich unter Monsunwolken bis zu einer kahlen Granitkuppe hinaufzieht",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  },
+  "name": "Wildschutzgebiet Chinnar",
+  "label": "Chinnar",
+  "stay": "Übernachtung in Chinnar"
+ },
+ "valparai": {
+  "caption": "Morgennebel über dem Valparai-Plateau",
+  "alt": "Nebel am frühen Morgen über Teeplantagen und bewaldeten Hügeln des Valparai-Plateaus, von Sheikalmudi aus gesehen",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  },
+  "name": "Valparai",
+  "label": "Valparai",
+  "stay": "Übernachtung in Valparai (2 Nächte)"
+ },
+ "ooty": {
+  "caption": "Das Ketti-Tal gleich außerhalb von Ooty",
+  "alt": "Teeterrassen und Gemüsefelder im Ketti-Tal bei Ooty, dahinter im Dunst die blauen Nilgiri-Bergketten",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  },
+  "name": "Ooty (Udhagamandalam)",
+  "label": "Ooty",
+  "stay": "Übernachtung in Ooty"
+ },
+ "bandipur": {
+  "caption": "Laubabwerfender Trockenwald, Tigerreservat Bandipur",
+  "alt": "Lichter, laubabwerfender Trockenwald im Nationalpark Bandipur in frischem Grün",
+  "credit": {
+   "changes": "an den Rändern beschnitten, Größe angepasst und in WebP umgewandelt"
+  },
+  "name": "Tigerreservat Bandipur",
+  "label": "Bandipur",
+  "stay": "Übernachtung in Bandipur (Tag 9); Abreise an Tag 10"
+ },
+ "ci-meadow": {
+  "caption": "Wiese bei Tagesanbruch, Tigerreservat Kanha, Madhya Pradesh",
+  "alt": "Eine offene Graslandschaft bei Tagesanbruch, umrahmt von kahlen Bäumen, dahinter bewaldete Berge",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "ci-waterhole": {
+  "caption": "Sondar-See, Tigerreservat Kanha, Madhya Pradesh",
+  "alt": "Stilles Wasser, in dem sich ein Streifen Salwald spiegelt, mit trockenem Gras am Ufer",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "ci-rocky-edge": {
+  "caption": "Sandsteinberge, Tigerreservat Bandhavgarh, Madhya Pradesh",
+  "alt": "Bewaldete Sandsteinfelsen über einer trockenen Wiese in Bandhavgarh",
+  "credit": {
+   "changes": "an den Rändern beschnitten, Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "ci-village": {
+  "caption": "Ein Dorf in der Pufferzone des Tigerreservats Kanha, Madhya Pradesh",
+  "alt": "Ein unbefestigter Weg führt im Morgennebel an Dorfhäusern und hohen Bäumen vorbei",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "mo-waterfall": {
+  "caption": "Jog-Wasserfälle im Juli, Distrikt Shivamogga, Karnataka",
+  "alt": "Die vom Monsun mächtig angeschwollenen Jog-Wasserfälle, umrahmt von nassem, grünem Wald",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "mo-spice": {
+  "caption": "Kardamom unter Schattenbäumen in den Kardamombergen, Kerala",
+  "alt": "Kardamompflanzen im Schatten hoher Waldbäume",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "mo-stream": {
+  "caption": "Ein Regenwaldbach bei Kalpetta, Wayanad, Kerala",
+  "alt": "Wasser strömt über Felsblöcke durch nassen, immergrünen Wald",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "hi-views": {
+  "caption": "Trisul und Nanda Devi von Kausani aus, Uttarakhand",
+  "alt": "Die Schneegipfel Trisul und Nanda Devi über gestaffelten, bewaldeten Vorbergketten, von Kausani aus gesehen",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "hi-ridge": {
+  "caption": "Crank’s Ridge, Kasar Devi, bei Almora, Uttarakhand",
+  "alt": "Ein Fußweg auf einem mit Kiefern bewachsenen Bergkamm bei Almora",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "hi-forest": {
+  "caption": "Blühende Rhododendren am Weg nach Sandakphu, Darjeeling-Berge",
+  "alt": "Zwei große Rhododendronbäume in voller roter Blüte am Rand eines Himalaya-Walds",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "hi-village": {
+  "caption": "Terrassenfelder in einem Dorf im Wildschutzgebiet Binsar, Uttarakhand",
+  "alt": "Ein Fußweg führt durch terrassierte Weizenfelder zu einem Kumaoni-Haus aus Stein und Schiefer, dahinter Berge im Dunst",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "hi-highforest": {
+  "caption": "Tannenwald nahe der Baumgrenze, Nationalpark Singalila, Darjeeling-Berge",
+  "alt": "Tannenwald in großer Höhe, der sich über Rhododendrongebüsch im Nebel verliert",
+  "credit": {
+   "changes": "Größe angepasst und in WebP umgewandelt"
+  }
+ },
+ "munnar": {
+  "name": "Munnar",
+  "label": "Munnar",
+  "stay": "Standort für die Tage 3–4 (2 Nächte)"
+ },
+ "pampadum": {
+  "name": "Nationalpark Pampadum Shola & Vattavada",
+  "label": "Pampadum Shola",
+  "stay": "Tagesbesuch; Übernachtung in Munnar"
+ },
+ "topslip": {
+  "name": "Top Slip, Tigerreservat Anamalai",
+  "label": "Top Slip",
+  "stay": "Auf dem Weg nach Valparai"
+ },
+ "cok": {
+  "name": "Internationaler Flughafen Kochi (COK)",
+  "label": "Flughafen Kochi (COK)"
+ },
+ "mysuru": {
+  "name": "Mysuru",
+  "label": "Mysuru"
+ },
+ "blr": {
+  "name": "Internationaler Flughafen Kempegowda, Bengaluru (BLR)",
+  "label": "Flughafen Bengaluru (BLR)"
+ },
+ "city:Coimbatore": {
+  "name": "Coimbatore"
+ },
+ "monsoon-rainforest-nights": {
+  "regionLabel": [
+   "Regenwälder der Westghats",
+   "Standort folgt bei Buchung"
+  ],
+  "label": [
+   "Monsun-",
+   "Regenwald"
+  ]
+ },
+ "city:Mumbai": {
+  "name": "Mumbai"
+ },
+ "city:Pune": {
+  "name": "Pune"
+ },
+ "city:Mangaluru": {
+  "name": "Mangaluru"
+ },
+ "city:Bengaluru": {
+  "name": "Bengaluru"
+ },
+ "city:Kochi": {
+  "name": "Kochi"
+ },
+ "central-india-big-cats": {
+  "regionLabel": [
+   "Zentralindische Tigerreservate",
+   "Parks folgen bei Buchung"
+  ],
+  "label": [
+   "Zentralindien",
+   "Großkatzen"
+  ]
+ },
+ "city:Nagpur": {
+  "name": "Nagpur"
+ },
+ "city:Bhopal": {
+  "name": "Bhopal"
+ },
+ "city:Jabalpur": {
+  "name": "Jabalpur"
+ },
+ "city:Raipur": {
+  "name": "Raipur"
+ },
+ "himalaya-birds-mountain-wildlife": {
+  "regionLabel": [
+   "Indischer Himalaya",
+   "Route & Ort folgen bei Buchung"
+  ],
+  "label": [
+   "Himalaya",
+   "Vögel"
+  ]
+ },
+ "city:New Delhi": {
+  "name": "Neu-Delhi"
+ },
+ "city:Kolkata": {
+  "name": "Kolkata"
+ },
+ "city:Chennai": {
+  "name": "Chennai"
+ },
+ "western-ghats-endemics": {
+  "label": [
+   "Westghats",
+   "Endemiten"
+  ]
+ }
+}

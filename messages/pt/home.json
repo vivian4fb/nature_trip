@@ -1,0 +1,155 @@
+{
+  "journeyCta": "Siga o percurso de 10 dias",
+  "hero": {
+    "label": "Expedições guiadas por naturalistas",
+    "title": "Descubra a <accent>Índia selvagem.</accent>",
+    "lede": "Explore as florestas tropicais, as pradarias de montanha e as terras de tigres dos Gates Ocidentais, em pequenos grupos e com naturalistas locais.",
+    "tripsCta": "Ver viagens",
+    "routeCta": "Percurso de 10 dias",
+    "photos": {
+      "tiger-cub-resting": "Um jovem tigre-de-bengala deitado no chão da floresta, a olhar diretamente para a câmara",
+      "white-throated-kingfisher": "Um guarda-rios-de-peito-branco, de asas azul-vivo, pousado num cepo",
+      "asian-elephant": "Um elefante-asiático num trilho florestal banhado pelo sol",
+      "indian-leopard": "Um leopardo-indiano a descansar sobre um ramo de árvore"
+    }
+  },
+  "stats": {
+    "label": "A Wildora em números",
+    "years": {
+      "label": "Anos no terreno",
+      "note": "Investigação sobre aves, borboletas, mamíferos e florestas tropicais, em grande parte nos Gates."
+    },
+    "species": {
+      "label": "Espécies registadas",
+      "note": "Aves, borboletas, mamíferos, répteis e rãs."
+    },
+    "groupSize": {
+      "label": "Máximo por grupo",
+      "note": "Todos têm a sua vez ao telescópio e o ritmo adapta-se ao grupo."
+    }
+  },
+  "species": {
+    "title": "O que vive nestas montanhas",
+    "lede": "Muitas destas espécies só vivem nos Gates Ocidentais. Selecione uma fotografia para ler as notas de campo.",
+    "all": "Todas as espécies e fotografias de campo",
+    "items": {
+      "nilgiri-tahr": {
+        "name": "Tahr-dos-nilgiris",
+        "where": "Eravikulam, dia 4 de Endemismos"
+      },
+      "malabar-trogon": {
+        "name": "Republicano-malabar",
+        "where": "Thattekad, dia 1 de Endemismos"
+      },
+      "malabar-pit-viper": {
+        "name": "Víbora-de-fossetas-do-malabar",
+        "where": "Noites de monção na floresta tropical"
+      },
+      "nilgiri-flycatcher": {
+        "name": "Papa-moscas-dos-nilgiris",
+        "where": "Eravikulam e Ooty, dias 4 e 8 de Endemismos"
+      },
+      "indian-giant-squirrel": {
+        "name": "Esquilo-gigante-indiano",
+        "where": "Montes Anamalai, dia 6 de Endemismos"
+      },
+      "large-scaled-pit-viper": {
+        "name": "Víbora-de-fossetas-de-escamas-grandes",
+        "where": "Noites de monção na floresta tropical"
+      },
+      "malabar-parakeet": {
+        "name": "Periquito-malabar",
+        "where": "Percurso de Endemismos"
+      },
+      "golden-backed-frog": {
+        "name": "Rã-de-dorso-dourado",
+        "where": "Noites de monção na floresta tropical"
+      }
+    }
+  },
+  "speciesIndex": {
+    "filterLabel": "Filtrar espécies",
+    "endemic": "Endémica",
+    "groups": {
+      "all": "Todas",
+      "birds": "Aves",
+      "mammals": "Mamíferos",
+      "reptilesFrogs": "Répteis e rãs"
+    }
+  },
+  "guides": {
+    "title": "Os seus guias",
+    "lede": "Décadas de investigação de campo nos Gates Ocidentais, partilhadas num trilho de floresta, ao seu ritmo.",
+    "cta": "Conheça os naturalistas"
+  },
+  "field": {
+    "title": "Muito antes da Wildora",
+    "lede": "Há anos que levamos grupos a estas florestas. Com o Heber Au Sable Institute of Environmental Studies, do Bishop Heber College, conduzimos cursos de campo para estudantes universitários dos EUA e do Reino Unido; o curso Ecology of Indian Tropics do instituto realiza-se desde 1995. Estas fotografias são dos nossos cursos de 2010 e 2012.",
+    "link": "Cursos de campo para escolas e universidades",
+    "photos": {
+      "roadside-birding": {
+        "alt": "Um grupo de um curso de campo observa aves à beira da estrada, sob árvores altas, com um telescópio no tripé",
+        "caption": "Aves à beira da estrada ao amanhecer, janeiro de 2012"
+      },
+      "forest-notes": {
+        "alt": "Estudantes num caminho florestal tomam notas de campo em redor do professor",
+        "caption": "Notas de campo num caminho florestal, janeiro de 2010"
+      },
+      "mangrove-boat": {
+        "alt": "Um barco com estudantes avança à vara pelo mangal",
+        "caption": "De barco pelo mangal, janeiro de 2012"
+      },
+      "lake-birding": {
+        "alt": "Um naturalista perscruta um lago com binóculos enquanto os estudantes tomam notas junto a um telescópio",
+        "caption": "Observação de aves num lago, janeiro de 2012"
+      },
+      "shared-lunch": {
+        "alt": "Estudantes e naturalistas partilham um almoço do Sul da Índia numa mesa comprida",
+        "caption": "Almoço em viagem, janeiro de 2012"
+      }
+    }
+  },
+  "trips": {
+    "title": "Escolha a sua expedição",
+    "lede": "Pequenos grupos em datas fixas ou os mesmos percursos em privado, nas suas próprias datas.",
+    "days": "{count, plural, one {# dia} other {# dias}}",
+    "nextDepartures": "Próximas partidas",
+    "comingSoon": "Em breve",
+    "difficulty": {
+      "Easy": "Fácil",
+      "Moderate": "Moderada",
+      "Challenging": "Exigente"
+    },
+    "all": "Todas as viagens e datas"
+  },
+  "seasons": {
+    "title": "Quando ir",
+    "lede": "Cada viagem segue a sua época. Quem define o calendário são o encerramento dos parques e a monção, não nós.",
+    "caption": "Meses em que cada viagem se realiza",
+    "trip": "Viagem",
+    "monthInitials": ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"],
+    "months": ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"],
+    "runs": "{month}: realiza-se",
+    "noDepartures": "{month}: sem partidas",
+    "cta": "Porquê estes meses",
+    "shortTitles": {
+      "western-ghats-endemics": "Endemismos dos Gates Ocidentais",
+      "monsoon-rainforest-nights": "Noites de monção na floresta tropical",
+      "central-india-big-cats": "Grandes felinos da Índia Central",
+      "himalaya-birds-mountain-wildlife": "Aves dos Himalaias"
+    }
+  },
+  "contact": {
+    "title": "Diga-nos o que gostaria de ver.",
+    "lede": "Um naturalista responde pessoalmente com datas, uma sugestão de percurso e uma opinião franca sobre o que é provável encontrar.",
+    "plan": "Planear uma viagem",
+    "whatsappMessage": "Olá, Wildora! Gostaríamos de ajuda para planear uma viagem de natureza.",
+    "whatsapp": "Mensagem por WhatsApp"
+  },
+  "reviews": {
+    "title": "O que dizem os participantes",
+    "lede": "Dos cursos de campo universitários que a nossa equipa conduziu no Sul da Índia antes da Wildora.",
+    "preview": "Pré-visualização de desenvolvimento: estes são exemplos de paginação, não opiniões reais. O site publicado oculta esta secção até serem adicionadas opiniões reais de participantes em lib/data.ts.",
+    "rated": "Avaliação: {rating} em 5"
+  }
+}

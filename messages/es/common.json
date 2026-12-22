@@ -1,0 +1,123 @@
+{
+  "siteName": "Wildora Expeditions",
+  "skipToContent": "Ir al contenido",
+  "meta": {
+    "siteName": "Wildora Expeditions",
+    "title": "Aves y fauna de los Ghats occidentales | Wildora Expeditions",
+    "description": "Viajes en grupo reducido por los Ghats occidentales de la India con naturalistas doctorados: aves endémicas, tahr de los Nilgiri y macaco de cola de león.",
+    "ogImageAlt": "Un joven tigre de Bengala, con las palabras «Discover Wild India»"
+  },
+  "jsonLd": {
+    "areaServed": "India: los Ghats occidentales, la India central y el Himalaya",
+    "description": "Viajes de naturaleza y fauna por la India en grupos reducidos y guiados por naturalistas, con los Ghats occidentales del sur de la India como eje.",
+    "home": "Inicio"
+  },
+  "nav": {
+    "label": "Principal",
+    "homeLabel": "Wildora Expeditions — inicio",
+    "planTrip": "Planificar un viaje",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "trips": "Viajes",
+    "tripsAll": "Viajes y salidas",
+    "whenToVisit": "Cuándo viajar",
+    "customGroups": "Grupos a medida",
+    "species": "Especies",
+    "about": "Nosotros",
+    "aboutIndia": "La India salvaje",
+    "naturalists": "Nuestros naturalistas",
+    "travelInfo": "Info de viaje",
+    "practical": "Información práctica",
+    "faq": "Preguntas frecuentes"
+  },
+  "footer": {
+    "tagline": "Viajes de naturaleza en grupos reducidos por los Ghats occidentales y más allá, guiados por naturalistas doctorados. Caminar despacio, mirar de cerca, viajar ligero.",
+    "explore": "Explorar",
+    "beforeYouTravel": "Antes de viajar",
+    "talkToUs": "Hable con nosotros",
+    "replyHours": "Nuestro equipo responde a los mensajes desde la India (IST, UTC+5:30).",
+    "sendEnquiry": "Enviar una consulta",
+    "copyright": "© {year} Wildora Expeditions. Viajes éticos y de bajo impacto para observar fauna.",
+    "noGuarantee": "Los avistamientos nunca están garantizados: la naturaleza tiene su propio calendario.",
+    "legalLabel": "Información legal",
+    "links": {
+      "trips": "Viajes y salidas",
+      "naturalists": "Nuestros naturalistas",
+      "species": "Galería de especies",
+      "whenToVisit": "Cuándo viajar",
+      "about": "La India salvaje",
+      "practical": "Información práctica",
+      "faq": "Preguntas frecuentes",
+      "customGroups": "Grupos a medida",
+      "contact": "Contacto y consultas"
+    },
+    "legal": {
+      "notice": "Aviso legal",
+      "terms": "Condiciones de reserva",
+      "packageTravel": "Información sobre viajes combinados",
+      "privacy": "Privacidad",
+      "cookies": "Cookies",
+      "accessibility": "Accesibilidad",
+      "credits": "Créditos de fotos y mapas"
+    }
+  },
+  "whatsapp": {
+    "default": "Hola, Wildora: me gustaría saber más sobre sus viajes de naturaleza guiados.",
+    "footer": "Hola, Wildora: me gustaría planificar un viaje de naturaleza.",
+    "floatingText": "Escríbanos por WhatsApp"
+  },
+  "language": {
+    "label": "Idioma",
+    "button": "Idioma: {language}",
+    "switchTo": "Cambiar a {language}",
+    "soon": "próximamente"
+  },
+  "gallery": {
+    "enlarge": "Ampliar foto: {name}",
+    "enlargeHint": "ampliar foto",
+    "previous": "Especie anterior",
+    "next": "Especie siguiente",
+    "carousel": "carrusel"
+  },
+  "lightbox": {
+    "hideCaptions": "Ocultar pies de foto",
+    "showCaptions": "Mostrar pies de foto",
+    "close": "Cerrar",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "dialog": "Visor de fotos",
+    "carousel": "Carrusel",
+    "gallery": "Galería de fotos",
+    "slide": "Foto",
+    "slideOf": "{index} de {total}",
+    "caption": "Pie de foto"
+  },
+  "facts": {
+    "size": "Tamaño",
+    "status": "Estado",
+    "range": "Distribución",
+    "endemicTo": "Endemismo",
+    "habitat": "Hábitat",
+    "whereWeLook": "Dónde buscamos",
+    "credit": "Foto: {credit}"
+  },
+  "wildlifeDisclaimer": "Los avistamientos dependen de la temporada, del tiempo y de las condiciones locales el día de la visita. Planificamos rutas y horarios para ofrecer las mejores posibilidades, pero no podemos garantizar ningún avistamiento concreto.",
+  "legal": {
+    "draftNotice": "Borrador: esta página aún no ha sido revisada por un abogado. Los apartados marcados como <tbc>[Por confirmar]</tbc> están pendientes de datos de {siteName}.",
+    "tbc": "[Por confirmar: {hint}]",
+    "lastUpdated": "Última actualización: {date}",
+    "contents": "En esta página",
+    "englishOnly": "Este documento aún no está disponible en su idioma. A continuación se muestra la versión en inglés.",
+    "seeAlso": "Véase también"
+  },
+  "schedule": {
+    "departureRule": "Salidas el {which} {weekday} de {months}",
+    "nth": {
+      "1": "primer",
+      "2": "segundo",
+      "3": "tercer",
+      "4": "cuarto",
+      "-1": "último"
+    }
+  }
+}

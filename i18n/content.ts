@@ -1,12 +1,15 @@
 import { deepMerge } from './merge';
 import type { Locale } from './locales';
+import fr from '@/content/fr';
+import de from '@/content/de';
+import es from '@/content/es';
+import pt from '@/content/pt';
+import pl from '@/content/pl';
 
 /* Long-form content (trips, FAQ, species notes...) stays in its English source modules in lib/.
    A translation is an overlay: content/<locale>/<set>.json maps each item's key to the fields that
-   differ, and anything left out stays English. Register a locale's files here when they exist:
-
-     import deTrips from '@/content/de/trips.json';
-     const OVERLAYS = { de: { trips: deTrips } };
+   differ, and anything left out stays English. content/<locale>/index.ts gathers them; register
+   a new locale's index here.
 
    See messages/README.md for which key each set uses. */
 export type ContentSet =
@@ -22,7 +25,7 @@ export type ContentSet =
   | 'places';
 
 type Overlay = Record<string, unknown>;
-const OVERLAYS: Partial<Record<Locale, Partial<Record<ContentSet, Overlay>>>> = {};
+const OVERLAYS: Partial<Record<Locale, Partial<Record<ContentSet, Overlay>>>> = { fr, de, es, pt, pl };
 
 /** `items` in `locale`: each item merged with its overlay entry (found by `key`), if any. */
 export function localize<T>(locale: Locale, set: ContentSet, items: readonly T[], key: (item: T) => string): T[] {

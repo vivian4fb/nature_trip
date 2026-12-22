@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Quand partir",
+    "description": "Quand a lieu chaque voyage Wildora, mois par mois, et pourquoi : saisons, fermeture des parcs et meilleurs mois dans les Ghats occidentaux et ailleurs."
+  },
+  "monthStrip": {
+    "months": [
+      "Janv",
+      "Févr",
+      "Mars",
+      "Avr",
+      "Mai",
+      "Juin",
+      "Juil",
+      "Août",
+      "Sept",
+      "Oct",
+      "Nov",
+      "Déc"
+    ]
+  },
+  "hero": {
+    "title": "Le bon voyage pour le mois où vous pouvez partir",
+    "lede": "Chacun de nos voyages n’a lieu que pendant les mois qui conviennent à sa faune, à la météo et aux règles des parcs. Voici quand partent les uns et les autres, et pourquoi."
+  },
+  "homeGround": "Notre terrain",
+  "cta": {
+    "title": "Vous hésitez sur le mois ?",
+    "lede": "Envoyez-nous vos dates et dites-nous quels animaux vous espérez voir. Nous vous dirons quel voyage convient, ou si un voyage privé serait préférable.",
+    "whatsappMessage": "Bonjour Wildora, pouvez-vous m’aider à choisir le bon mois pour un voyage ?",
+    "askWhatsApp": "Poser la question sur WhatsApp"
+  },
+  "legend": {
+    "label": "Légende",
+    "on": "Le voyage a lieu : départs à dates fixes ce mois-là",
+    "off": "Aucun départ : hors saison, mousson ou fermeture des parcs"
+  }
+}

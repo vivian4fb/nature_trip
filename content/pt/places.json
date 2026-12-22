@@ -1,0 +1,255 @@
+{
+ "thattekad": {
+  "caption": "O rio Periyar em Thattekad",
+  "alt": "Águas paradas do rio Periyar em Thattekad, a refletir a floresta perenifólia de baixa altitude, com um conjunto de rochedos",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  },
+  "name": "Santuário de Aves de Thattekad",
+  "label": "Thattekad",
+  "stay": "Dormida em Thattekad (2 noites)"
+ },
+ "pampadum-shola": {
+  "caption": "Shola e pradaria, Parque Nacional de Pampadum Shola",
+  "alt": "Manchas de floresta shola e um fundo de vale herboso sob colinas cobertas de floresta, no Parque Nacional de Pampadum Shola",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "eravikulam": {
+  "caption": "Pradaria de montanha abaixo do Anamudi, Parque Nacional de Eravikulam",
+  "alt": "Pradaria de montanha no Parque Nacional de Eravikulam, com as vertentes rochosas do maciço do Anamudi e um vale enevoado ao fundo",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  },
+  "name": "Parque Nacional de Eravikulam (Rajamalai)",
+  "label": "Eravikulam",
+  "stay": "Visita de dia; dormida em Munnar"
+ },
+ "chinnar": {
+  "caption": "Matagal de sombra pluviométrica, Santuário de Vida Selvagem de Chinnar",
+  "alt": "Matagal seco do Santuário de Vida Selvagem de Chinnar a subir até um domo de granito nu, sob nuvens de monção",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  },
+  "name": "Santuário de Vida Selvagem de Chinnar",
+  "label": "Chinnar",
+  "stay": "Dormida em Chinnar"
+ },
+ "valparai": {
+  "caption": "Neblina matinal sobre o planalto de Valparai",
+  "alt": "Neblina do início da manhã sobre as plantações de chá e as colinas arborizadas do planalto de Valparai, vista de Sheikalmudi",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  },
+  "name": "Valparai",
+  "label": "Valparai",
+  "stay": "Dormida em Valparai (2 noites)"
+ },
+ "ooty": {
+  "caption": "O vale de Ketti, às portas de Ooty",
+  "alt": "Socalcos de chá e campos de hortícolas no vale de Ketti, nos arredores de Ooty, com as serras azuis dos Nilgiris na bruma ao fundo",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  },
+  "name": "Ooty (Udhagamandalam)",
+  "label": "Ooty",
+  "stay": "Dormida em Ooty"
+ },
+ "bandipur": {
+  "caption": "Floresta caducifólia seca, Reserva de Tigres de Bandipur",
+  "alt": "Bosque caducifólio seco e aberto do Parque Nacional de Bandipur, com folhagem nova e verde",
+  "credit": {
+   "changes": "recortada nas margens, redimensionada e convertida para WebP"
+  },
+  "name": "Reserva de Tigres de Bandipur",
+  "label": "Bandipur",
+  "stay": "Dormida em Bandipur (dia 9); partida no dia 10"
+ },
+ "ci-meadow": {
+  "caption": "Prado ao amanhecer, Reserva de Tigres de Kanha, Madhya Pradesh",
+  "alt": "Um prado aberto ao amanhecer, emoldurado por árvores despidas, com colinas cobertas de floresta ao fundo",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "ci-waterhole": {
+  "caption": "Lago Sondar, Reserva de Tigres de Kanha, Madhya Pradesh",
+  "alt": "Águas paradas a refletir uma linha de floresta de sal (Shorea robusta), com erva seca ao longo da margem",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "ci-rocky-edge": {
+  "caption": "Colinas de arenito, Reserva de Tigres de Bandhavgarh, Madhya Pradesh",
+  "alt": "Escarpas de arenito cobertas de floresta acima de um prado seco, em Bandhavgarh",
+  "credit": {
+   "changes": "recortada nas margens, redimensionada e convertida para WebP"
+  }
+ },
+ "ci-village": {
+  "caption": "Aldeia na zona-tampão da Reserva de Tigres de Kanha, Madhya Pradesh",
+  "alt": "Um caminho de terra que passa por casas de aldeia e árvores altas na neblina da manhã",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "mo-waterfall": {
+  "caption": "Cascatas de Jog em julho, distrito de Shivamogga, Karnataka",
+  "alt": "As cascatas de Jog com todo o caudal da monção, emolduradas por floresta verde e molhada",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "mo-spice": {
+  "caption": "Cardamomo à sombra das árvores nos montes Cardamomo, Kerala",
+  "alt": "Plantas de cardamomo a crescer à sombra de árvores altas da floresta",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "mo-stream": {
+  "caption": "Ribeiro na floresta tropical perto de Kalpetta, Wayanad, Kerala",
+  "alt": "Água a correr sobre rochedos numa floresta perenifólia e molhada",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "hi-views": {
+  "caption": "Trisul e Nanda Devi vistos de Kausani, Uttarakhand",
+  "alt": "Os picos nevados de Trisul e Nanda Devi acima de sucessivas cristas arborizadas do sopé dos Himalaias, vistos de Kausani",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "hi-ridge": {
+  "caption": "Crank’s Ridge, Kasar Devi, perto de Almora, Uttarakhand",
+  "alt": "Um caminho pedonal ao longo de uma crista coberta de pinheiros, perto de Almora",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "hi-forest": {
+  "caption": "Rododendros em flor no trilho de Sandakphu, montes de Darjeeling",
+  "alt": "Dois grandes rododendros em plena floração vermelha, na orla de uma floresta dos Himalaias",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "hi-village": {
+  "caption": "Campos em socalcos numa aldeia dentro do Santuário de Vida Selvagem de Binsar, Uttarakhand",
+  "alt": "Um caminho entre campos de trigo em socalcos até uma casa kumaoni de pedra e ardósia, com colinas na bruma",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "hi-highforest": {
+  "caption": "Floresta de abetos perto do limite das árvores, Parque Nacional de Singalila, montes de Darjeeling",
+  "alt": "Floresta de abetos de altitude a desvanecer-se na neblina, acima de um matagal de rododendros",
+  "credit": {
+   "changes": "redimensionada e convertida para WebP"
+  }
+ },
+ "munnar": {
+  "name": "Munnar",
+  "label": "Munnar",
+  "stay": "Base para dormir nos dias 3–4 (2 noites)"
+ },
+ "pampadum": {
+  "name": "Parque Nacional de Pampadum Shola e Vattavada",
+  "label": "Pampadum Shola",
+  "stay": "Visita de dia; dormida em Munnar"
+ },
+ "topslip": {
+  "name": "Top Slip, Reserva de Tigres de Anamalai",
+  "label": "Top Slip",
+  "stay": "A caminho de Valparai"
+ },
+ "cok": {
+  "name": "Aeroporto Internacional de Cochim (COK)",
+  "label": "Aerop. de Cochim (COK)"
+ },
+ "mysuru": {
+  "name": "Mysuru",
+  "label": "Mysuru"
+ },
+ "blr": {
+  "name": "Aeroporto Internacional Kempegowda, Bengaluru (BLR)",
+  "label": "Aerop. de Bengaluru (BLR)"
+ },
+ "city:Coimbatore": {
+  "name": "Coimbatore"
+ },
+ "monsoon-rainforest-nights": {
+  "regionLabel": [
+   "Florestas dos Gates Ocidentais",
+   "base exata definida ao reservar"
+  ],
+  "label": [
+   "Floresta",
+   "de monção"
+  ]
+ },
+ "city:Mumbai": {
+  "name": "Bombaim"
+ },
+ "city:Pune": {
+  "name": "Pune"
+ },
+ "city:Mangaluru": {
+  "name": "Mangaluru"
+ },
+ "city:Bengaluru": {
+  "name": "Bengaluru"
+ },
+ "city:Kochi": {
+  "name": "Cochim"
+ },
+ "central-india-big-cats": {
+  "regionLabel": [
+   "Reservas de tigres da Índia Central",
+   "parques exatos definidos ao reservar"
+  ],
+  "label": [
+   "Índia Central",
+   "Grandes felinos"
+  ]
+ },
+ "city:Nagpur": {
+  "name": "Nagpur"
+ },
+ "city:Bhopal": {
+  "name": "Bhopal"
+ },
+ "city:Jabalpur": {
+  "name": "Jabalpur"
+ },
+ "city:Raipur": {
+  "name": "Raipur"
+ },
+ "himalaya-birds-mountain-wildlife": {
+  "regionLabel": [
+   "Himalaias indianos",
+   "percurso e base definidos ao reservar"
+  ],
+  "label": [
+   "Himalaias",
+   "Aves"
+  ]
+ },
+ "city:New Delhi": {
+  "name": "Nova Deli"
+ },
+ "city:Kolkata": {
+  "name": "Calcutá"
+ },
+ "city:Chennai": {
+  "name": "Chennai"
+ },
+ "western-ghats-endemics": {
+  "label": [
+   "Gates Ocidentais",
+   "Endemismos"
+  ]
+ }
+}

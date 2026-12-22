@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Kiedy jechać",
+    "description": "Kiedy odbywają się wyprawy Wildory, miesiąc po miesiącu, i dlaczego: sezony, zamknięcia parków i najlepszy czas na obserwację przyrody w Indiach."
+  },
+  "monthStrip": {
+    "months": [
+      "Sty",
+      "Lut",
+      "Mar",
+      "Kwi",
+      "Maj",
+      "Cze",
+      "Lip",
+      "Sie",
+      "Wrz",
+      "Paź",
+      "Lis",
+      "Gru"
+    ]
+  },
+  "hero": {
+    "title": "Wyprawa dopasowana do miesiąca, w którym mogą Państwo jechać",
+    "lede": "Każda z naszych wypraw odbywa się tylko w miesiącach odpowiednich ze względu na zwierzęta, pogodę i przepisy parków. Oto kiedy wyruszamy i dlaczego."
+  },
+  "homeGround": "Nasz macierzysty teren",
+  "cta": {
+    "title": "Trudno wybrać miesiąc?",
+    "lede": "Prosimy podać termin i zwierzęta, które chcieliby Państwo zobaczyć. Podpowiemy, która wyprawa pasuje albo czy lepsza będzie wyprawa prywatna.",
+    "whatsappMessage": "Dzień dobry, proszę o pomoc w wyborze odpowiedniego miesiąca na wyprawę z Wildorą.",
+    "askWhatsApp": "Zapytaj na WhatsApp"
+  },
+  "legend": {
+    "label": "Legenda",
+    "on": "Wyprawa się odbywa: stałe terminy w tym miesiącu",
+    "off": "Brak wyjazdów: poza sezonem, monsun lub zamknięcie parku"
+  }
+}

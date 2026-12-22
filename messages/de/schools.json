@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Reisen für Gruppen",
+    "description": "Geführte Naturprogramme nach Maß in Indien für Familien, Freunde, Privatgruppen, Vereine, Firmen, internationale Gäste, Schulen und Universitäten."
+  },
+  "actions": {
+    "whatsapp": "Per WhatsApp planen",
+    "whatsappMessage": "Hallo Wildora, ich möchte eine individuelle Reise für unsere Gruppe planen.\nArt der Gruppe: \nAnzahl der Personen: \nAlter: \nWunschtermin: \nInteressen: ",
+    "enquiry": "Anfrage senden"
+  },
+  "hero": {
+    "title": "Eine Reise nach Maß für Ihre Gruppe",
+    "lede": "Sagen Sie uns, wer mitkommt und was Sie erleben möchten. Wir gestalten ein geführtes Programm, das sich nach Ihren Terminen, Ihrem Tempo, Ihren Interessen und dem gewünschten Komfort richtet."
+  },
+  "groupTypes": {
+    "title": "Für jede Art von Gruppe",
+    "intro": "Im Normalfall ist das ein gut geführter Natururlaub, kein Feldkurs mit Unterricht.",
+    "academicLink": "Bildungsangebote",
+    "items": {
+      "families": {
+        "title": "Familien",
+        "body": "Naturtage in ruhigem Tempo mit Safaris, kurzen Spaziergängen, Vogelbeobachtung, Aussichtspunkten, regionaler Küche und genug Pausen für Groß und Klein.",
+        "photo": {
+          "alt": "Eine Gruppe in einem Holzboot, das langsam durch die Mangroven gestakt wird",
+          "caption": "Mit dem Boot durch die Mangroven, Januar 2012"
+        }
+      },
+      "friends": {
+        "title": "Freunde & private Gruppen",
+        "body": "Ihre eigene Reise zu Ihrem Termin, mit eigenem Guide, einer Route nach Ihren Interessen und einem Tagesrhythmus, den Sie bestimmen.",
+        "photo": {
+          "alt": "Eine Gruppe isst an einem langen Tisch südindisches Mittagessen von Bananenblättern",
+          "caption": "Mittagessen unterwegs, Januar 2012"
+        }
+      },
+      "clubs": {
+        "title": "Vereine & Gesellschaften",
+        "body": "Für Gruppen mit Schwerpunkt Vogelbeobachtung, Fotografie oder Naturkunde: Zielarten unter den Vögeln und Säugetieren, Schmetterlinge oder Makromotive, Fototermine im Dämmerlicht des Regenwalds und geduldige Unterstützung im Feld.",
+        "photo": {
+          "alt": "Vogelbegeisterte mit Ferngläsern, Spektiv und Notizbüchern an einer Ufermauer am See",
+          "caption": "Vogelbeobachtung an einem See, Januar 2012"
+        }
+      },
+      "companies": {
+        "title": "Firmen & Retreats",
+        "body": "Natur intensiv erleben, Teamtage, Wildtierbeobachtung von der Lodge aus, Landschaftswege und geführte Waldspaziergänge, abgestimmt auf Ihren Zeitplan.",
+        "photo": {
+          "alt": "Eine Gruppe wandert über einen Grasrücken oberhalb des Shola-Walds, im Hintergrund Berge",
+          "caption": "Wanderung oberhalb des Shola-Walds, Januar 2012"
+        }
+      },
+      "international": {
+        "title": "Internationale Gäste",
+        "body": "Routeninformationen, Komfortplanung und geführte Wildtierbeobachtung, abgestimmt auf Ihre Flüge.",
+        "photo": {
+          "alt": "Gäste aus dem Ausland beobachten bei Tagesanbruch mit Guide und Spektiv Vögel an einer ruhigen Waldstraße",
+          "caption": "Vogelbeobachtung an der Straße bei Tagesanbruch, Januar 2012"
+        }
+      },
+      "schools": {
+        "title": "Schulen & Universitäten",
+        "body": "Kurzmodule, Feldkurse und Jugendcamps, geleitet von Naturkundigen mit Lehrerfahrung in den Umweltwissenschaften.",
+        "photo": {
+          "alt": "Studierende sitzen und stehen mit ihren Lehrkräften auf einem Waldweg und schreiben Feldnotizen",
+          "caption": "Feldnotizen auf einem Waldweg, Januar 2010"
+        }
+      }
+    }
+  },
+  "sampleDay": {
+    "title": "Ein Beispieltag für Gruppen",
+    "lede": "Nur ein Beispiel. Der Ablauf richtet sich nach Jahreszeit, Wetter, Genehmigungen, Alter und Energie der Gruppe.",
+    "caption": "Beispieltag eines individuellen Gruppenprogramms",
+    "rows": [
+      {
+        "time": "06:00–09:00",
+        "what": "Geführte Safari, Vogelbeobachtung, Feuchtgebiets- oder Waldwanderung, während die Tiere am aktivsten sind"
+      },
+      {
+        "time": "09:00–11:00",
+        "what": "Frühstück, Notizen zur Artenliste und freie Zeit"
+      },
+      {
+        "time": "11:00–13:00",
+        "what": "Je nach Region Besuch von Dorf, Landschaft, Fluss, Wald, Tee- oder Gewürzanbau oder Aussichtspunkt"
+      },
+      {
+        "time": "13:00–15:30",
+        "what": "Mittagessen und Ruhe während der heißesten oder regenreichsten Stunden"
+      },
+      {
+        "time": "15:30–18:00",
+        "what": "Spaziergang am Waldrand, Safarifahrt, Fototermin, Besuch eines Feuchtgebiets oder Panoramafahrt"
+      },
+      {
+        "time": "Nach dem Abendessen",
+        "what": "Auf Wunsch Nachtwanderung zu Fröschen, Reptilien, Eulen, Nachtfaltern und Regenwaldklängen, wo die Regeln es erlauben"
+      }
+    ]
+  },
+  "customise": {
+    "title": "Was sich anpassen lässt",
+    "intro": "Bei jedem individuellen Programm berücksichtigen wir Gruppengröße, Alter, Gehfähigkeit, Wetter, Zugang zum Wald, Fahrzeiten, Ernährungsbedürfnisse und sichere Wildtierbeobachtung.",
+    "options": [
+      {
+        "term": "Zielarten",
+        "items": [
+          "Tiger",
+          "Leoparden",
+          "Elefanten",
+          "Hornvögel",
+          "Endemiten der Westghats",
+          "Fasane",
+          "Frösche und Reptilien",
+          "Schmetterlinge",
+          "Orchideen",
+          "Andere Besonderheiten des Lebensraums"
+        ],
+        "note": "Wir planen für möglichst gute Chancen, garantieren aber nie eine Sichtung."
+      },
+      {
+        "term": "Reisestil",
+        "items": [
+          "Entspannter Urlaub",
+          "Schwerpunkt Safari",
+          "Schwerpunkt Fotografie",
+          "Abenteuer im Monsun",
+          "Familienfreundlich",
+          "Wissenschaftlich"
+        ]
+      },
+      {
+        "term": "Aktivitäten",
+        "items": [
+          "Jeep-Safaris",
+          "Vogelbeobachtung",
+          "Nachtwanderungen, wo die Regeln es erlauben",
+          "Besuche in Feuchtgebieten",
+          "Stopps an Wasserfällen",
+          "Bergpfade",
+          "Lokale Märkte",
+          "Gemeinsames Führen der Artenliste"
+        ]
+      },
+      {
+        "term": "Komfort",
+        "items": [
+          "Kategorie der Lodge",
+          "Intensität der Safaris",
+          "Schwierigkeit der Wanderungen",
+          "Zimmerwünsche",
+          "Ernährungsbedürfnisse"
+        ]
+      },
+      {
+        "term": "Dauer",
+        "items": [
+          "Halbtägige Führungen",
+          "Wochenendreisen",
+          "Reisen von 4–7 Tagen",
+          "Längere Routen durch mehrere Regionen"
+        ]
+      },
+      {
+        "term": "Was wir organisieren können",
+        "items": [
+          "Abholung am Flughafen oder Bahnhof, wo praktikabel",
+          "Transport zwischen den Beobachtungsgebieten",
+          "Unterkünfte passend zu Komfortwunsch und Budget",
+          "Verpflegung nach Bedarf, auch mit vegetarischen Mahlzeiten",
+          "Parkgenehmigungen und Koordination des Zugangs",
+          "Routeninformationen, Packhinweise und Zielartenlisten"
+        ]
+      }
+    ]
+  },
+  "academic": {
+    "title": "Bildungsangebote, wenn Sie sie brauchen",
+    "intro": "Zu unseren Naturkundigen gehören ehemalige und aktive Lehrende der Umweltwissenschaften am Bishop Heber College in Tiruchirappalli, mit Erfahrung in Naturcamps und im Lernen im Feld für Schulen und Colleges. <link>Unsere Naturkundigen kennenlernen</link>",
+    "items": [
+      {
+        "title": "Kurzmodule",
+        "body": "Drei- bis fünftägige Programme, die direkt im Feld in Tropenökologie, Artenbeobachtung und Naturschutz einführen."
+      },
+      {
+        "title": "Feldkurse",
+        "body": "Längere Programme für Colleges und Universitäten mit Feldmethoden, Datenerfassung, studentischen Projekten und Auswertungsrunden."
+      },
+      {
+        "title": "Jugendcamps",
+        "body": "Strukturierte Camps mit altersgerechten Naturwanderungen, Aktivitäten, Beobachtungsübungen und angeleiteter Reflexion in der Gruppe."
+      }
+    ],
+    "photos": {
+      "lecture": {
+        "alt": "Studierende und Lehrende bei einem Vortrag während eines Feldkurses",
+        "caption": "Vortrag während eines Feldkurses, Januar 2012"
+      },
+      "shore-notes": {
+        "alt": "Studierende auf einer Ufermauer am Meer notieren, welche Vögel sie an der Küste sehen",
+        "caption": "Feldnotizen an der Küste, Januar 2010"
+      }
+    }
+  },
+  "cta": {
+    "title": "Sagen Sie uns, was Ihre Gruppe möchte",
+    "lede": "Nennen Sie uns Termine, Gruppengröße, Alter, Interessen, Budgetrahmen und gewünschten Komfort. Wir schlagen Ihnen eine Route und ein geführtes Programm vor.",
+    "healthTitle": "Gesundheit & Versicherung",
+    "healthRequired": "Für alle Gäste erforderlich",
+    "healthBody": "Alle Mitglieder der Gruppe, auch Schülerinnen und Schüler, Studierende und Begleitpersonal, brauchen eine umfassende Auslandsreisekrankenversicherung und müssen uns vor der Buchung über Erkrankungen und Allergien informieren.",
+    "healthLink": "Gesundheit, Versicherung & medizinische Angaben"
+  }
+}

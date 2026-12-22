@@ -1,0 +1,718 @@
+{
+ "common-indian-toad": {
+  "name": "Sapo-asiático-comum",
+  "about": "Um sapo de jardins, terrenos agrícolas e povoações, que se reproduz na monção, quando os seus girinos pretos enchem as poças. Os sapos jovens surgem em grande número quando as chuvas terminam.",
+  "status": "Pouco Preocupante (UICN, 2023)",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "green-frog": {
+  "name": "Rã verde (Euphlyctis)",
+  "about": "Uma rã sobretudo aquática, de charcos, reservatórios e arrozais, raramente encontrada longe da água.",
+  "range": "Sul da Ásia"
+ },
+ "painted-frog": {
+  "name": "Rã pintada (Uperodon)",
+  "about": "Uma rã roliça e escavadora que se esconde de dia no solo ou na folhada e se alimenta de formigas e térmitas. As rãs deste tipo reproduzem-se no início das chuvas, quando os machos coaxam nas poças.",
+  "range": "Sul da Ásia"
+ },
+ "bar-headed-goose": {
+  "name": "Ganso-de-cabeça-listada",
+  "about": "Nidifica junto a lagos de montanha da Ásia Central e atravessa os Himalaias para passar o inverno na Índia, onde pasta frequentemente em campos de cultivo. O seu sangue transporta oxigénio com invulgar eficácia, o que o ajuda a voar a grande altitude.",
+  "size": "71–76 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Nidifica na Ásia Central; inverna no Sul da Ásia, para sul até à Índia peninsular"
+ },
+ "blue-bearded-bee-eater": {
+  "name": "Abelharuco-de-barba-azul",
+  "about": "Um abelharuco grande, das clareiras florestais das zonas montanhosas e não de terreno aberto. As longas penas azuis da garganta podem eriçar-se e formar a barba que lhe dá o nome.",
+  "size": "31–35 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Subcontinente indiano e partes do Sudeste Asiático"
+ },
+ "blue-tailed-bee-eater": {
+  "name": "Abelharuco-de-cauda-azul",
+  "about": "Vê-se geralmente perto da água, a apanhar abelhas, vespas e libélulas em voo e a batê-las contra um poleiro antes de as engolir. Nidifica em colónias, escavando túneis em margens arenosas de rios.",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "collared-dove": {
+  "name": "Rola-turca",
+  "about": "É a mesma rola que se espalhou pela Europa no século XX, tendo chegado à Grã-Bretanha em 1952. O nome latino decaocto, do grego «dezoito», imita o seu arrulho de três notas.",
+  "size": "Cerca de 32 cm de comprimento; envergadura 47–55 cm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Europa, Norte de África e Ásia; introduzida na América do Norte"
+ },
+ "dusky-eagle-owl": {
+  "name": "Bufo-fuliginoso",
+  "about": "Um grande bufo castanho-acinzentado, com penachos auriculares, encontrado muitas vezes em árvores velhas perto de água, aldeias e estradas arborizadas. Nidifica em velhos ninhos de ramos de outras aves grandes.",
+  "size": "48–53 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Do Paquistão e da Índia, para leste, até ao Sudeste Asiático"
+ },
+ "himalayan-whistling-thrush": {
+  "name": "Tordo-assobiador-azul",
+  "about": "Um tordo azul-violeta escuro, salpicado de azul mais claro, que se encontra ao longo de ribeiros de montanha, onde se alimenta de caracóis, caranguejos e insetos. O seu canto forte, semelhante a um assobio humano, ouve-se ao amanhecer e ao anoitecer.",
+  "size": "29–35 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Montanhas da Ásia Central e do Sul da Ásia, incluindo os Himalaias, até à China e ao Sudeste Asiático"
+ },
+ "hoopoe": {
+  "name": "Poupa",
+  "about": "Caminha por terrenos abertos, parando para sondar o solo com todo o comprimento do seu bico longo e curvo. O seu suave «up-up-up» é a origem provável do nome.",
+  "size": "25–32 cm de comprimento; envergadura 44–48 cm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Europa, Ásia e África"
+ },
+ "indian-roller": {
+  "name": "Rolieiro-indiano",
+  "about": "Pousa muitas vezes em fios e árvores à beira da estrada, em terreno aberto; o azul das asas parece baço em repouso, mas é vivo em voo. É a ave oficial de três estados indianos.",
+  "size": "30–34 cm de comprimento; envergadura 65–74 cm",
+  "status": "Quase Ameaçada (UICN)",
+  "range": "Da Ásia Ocidental ao subcontinente indiano"
+ },
+ "white-throated-kingfisher": {
+  "name": "Guarda-rios-de-peito-branco",
+  "about": "Caça muitas vezes longe da água, apanhando caranguejos, lagartos, rãs, roedores e até pequenas aves. Na época de reprodução, os machos emitem chamamentos fortes ao início da manhã, em telhados, fios e outros poleiros elevados.",
+  "size": "27–28 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Do Sinai, para leste, pelo subcontinente indiano até à China e à Indonésia"
+ },
+ "legge-s-hawk-eagle": {
+  "name": "Águia-gavião-do-ceilão",
+  "about": "Uma grande águia florestal com poupa, do sudoeste da Índia e do Sri Lanka, antes considerada uma subespécie da águia-gavião-montesa. Pode capturar presas tão pesadas como um pavão-indiano.",
+  "size": "67–86 cm de comprimento; fêmeas maiores do que os machos",
+  "range": "Sudoeste da Índia e Sri Lanka",
+  "endemicTo": "Gates Ocidentais e Sri Lanka"
+ },
+ "lesser-yellownape-woodpecker": {
+  "name": "Pica-pau-de-nuca-amarela-pequeno",
+  "about": "Deve o nome ao tufo amarelo-vivo da nuca; os machos têm também vermelho por cima do olho e um bigode vermelho. Consegue projetar a longa língua para apanhar insetos.",
+  "size": "Cerca de 27 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Subcontinente indiano e Sudeste Asiático"
+ },
+ "montagu-s-harrier": {
+  "name": "Tartaranhão-caçador",
+  "about": "O nome inglês, Montagu’s harrier, homenageia o naturalista britânico George Montagu. As aves do leste da área de nidificação passam o inverno na Índia, onde caçam em voo baixo e leve sobre pradarias e campos cultivados, seguindo trajetos regulares.",
+  "size": "43–47 cm de comprimento; envergadura 97–115 cm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Nidifica na Europa e na Ásia Central; inverna em África e no subcontinente indiano"
+ },
+ "mottled-wood-owl": {
+  "name": "Coruja-ocelada",
+  "about": "Uma coruja grande, sem penachos auriculares, com a face marcada por finas riscas concêntricas. Os casais são mais vocais ao amanhecer e ao anoitecer, quando macho e fêmea vocalizam em dueto.",
+  "size": "41–48 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Sobretudo na Índia, em arvoredos, jardins e bosques abertos"
+ },
+ "osprey": {
+  "name": "Águia-pesqueira",
+  "about": "Especialista em peixe: paira e depois mergulha de patas para a frente, segurando a presa com um dedo externo reversível. Passa o inverno em todo o Sul da Ásia; uma ave marcada na Noruega foi seguida até ao oeste da Índia.",
+  "size": "50–66 cm de comprimento; envergadura 127–180 cm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Quase todo o mundo; visitante de inverno em todo o Sul da Ásia"
+ },
+ "indian-paradise-flycatcher": {
+  "name": "Monarca-indiano",
+  "about": "Os machos adultos desenvolvem na cauda fitas que chegam aos 30 cm e existem nas formas ruiva e branca; as fêmeas e os machos jovens são ruivos e de cauda curta.",
+  "size": "19–22 cm de comprimento; nos machos adultos acrescem fitas na cauda até 30 cm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Subcontinente indiano, com populações nidificantes para norte até à Ásia Central"
+ },
+ "indian-peafowl": {
+  "name": "Pavão-indiano",
+  "about": "A ave nacional da Índia. A longa «cauda» do macho não é a cauda verdadeira, mas sim coberteiras supracaudais alongadas, que caem todos os anos depois da monção e voltam a estar crescidas por volta de fevereiro.",
+  "size": "Machos com cerca de 1,0–1,2 m de comprimento, ou 2,0–2,3 m com a longa «cauda»; fêmeas com cerca de 95 cm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Nativo do subcontinente indiano; introduzido noutros locais"
+ },
+ "pied-cuckoo": {
+  "name": "Cuco-jacobino",
+  "about": "Na Índia, a sua chegada é vista desde há muito como sinal da monção que se aproxima. É um parasita de ninhada: põe os ovos sobretudo em ninhos de zaragateiros, que tratam da cria.",
+  "size": "Cerca de 33–34 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "África e sul da Ásia"
+ },
+ "plain-prinia": {
+  "name": "Prínia-simples",
+  "about": "Uma pequena ave insetívora de cauda comprida que se esconde em ervas altas, caniços e matagais, geralmente denunciada pelo seu canto repetitivo, «tli-tli-tli». A cauda é mais comprida no inverno do que na época de reprodução.",
+  "size": "13–14 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Do Paquistão e da Índia ao sul da China e ao Sudeste Asiático"
+ },
+ "purple-heron": {
+  "name": "Garça-vermelha",
+  "about": "Mais discreta do que a garça-real, esconde-se nos caniçais e espera imóvel por peixes e rãs. Os dedos compridos permitem-lhe caminhar sobre a vegetação flutuante.",
+  "size": "78–97 cm de comprimento; envergadura 120–152 cm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "África, Europa e Ásia"
+ },
+ "red-whiskered-bulbul": {
+  "name": "Bulbul-de-faces-vermelhas",
+  "about": "Um bulbul de poupa, com uma mancha vermelha atrás do olho e a zona sob a cauda também vermelha, comum em florestas de montanha e jardins. Há populações introduzidas em lugares tão distantes como a Austrália, a Maurícia e a Florida.",
+  "size": "Cerca de 20 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Ásia tropical; introduzido em vários outros países"
+ },
+ "indian-rock-eagle-owl": {
+  "name": "Bufo-indiano",
+  "about": "Um grande bufo, com penachos auriculares, de colinas rochosas, ravinas e matagais, visto geralmente aos pares. O seu chamamento profundo e ressonante, de duas notas, ouve-se ao longe ao anoitecer, na época de reprodução.",
+  "size": "50–56 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Subcontinente indiano, a sul dos Himalaias"
+ },
+ "sri-lanka-bay-owl": {
+  "name": "Coruja-baia-do-ceilão",
+  "about": "Uma pequena coruja, estritamente noturna, da floresta perenifólia húmida, com disco facial em forma de coração. É tão discreta nos Gates Ocidentais que muitas vezes só se dá pela sua presença quando se encontra uma ave ferida.",
+  "size": "23–27 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Gates Ocidentais (sobretudo a sul de Goa) e Sri Lanka",
+  "endemicTo": "Gates Ocidentais e Sri Lanka"
+ },
+ "woolly-necked-stork": {
+  "name": "Cegonha-episcopal-asiática",
+  "about": "Alimenta-se sobretudo em terrenos agrícolas e zonas húmidas não protegidas, mais do que em reservas. Levantamentos que revelaram que é muito mais comum no Sul da Ásia do que se pensava levaram a que a espécie descesse de Vulnerável para Quase Ameaçada.",
+  "size": "86–95 cm de comprimento",
+  "status": "Quase Ameaçada (UICN)",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "baronet": {
+  "name": "Borboleta-baronete",
+  "about": "As suas lagartas alimentam-se de sal (Shorea robusta) e de tendu (Diospyros melanoxylon), a árvore cujas folhas servem para enrolar bidis (cigarros). A lagarta verde tem espinhos longos e plumosos de cada lado.",
+  "range": "Dos Baixos Himalaias ao sul da Índia; Sri Lanka",
+  "endemicTo": "Subcontinente indiano"
+ },
+ "common-map": {
+  "name": "Borboleta-mapa asiática",
+  "about": "Deve o nome às finas linhas pretas das asas claras, que lembram um mapa. Bebe em solo húmido e há registos de migrações no sul da Índia.",
+  "size": "Envergadura 58–70 mm",
+  "range": "Florestas de montanha dos Himalaias ao extremo sul da Índia, para leste até à China e ao Japão; evita as planícies secas"
+ },
+ "crimson-tip": {
+  "name": "Borboleta-de-pontas-carmesim",
+  "about": "Uma pequena borboleta branca com uma mancha vermelha na ponta de cada asa anterior, de cor muito variável, sobretudo nas fêmeas. As lagartas alimentam-se de arbustos da família da alcaparra, como Capparis, Cadaba e Maerua.",
+  "size": "Envergadura 45–52 mm",
+  "range": "De África, Arábia e Irão ao oeste e sul da Índia e ao Sri Lanka"
+ },
+ "large-salmon-arab": {
+  "name": "Borboleta-salmão (Colotis)",
+  "about": "Os machos são mais claros nas zonas desérticas e mais escuros onde a chuva é regular. Na Índia, as lagartas foram registadas em arbustos da família da alcaparra, como Cadaba fruticosa; noutros locais, em Capparis.",
+  "range": "Do Mediterrâneo Oriental e da Arábia, para leste, até à Índia e ao Sri Lanka"
+ },
+ "common-leopard-butterfly": {
+  "name": "Borboleta-leopardo-comum",
+  "about": "Uma borboleta amante do sol, que se aquece de asas bem abertas e bebe muitas vezes em grupo em solo húmido. Está ausente das zonas mais chuvosas da Índia durante a monção.",
+  "size": "Envergadura 50–55 mm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "África Subsariana e Sul e Sudeste da Ásia, até aos 3000 m nos Himalaias"
+ },
+ "southern-birdwing": {
+  "name": "Asa-de-pássaro-do-sul",
+  "about": "As lagartas alimentam-se de trepadeiras do género Aristolochia e armazenam as suas toxinas, pelo que os adultos são desagradáveis ao paladar dos predadores. Os adultos planam alto sobre as clareiras e descem a flores como Ixora e Lantana.",
+  "size": "Envergadura 140–190 mm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Gates Ocidentais e outras partes do sul da Índia",
+  "endemicTo": "Índia"
+ },
+ "tawny-coster": {
+  "name": "Borboleta-fulva (Acraea)",
+  "about": "Uma borboleta de voo lento e baixo que os predadores evitam: sabe mal e, quando atacada, finge-se de morta e segrega um fluido amarelo malcheiroso. As lagartas alimentam-se de passifloras e de outras plantas tóxicas.",
+  "size": "Envergadura 53–64 mm",
+  "range": "Sul e Sudeste da Ásia; chegou recentemente à Austrália"
+ },
+ "yellow-pansy": {
+  "name": "Junónia-amarela",
+  "about": "Os machos têm uma mancha azul brilhante em cada asa posterior, rodeada de preto. Vê-se geralmente em matagal aberto e pradaria.",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "África e Ásia tropical, incluindo a Índia"
+ },
+ "black-faced-langur": {
+  "name": "Langur-cinzento",
+  "about": "Os langures-cinzentos vivem em grupos que se alimentam sobretudo de folhas, tanto no chão como nas árvores. Os chitais mantêm-se muitas vezes perto deles, e as duas espécies respondem aos gritos de alarme uma da outra.",
+  "size": "Cabeça e corpo 51–79 cm, com a cauda mais comprida do que o corpo",
+  "range": "Subcontinente indiano"
+ },
+ "blackbuck": {
+  "name": "Antílope-negro",
+  "about": "Um antílope de planícies herbosas abertas, visto geralmente em manadas. Os machos adultos tornam-se castanho-escuros a pretos e têm longos chifres em saca-rolhas; as fêmeas são fulvas e geralmente sem chifres.",
+  "size": "Altura ao garrote 74–84 cm",
+  "status": "Pouco Preocupante (UICN, 2017)",
+  "range": "Índia e Nepal",
+  "endemicTo": "Subcontinente indiano"
+ },
+ "chital-herd": {
+  "name": "Chital",
+  "about": "As manadas de chitais são pouco coesas e mudam muitas vezes de composição, e só os machos têm hastes. As fêmeas e as crias soltam gritos persistentes quando avistam um predador, o que indica muitas vezes aos guias para onde olhar.",
+  "size": "Altura ao garrote: machos 90–100 cm, fêmeas 65–75 cm",
+  "status": "Pouco Preocupante (UICN, 2015)",
+  "range": "Índia, Nepal, Butão, Bangladexe e Sri Lanka",
+  "endemicTo": "Subcontinente indiano"
+ },
+ "asian-elephant": {
+  "name": "Elefante-asiático",
+  "about": "O maior animal terrestre da Ásia. As fêmeas e as crias deslocam-se em pequenos grupos de fêmeas aparentadas, ligados por redes sociais pouco rígidas, enquanto os machos adultos vivem sozinhos ou em grupos temporários de machos.",
+  "size": "Altura ao garrote: machos cerca de 2,75 m, fêmeas cerca de 2,4 m",
+  "status": "Em Perigo (UICN, 2020)",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "asian-elephant-tusker": {
+  "name": "Elefante-asiático",
+  "about": "Entre os elefantes-asiáticos, só os machos desenvolvem grandes presas. As fêmeas não as têm, ou têm pequenas presas rudimentares visíveis apenas com a boca aberta, e alguns machos, chamados makhnas, também não têm presas.",
+  "size": "Os machos pesam em média cerca de 4 toneladas",
+  "status": "Em Perigo (UICN, 2020)",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "nilgiri-tahr": {
+  "name": "Tahr-dos-nilgiris",
+  "about": "Uma cabra selvagem de montanha das encostas herbosas e escarpas do sul dos Gates Ocidentais. Os rebanhos alimentam-se de manhã e ao fim do dia e descansam nas cristas durante o dia; Eravikulam alberga a maior população. Os machos adultos, como este, são mais escuros do que as fêmeas e têm uma mancha clara em forma de sela no dorso, razão pela qual são chamados «saddlebacks» (dorso-de-sela).",
+  "size": "Machos com cerca de 100 cm ao garrote",
+  "status": "Em Perigo (UICN, 2008)",
+  "range": "Montes Nilgiris e Anamalai, sul dos Gates Ocidentais",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "indian-gaur": {
+  "name": "Gauro",
+  "about": "O maior dos bovinos selvagens, castanho-escuro, com a parte inferior das patas branca ou castanho-clara e uma crista alta atrás das espáduas. Onde não são perturbadas, as manadas alimentam-se de dia e são conduzidas por uma fêmea velha.",
+  "size": "Altura média ao garrote de 1,68 m (fêmeas) a 1,88 m (machos)",
+  "status": "Vulnerável (UICN, 2016)",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "indian-giant-squirrel": {
+  "name": "Esquilo-gigante-indiano",
+  "about": "Um esquilo grande e multicolor da parte alta da copa, que raramente desce ao chão. Salta até 6 m entre árvores e constrói os ninhos no alto de árvores grandes.",
+  "size": "Cabeça e corpo 25–50 cm, cauda do mesmo comprimento ou mais comprida",
+  "status": "Pouco Preocupante (UICN, 2016)",
+  "range": "Gates Ocidentais, Gates Orientais e Índia Central",
+  "endemicTo": "Índia"
+ },
+ "indian-leopard": {
+  "name": "Leopardo-indiano",
+  "about": "Onde há tigres, os leopardos capturam presas mais pequenas e mantêm-se nas margens entre o melhor habitat do tigre e as terras das aldeias. São trepadores ágeis, e os avistamentos são muitas vezes breves.",
+  "size": "Machos cerca de 50–77 kg, fêmeas cerca de 29–34 kg",
+  "status": "Quase Ameaçada (UICN, 2025)",
+  "range": "Subcontinente indiano"
+ },
+ "lion-tailed-macaque": {
+  "name": "Macaco-de-cauda-de-leão",
+  "about": "Um macaco preto da floresta tropical, com uma juba cinzenta ou prateada a emoldurar a face e uma cauda com tufo, como a de um leão. Os grupos veem-se geralmente no alto da copa da floresta perenifólia e só estão ativos de dia.",
+  "size": "Cabeça e corpo 42–61 cm; 2–10 kg",
+  "status": "Em Perigo (UICN, 2020)",
+  "range": "Gates Ocidentais",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "slender-loris": {
+  "name": "Lóris-delgado",
+  "about": "Um pequeno primata ativo apenas de noite, que se move de forma lenta e deliberada ao longo de ramos finos. No sul da Índia encontra-se muitas vezes em matagais de acácias e tamarindeiros perto de terrenos agrícolas.",
+  "size": "Cabeça e corpo 18–26 cm",
+  "status": "Quase Ameaçada (UICN, 2022)",
+  "range": "Sul da Índia e Sri Lanka",
+  "endemicTo": "Índia e Sri Lanka"
+ },
+ "sloth-bear": {
+  "name": "Urso-beiçudo",
+  "about": "Um urso preto de pelo hirsuto que se alimenta em grande parte de térmitas e formigas. Não tem incisivos superiores e possui lábios longos e móveis para sugar insetos; as mães transportam as crias pequenas às costas.",
+  "size": "Altura ao garrote 60–92 cm; machos 80–145 kg",
+  "status": "Vulnerável (UICN, 2020)",
+  "range": "Índia, Nepal e Sri Lanka",
+  "endemicTo": "Subcontinente indiano"
+ },
+ "smooth-coated-otter": {
+  "name": "Lontra-de-pelo-liso",
+  "about": "Vive em grupos de até 11 indivíduos ao longo de rios, lagos e albufeiras, alimentando-se sobretudo de peixe. No rio Moyar, abaixo dos Nilgiris, prefere troços rochosos e de corrente rápida com margens arenosas.",
+  "size": "Cabeça e corpo 59–64 cm; 7–11 kg",
+  "status": "Vulnerável (UICN, 2021)",
+  "range": "Sul e Sudeste da Ásia, com uma população isolada no Iraque"
+ },
+ "stripe-necked-mongoose": {
+  "name": "Mangusto-de-pescoço-listado",
+  "about": "Um mangusto com uma risca escura de cada lado do pescoço. É ativo de dia e alimenta-se de rãs, caranguejos, roedores, répteis e aves e, por vezes, de presas maiores, como trágulos e lebres.",
+  "size": "Cabeça e corpo 46–50 cm",
+  "status": "Pouco Preocupante (UICN, 2024)",
+  "range": "Gates Ocidentais e Sri Lanka",
+  "endemicTo": "Gates Ocidentais e Sri Lanka"
+ },
+ "bengal-tiger-on-the-move": {
+  "name": "Tigre-de-bengala",
+  "about": "Os tigres adultos são solitários e patrulham áreas vitais que marcam com o seu odor. Em safari, os gritos de alarme dos chitais e dos langures são muitas vezes o primeiro sinal de que há um tigre em movimento por perto.",
+  "size": "Altura ao garrote 90–110 cm",
+  "status": "Em Perigo (UICN, 2022)",
+  "range": "Índia, Nepal, Butão e Bangladexe"
+ },
+ "tiger-cub-resting": {
+  "name": "Tigre-de-bengala",
+  "about": "Os tigres jovens ficam com a mãe até cerca de dois anos, a aprender a caçar, antes de partirem à procura de território próprio.",
+  "size": "Adultos 90–110 cm ao garrote",
+  "status": "Em Perigo (UICN, 2022)",
+  "range": "Índia, Nepal, Butão e Bangladexe"
+ },
+ "tiger-cub": {
+  "name": "Tigre-de-bengala",
+  "about": "Uma cria pode matar a primeira presa por volta dos 11 meses, mas fica com a mãe até aos 18–24 meses. Os machos jovens tendem a tornar-se independentes mais cedo do que as fêmeas.",
+  "size": "Os machos adultos da Índia Central pesam em média cerca de 190 kg",
+  "status": "Em Perigo (UICN, 2022)",
+  "range": "Índia, Nepal, Butão e Bangladexe"
+ },
+ "tigress-with-cubs": {
+  "name": "Tigre-de-bengala",
+  "about": "A tigresa cuida sozinha das crias, geralmente duas ou três por ninhada. Ficam com ela cerca de dois anos e depois deixam a área vital da mãe para estabelecerem a sua.",
+  "size": "As fêmeas adultas da Índia Central pesam em média cerca de 132 kg",
+  "status": "Em Perigo (UICN, 2022)",
+  "range": "Índia, Nepal, Butão e Bangladexe"
+ },
+ "bengal-tiger": {
+  "name": "Tigre-de-bengala",
+  "about": "A estimativa de 2022 apontava para 3167–3682 tigres selvagens na Índia, com populações mais pequenas no Nepal, no Butão e no Bangladexe. Cada adulto ocupa uma área vital que marca com o seu odor.",
+  "size": "Comprimento total com cauda: machos 2,8–3,1 m, fêmeas 2,6–2,9 m",
+  "status": "Em Perigo (UICN, 2022)",
+  "range": "Índia, Nepal, Butão e Bangladexe"
+ },
+ "atlas-moth": {
+  "name": "Borboleta-atlas",
+  "about": "Os adultos desta borboleta noturna não têm peças bucais funcionais e vivem pouco tempo, à custa da gordura acumulada enquanto lagartas. As pontas recurvadas das asas anteriores lembram cabeças de cobra, e o movimento das asas acentua a semelhança.",
+  "size": "Envergadura 250–300 mm",
+  "range": "Sul, Leste e Sudeste da Ásia"
+ },
+ "indian-moon-moth": {
+  "name": "Borboleta-lua-indiana",
+  "about": "Os adultos desta borboleta noturna não têm peças bucais funcionais e vivem apenas cerca de uma semana. As lagartas alimentam-se de muitas árvores e arbustos, incluindo rododendro, cerejeira, nogueira e liquidâmbar.",
+  "range": "Da Índia, para leste, até ao Japão; para sul até ao Sri Lanka e a Bornéu"
+ },
+ "bamboo-forest": {
+  "name": "Floresta de bambu",
+  "about": "Os bambus são gramíneas gigantes que crescem em touceiras na floresta caducifólia húmida e seca. Muitas espécies só florescem ao fim de décadas, frequentemente todas ao mesmo tempo, e depois morrem.",
+  "range": "Florestas caducifólias húmidas e secas de toda a Índia",
+  "feature": "O bambu-macho (Dendrocalamus strictus), comum na floresta seca, atinge 6–18 m de altura"
+ },
+ "dry-deciduous-forest": {
+  "name": "Floresta caducifólia seca",
+  "about": "Árvores como a teca, Anogeissus latifolia e o incenso-indiano (Boswellia serrata) perdem as folhas ao longo do inverno e da primavera secos. A maior parte da chuva cai na monção, de junho a setembro.",
+  "range": "Planalto do Decão e Índia Central, na sombra pluviométrica dos Gates Ocidentais",
+  "feature": "Na Índia Central, abriga tigre, cão-selvagem-asiático, urso-beiçudo e gauro"
+ },
+ "indian-coral-tree": {
+  "name": "Eritrina-indiana",
+  "about": "Uma árvore espinhosa e caducifólia que floresce no fim do inverno ou no início da primavera, antes de surgirem as folhas novas, com densos cachos de flores carmesim.",
+  "size": "Até 27 m de altura",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Da África Oriental e do subcontinente indiano ao norte da Austrália e às Fiji"
+ },
+ "evergreen-forest": {
+  "name": "Floresta perenifólia",
+  "about": "Floresta alta, de vários estratos, que mantém a copa todo o ano. Nos Gates Ocidentais cresce nas encostas ocidentais, encharcadas de chuva, que recebem toda a força da monção de sudoeste.",
+  "range": "Gates Ocidentais, nordeste da Índia e ilhas Andamão e Nicobar",
+  "feature": "Copa fechada, que nunca fica despida; a precipitação nos Gates Ocidentais varia entre cerca de 1 e 9 m por ano"
+ },
+ "flame-of-the-forest": {
+  "name": "Chama-da-floresta",
+  "about": "Floresce no fim do inverno e na primavera, depois de perder a maior parte das folhas, embora não todos os anos. As flores vermelho-alaranjadas serviam outrora para fazer corantes para o Holi.",
+  "size": "Até 15 m de altura",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "glory-lily": {
+  "name": "Gloriosa",
+  "about": "Uma trepadeira que se agarra com gavinhas na ponta das folhas e floresce na estação das chuvas. É a flor oficial do estado de Tamil Nadu, e a maior parte da planta é altamente venenosa.",
+  "size": "Caules trepadores até 3–4 m de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "África e zonas tropicais do Sul e Sudeste da Ásia"
+ },
+ "grassland-shola-mosaic": {
+  "name": "Mosaico de pradaria e shola",
+  "about": "A floresta shola ocupa os vales abrigados e a pradaria cobre as encostas. O mosaico é o lar do tahr-dos-nilgiris e está ameaçado pelas acácias e pelos eucaliptos que se espalham a partir das plantações.",
+  "range": "Serras altas do sul dos Gates Ocidentais, como os montes Nilgiris, Anamalai e Palani",
+  "endemicTo": "Gates Ocidentais",
+  "feature": "O pólen das turfeiras dos Nilgiris sugere que o mosaico já existia há 35 000 anos"
+ },
+ "montane-shola-forest": {
+  "name": "Floresta shola de montanha",
+  "about": "Manchas de floresta perenifólia de porte baixo em vales altos e abrigados. As sholas retêm bem a água e são a nascente de muitos ribeiros e rios dos Gates Ocidentais.",
+  "range": "Sul e centro dos Gates Ocidentais, dos montes Nilgiris, Anamalai e Palani a Kudremukh",
+  "endemicTo": "Gates Ocidentais",
+  "feature": "Floresta de montanha de porte baixo, sobretudo acima dos 2000 m, localmente até cerca de 1600 m"
+ },
+ "nilgiri-rhododendron": {
+  "name": "Rododendro-dos-nilgiris",
+  "about": "Cresce disperso em pradarias abertas de altitude, onde resiste aos ventos fortes e aos incêndios de pradaria. Pensa-se que chegou a estas montanhas a partir dos Himalaias, durante os períodos frios da Idade do Gelo.",
+  "size": "Árvore até 10 m",
+  "range": "Montes Nilgiris, Anamalai e Palani",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "bronze-backed-tree-snake": {
+  "name": "Cobra-arborícola-de-dorso-bronzeado",
+  "about": "Uma cobra arborícola esguia, ativa de dia, que caça osgas, lagartos, rãs e pequenas aves entre os ramos. Não é venenosa e é inofensiva para as pessoas.",
+  "size": "Até cerca de 1,15 m de comprimento",
+  "status": "Pouco Preocupante (UICN, 2021)",
+  "range": "Índia, Sri Lanka, Nepal, Bangladexe e Paquistão"
+ },
+ "indian-chameleon": {
+  "name": "Camaleão-indiano",
+  "about": "Um trepador de arbustos e árvores, lento e oscilante, que apanha insetos com a língua comprida e pegajosa. Como os outros camaleões, agarra-se com patas em forma de pinça e cauda preênsil, e move cada olho de forma independente.",
+  "size": "Corpo até cerca de 18 cm, mais uma cauda até cerca de 20 cm",
+  "status": "Pouco Preocupante (UICN, 2014)",
+  "range": "Índia, Sri Lanka e Paquistão",
+  "endemicTo": "Subcontinente indiano"
+ },
+ "common-skink": {
+  "name": "Escinco-comum",
+  "about": "Um escinco amante do sol, ativo de dia, visto muitas vezes a aquecer-se ou a procurar alimento em rochas e terreno aberto antes de se esgueirar para um abrigo. Na Índia há várias espécies semelhantes do género Eutropis.",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "monitor-lizard": {
+  "name": "Varano",
+  "about": "Um lagarto grande, ativo de dia, que se aquece muitas vezes num tronco ou numa rocha ao sol da manhã. Os varanos têm visão apurada e costumam afastar-se muito antes de as pessoas se aproximarem."
+ },
+ "indian-star-tortoise": {
+  "name": "Tartaruga-estrelada-indiana",
+  "about": "Uma tartaruga terrestre de zonas secas e matagais, com uma carapaça alta de padrão estrelado que a ajuda a endireitar-se quando fica virada. A captura ilegal para o comércio de animais de estimação levou à proteção total no Apêndice I da CITES em 2019.",
+  "size": "Até cerca de 25 cm de comprimento",
+  "status": "Vulnerável (UICN, 2020)",
+  "range": "Índia, Sri Lanka e Paquistão",
+  "endemicTo": "Subcontinente indiano"
+ },
+ "giant-wood-spider": {
+  "name": "Aranha-gigante-da-seda-dourada",
+  "about": "As fêmeas tecem grandes teias verticais de seda amarelo-dourada, normalmente com 0,5–1 m de diâmetro. Os machos são minúsculos em comparação e passam facilmente despercebidos.",
+  "size": "Corpo da fêmea até 50 mm; machos 4–10 vezes mais pequenos",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Do Sul, Leste e Sudeste da Ásia à Austrália"
+ },
+ "indian-red-scorpion": {
+  "name": "Escorpião-vermelho-indiano",
+  "about": "Noturno e encontrado muitas vezes dentro e em redor das aldeias. A sua picada é uma emergência médica, sobretudo para as crianças, mas o tratamento hospitalar com o medicamento prazosina reduziu muito as mortes.",
+  "size": "Comprimento do corpo 50–90 mm",
+  "range": "Grande parte da Índia, leste do Paquistão e terras baixas do Nepal; registado recentemente no Sri Lanka",
+  "endemicTo": "Subcontinente indiano"
+ },
+ "man-faced-stink-bug": {
+  "name": "Percevejo-de-cara-humana",
+  "about": "Deve o nome ao padrão do dorso, que lembra um rosto. Junta-se em grandes grupos em arbustos; no norte dos Gates Ocidentais, esses grupos foram registados em Ixora e noutras plantas da floresta.",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "bronze-frog": {
+  "name": "Rã-bronzeada",
+  "about": "As rãs deste tipo eram outrora todas chamadas rã-bronzeada. Um estudo de 2014 dividiu-as em várias espécies: a verdadeira rã-bronzeada só vive no Sri Lanka, e as indianas pertencem a espécies aparentadas do género Indosylvirana."
+ },
+ "golden-backed-frog": {
+  "name": "Rã-de-dorso-dourado",
+  "about": "Uma de várias rãs-de-dorso-dourado muito semelhantes do sul da Índia e do Sri Lanka, encontrada geralmente perto da água. Várias só foram descritas em 2014, e muitas são difíceis de identificar no terreno.",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "broad-tailed-grassbird": {
+  "name": "Erveira-de-cauda-larga",
+  "about": "Uma pequena ave esquiva das ervas altas das montanhas mais elevadas. Na época de reprodução, os machos elevam-se no ar e cantam um trinado semelhante ao da laverca, em voo esvoaçante e com a cauda em leque.",
+  "size": "Cerca de 18 cm de comprimento",
+  "status": "Quase Ameaçada (UICN)",
+  "range": "Pradarias de montanha dos Gates Ocidentais",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "flame-throated-bulbul": {
+  "name": "Bulbul-de-garganta-laranja",
+  "about": "A ave oficial do estado de Goa, de cabeça preta, olho branco e garganta vermelho-alaranjada. Pequenos grupos alimentam-se de bagas e insetos na floresta perenifólia, por vezes em bandos de várias espécies.",
+  "size": "Cerca de 18 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Gates Ocidentais, do sul de Maharashtra e de Goa para sul",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "great-cormorant": {
+  "name": "Corvo-marinho-de-faces-brancas",
+  "about": "Vê-se muitas vezes pousado de asas abertas depois de mergulhar para pescar. Na época de reprodução, os adultos exibem manchas brancas nas coxas e plumas brancas na cabeça e no pescoço.",
+  "size": "70–102 cm de comprimento; envergadura 121–160 cm",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Grande parte da Europa, da Ásia e de África, Australásia e costa atlântica da América do Norte"
+ },
+ "great-indian-hornbill": {
+  "name": "Calau-bicórnio",
+  "about": "A fêmea fecha-se numa cavidade de árvore para nidificar e é alimentada pelo macho através de uma fenda estreita. O bater pesado das asas ouve-se de muito longe, um som comparado ao de um comboio a vapor.",
+  "size": "95–130 cm de comprimento; envergadura cerca de 152 cm",
+  "status": "Vulnerável (UICN)",
+  "range": "Gates Ocidentais e sopé dos Himalaias, para leste, pelo Sudeste Asiático até Samatra"
+ },
+ "malabar-grey-hornbill": {
+  "name": "Calau-malabar",
+  "about": "Um calau pequeno, sem casco sobre o bico, geralmente aos pares ou em pequenos grupos que se alimentam de figos. Os seus cacarejos e gargalhadas sonoras são muitas vezes o primeiro sinal da sua presença na floresta.",
+  "size": "45–58 cm de comprimento",
+  "status": "Vulnerável (UICN)",
+  "range": "Gates Ocidentais, aproximadamente de Nashik para sul",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "malabar-parakeet": {
+  "name": "Periquito-malabar",
+  "about": "Pequenos bandos atravessam velozmente as clareiras da floresta, com gritos estridentes diferentes dos de outros periquitos. Distingue-se pela plumagem cinzento-azulada e pela longa cauda azul de ponta amarela.",
+  "size": "36–38 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Gates Ocidentais e montes adjacentes do sudoeste da Índia",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "malabar-trogon": {
+  "name": "Republicano-malabar",
+  "about": "Pousa imóvel sob a copa, muitas vezes de costas voltadas, pelo que passa facilmente despercebido apesar das partes inferiores carmesim do macho. Alimenta-se exclusivamente de insetos.",
+  "size": "29–31 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Gates Ocidentais, montes da Índia Central, partes dos Gates Orientais e Sri Lanka",
+  "endemicTo": "Subcontinente indiano"
+ },
+ "malabar-whistling-thrush": {
+  "name": "Tordo-assobiador-do-malabar",
+  "about": "Conhecido como «whistling schoolboy» (o rapaz da escola que assobia) pelo canto ao amanhecer, um assobio de som muito humano. Alimenta-se ao longo de ribeiros rochosos da floresta e nidifica geralmente em cavidades na margem.",
+  "size": "25–30 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Gates Ocidentais e montes da Índia peninsular",
+  "endemicTo": "Índia"
+ },
+ "nilgiri-flycatcher": {
+  "name": "Papa-moscas-dos-nilgiris",
+  "about": "Um papa-moscas azul-índigo escuro da floresta shola de altitude, que pousa direito e agita a cauda enquanto vocaliza. Faz investidas para apanhar insetos, sobretudo a partir de poleiros baixos; a fêmea é menos vistosa.",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Montes mais altos dos Gates Ocidentais, sobretudo acima dos 1200 m",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "nilgiri-pipit": {
+  "name": "Petinha-dos-nilgiris",
+  "about": "Restrita a pradarias de montanha de erva curta com manchas pantanosas, sobretudo acima dos 1000 a 1500 m, no sul dos Gates Ocidentais. Tem cores ricas e é muito estriada para uma petinha.",
+  "status": "Vulnerável (UICN)",
+  "range": "Pradarias de montanha do sul dos Gates Ocidentais",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "nilgiri-wood-pigeon": {
+  "name": "Pombo-dos-nilgiris",
+  "about": "Um pombo grande e escuro da shola e da floresta perenifólia, que se identifica melhor pela mancha axadrezada a preto e branco na nuca. Alimenta-se sobretudo de frutos na copa da floresta.",
+  "size": "Cerca de 42 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Serras dos Gates Ocidentais",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "white-bellied-treepie": {
+  "name": "Pega-de-barriga-branca",
+  "about": "Um membro de cauda comprida da família dos corvos, que vive na floresta perenifólia densa e acompanha muitas vezes bandos mistos e drongos-de-raquetes-grandes. Ao vocalizar, inclina-se e deixa cair as asas.",
+  "size": "Cerca de 45–48 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Gates Ocidentais, sobretudo a sul de Goa",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "white-bellied-woodpecker": {
+  "name": "Pica-pau-de-barriga-branca",
+  "about": "Um dos maiores pica-paus da Ásia, também chamado, em inglês, «great black woodpecker» (grande pica-pau-preto). O seu tamborilar e os seus chamamentos são mais fortes do que os dos pica-paus mais pequenos, e nidifica em grandes árvores mortas.",
+  "size": "40–48 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Subcontinente indiano e Sudeste Asiático"
+ },
+ "white-cheeked-barbet": {
+  "name": "Barbudo-de-faces-brancas",
+  "about": "O seu monótono «cot-ru, cot-ru» torna-se forte e constante na época de reprodução. Alimenta-se sobretudo de figos e escava o ninho em ramos mortos.",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Gates Ocidentais e partes dos Gates Orientais",
+  "endemicTo": "Índia"
+ },
+ "yellow-throated-bulbul": {
+  "name": "Bulbul-de-garganta-amarela",
+  "about": "Um bulbul tímido de encostas íngremes, rochosas e cobertas de matagal, sobretudo a leste dos Gates Ocidentais, detetado muitas vezes por súbitas rajadas de chamamentos cacarejantes. A extração de granito ameaça partes do seu habitat.",
+  "size": "Cerca de 20 cm de comprimento",
+  "status": "Pouco Preocupante (UICN)",
+  "range": "Montes rochosos do sul da Índia peninsular",
+  "endemicTo": "Índia"
+ },
+ "asian-elephant-herd": {
+  "name": "Elefante-asiático",
+  "about": "Um grupo familiar tem normalmente cerca de três fêmeas adultas aparentadas e as suas crias. As crias nascem após uma gestação de 18–22 meses e mamam até aos três anos; os machos jovens partem na adolescência.",
+  "size": "Cria com cerca de 100 kg à nascença",
+  "status": "Em Perigo (UICN, 2020)",
+  "range": "Sul e Sudeste da Ásia"
+ },
+ "indian-wild-dog": {
+  "name": "Cão-selvagem-asiático (dhole)",
+  "about": "Os dholes vivem em clãs e caçam em conjunto, sobretudo ao início da manhã, sendo os chitais uma presa frequente. Várias fêmeas podem cuidar das crias na mesma toca.",
+  "size": "Altura ao garrote 42–50 cm; 10–21 kg",
+  "status": "Em Perigo (UICN, 2015)",
+  "range": "Grande parte da Índia a sul do Ganges; também Leste e Sudeste da Ásia"
+ },
+ "jungle-cat": {
+  "name": "Gato-da-selva",
+  "about": "Um gato sem manchas, cor de areia a cinzento, com pequenos tufos pretos nas orelhas, que vive sobretudo em zonas húmidas e vegetação densa junto à água. Ao contrário da maioria dos pequenos felinos, caça muitas vezes de dia.",
+  "size": "Cerca de 36 cm ao garrote; 2–16 kg",
+  "status": "Pouco Preocupante (UICN, 2021)",
+  "range": "Do Mediterrâneo Oriental ao Sul e Sudeste da Ásia"
+ },
+ "nilgiri-tahr-female": {
+  "name": "Tahr-dos-nilgiris",
+  "about": "As fêmeas são mais pequenas do que os machos e mantêm-se mais claras. Ambos os sexos têm chifres curvos, até cerca de 30 cm nas fêmeas, e as crias nascem geralmente em janeiro ou fevereiro.",
+  "size": "Chifres até cerca de 30 cm nas fêmeas",
+  "status": "Em Perigo (UICN, 2008)",
+  "range": "Montes Nilgiris e Anamalai, sul dos Gates Ocidentais",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "rhesus-macaque": {
+  "name": "Macaco-rhesus",
+  "about": "Um macaco sociável que vive em grupos de 20 a 200, tão à vontade em redor de templos e cidades como na floresta. Os grupos organizam-se em torno de famílias de fêmeas aparentadas.",
+  "size": "Cabeça e corpo 47–53 cm; 5,3–7,7 kg",
+  "status": "Pouco Preocupante (UICN, 2024)",
+  "range": "Sul, Centro e Sudeste da Ásia"
+ },
+ "ruddy-mongoose": {
+  "name": "Mangusto-ruivo",
+  "about": "Um mangusto florestal cuja cauda comprida tem a ponta escura, geralmente curvada para cima e visível à distância. Prefere a floresta densa e as suas orlas, mas aventura-se por vezes em arrozais e plantações de chá.",
+  "size": "Cabeça e corpo 40–45 cm; cauda com cerca de 36 cm",
+  "status": "Pouco Preocupante (UICN, 2024)",
+  "range": "Índia e Sri Lanka",
+  "endemicTo": "Índia e Sri Lanka"
+ },
+ "anaimalai-spiny-lizard": {
+  "name": "Lagarto-espinhoso-de-anaimalai",
+  "about": "Um lagarto de crista espinhosa das montanhas altas em redor de Munnar, que vive a cerca de 1700–2300 m em floresta de montanha e em arbustos, sebes e jardins.",
+  "status": "Pouco Preocupante (UICN, 2013)",
+  "range": "Montes Anaimalai e Palni",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "forest-calotes": {
+  "name": "Calotes-da-floresta",
+  "about": "Um lagarto arborícola das florestas de montanha da Índia peninsular, ativo de dia. Na época de reprodução, os machos ficam vermelho-tijolo na cabeça, na nuca e na bolsa da garganta.",
+  "size": "Até 30 cm com a cauda, geralmente cerca de 25 cm",
+  "status": "Pouco Preocupante (UICN, 2013)",
+  "range": "Gates Ocidentais, Gates Orientais e montes do Decão",
+  "endemicTo": "Índia"
+ },
+ "green-calotes": {
+  "name": "Calotes-verde",
+  "about": "Um lagarto arborícola grande, verde-vivo, geralmente com faixas transversais brancas, creme ou verde-escuras no corpo. Na época de reprodução, os machos ficam com a cabeça e a garganta vermelhas.",
+  "size": "50–65 cm com a longa cauda",
+  "status": "Pouco Preocupante (UICN, 2021)",
+  "range": "Gates Ocidentais, montes Shevaroy e Sri Lanka",
+  "endemicTo": "Sul da Índia e Sri Lanka"
+ },
+ "hump-nosed-pit-viper": {
+  "name": "Víbora-de-fossetas-de-nariz-arrebitado",
+  "about": "Uma pequena víbora-de-fossetas de focinho arrebitado que passa o dia escondida na folhada e é ativa sobretudo de noite. A sua mordedura tem importância médica, por isso só é observada com um guia e à distância.",
+  "size": "Geralmente 30–45 cm de comprimento",
+  "status": "Pouco Preocupante (UICN, 2021)",
+  "range": "Gates Ocidentais e Sri Lanka",
+  "endemicTo": "Gates Ocidentais e Sri Lanka"
+ },
+ "large-scaled-green-lizard": {
+  "name": "Lagarto-florestal-de-escamas-grandes",
+  "about": "Um lagarto arborícola grande da floresta tropical perenifólia, que se encontra de Agumbe, para sul, até aos montes Agasthyamalai. É ativo de dia e alimenta-se de insetos.",
+  "size": "Do focinho à cloaca até cerca de 13,6 cm, mais uma cauda comprida",
+  "status": "Pouco Preocupante (UICN, 2013)",
+  "range": "Gates Ocidentais, de Agumbe a Agasthyamalai",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "large-scaled-pit-viper": {
+  "name": "Víbora-de-fossetas-de-escamas-grandes",
+  "about": "Uma víbora-de-fossetas trepadora e de movimentos lentos das montanhas altas, raramente encontrada abaixo dos 1200 m, na floresta tropical e em plantações de chá, café e cardamomo. É venenosa, por isso só é observada com um guia e à distância.",
+  "size": "Até 68 cm de comprimento",
+  "status": "Quase Ameaçada (UICN, 2013)",
+  "range": "Sul dos Gates Ocidentais, a sul do passo de Palghat",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "malabar-pit-viper": {
+  "name": "Víbora-de-fossetas-do-malabar",
+  "about": "Uma víbora-de-fossetas da floresta dos Gates Ocidentais, ativa sobretudo de noite, mas por vezes vista de dia a aquecer-se em rochas ou ramos perto de ribeiros. É venenosa, por isso só é observada com um guia e à distância.",
+  "status": "Pouco Preocupante (UICN, 2013)",
+  "range": "Gates Ocidentais, cerca de 600–2000 m",
+  "endemicTo": "Gates Ocidentais"
+ },
+ "saw-scaled-viper": {
+  "name": "Víbora-de-escamas-serrilhadas",
+  "about": "Uma pequena víbora de matagais, rochas e solos arenosos, ativa sobretudo ao anoitecer e de noite. É uma das «quatro grandes» cobras de importância médica da Índia, por isso só é observada com um guia e à distância.",
+  "size": "Geralmente menos de 60 cm, até 80 cm",
+  "status": "Pouco Preocupante (UICN, 2021)",
+  "range": "Subcontinente indiano, Médio Oriente e Ásia Central"
+ }
+}

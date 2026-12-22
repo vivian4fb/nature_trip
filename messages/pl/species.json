@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Gatunki i galeria z terenu",
+    "description": "Czego szukają nasi przyrodnicy: od endemitów Ghatów Zachodnich i monsunowych żab po wielkie koty rezerwatów tygrysów. Galeria zdjęć z terenu."
+  },
+  "hero": {
+    "title": "Zwierzęta i rośliny, <accent>których szukamy</accent>",
+    "lede": "Endemiczne ptaki i ssaki Ghatów Zachodnich, monsunowe żaby i gady, motyle i ćmy, leśne rośliny i duże ssaki rezerwatów tygrysów. Po wybraniu grupy zobaczą Państwo tylko jej zdjęcia; cała galeria to {count} {count, plural, one {zdjęcie} few {zdjęcia} many {zdjęć} other {zdjęcia}} z terenu."
+  },
+  "credits": "Zdjęcia z terenu dostarczył zespół Wildory. <link>Autorzy zdjęć</link>",
+  "filter": {
+    "label": "Filtruj według grupy"
+  },
+  "tabs": {
+    "All": "Wszystkie",
+    "Birds": "Ptaki",
+    "Mammals": "Ssaki",
+    "Reptiles": "Gady",
+    "Amphibians": "Płazy",
+    "Butterflies & Moths": "Motyle i ćmy",
+    "Invertebrates": "Bezkręgowce",
+    "Flora": "Flora"
+  },
+  "categories": {
+    "Birds": "Ptaki",
+    "Mammals": "Ssaki",
+    "Reptiles": "Gady",
+    "Amphibians": "Płazy",
+    "Butterflies": "Motyle",
+    "Flora": "Flora"
+  },
+  "focus": {
+    "title": "Wybrane gatunki",
+    "endemic": "Endemit",
+    "threatened": "Zagrożony",
+    "habitat": "Siedlisko",
+    "fieldNote": "Notatka terenowa",
+    "show": "Pokaż: {name}",
+    "pause": "Wstrzymaj automatyczne przewijanie",
+    "resume": "Wznów automatyczne przewijanie"
+  },
+  "gallery": {
+    "allTitle": "Zdjęcia z terenu",
+    "count": "{count} {count, plural, one {zdjęcie} few {zdjęcia} many {zdjęć} other {zdjęcia}}. Wybrane zdjęcie można powiększyć."
+  },
+  "why": {
+    "title": "Dlaczego lokalne osobliwości są ważne",
+    "paragraphs": [
+      "Niektóre gatunki to szeroko rozprzestrzenione ikony; inne są związane z jednym regionem, siedliskiem, piętrem wysokości lub porą roku. Makak lwi i nilgiritar żyją w Ghatach Zachodnich i nigdzie indziej na Ziemi.",
+      "Gatunki endemiczne i zagrożone są szczególnie ważne, bo zależą od określonych siedlisk. Gdy te siedliska zostaną zdegradowane, drugiej szansy gdzie indziej może nie być.",
+      "Na naszych wyprawach szukamy endemitów i lokalnych osobliwości, na które jest szansa na danej trasie i w danym sezonie, a obserwacje prowadzimy etycznie i tak, by jak najmniej ingerować w przyrodę."
+    ]
+  },
+  "ethics": {
+    "title": "Etyczna obserwacja zwierząt",
+    "doTitle": "Co robimy",
+    "do": [
+      "Zachowujemy bezpieczny, pełen szacunku dystans od dzikich zwierząt",
+      "Fotografujemy etycznie, nie wywierając presji na zwierzęta dla ujęcia",
+      "Uczymy rozpoznawania gatunków po wyglądzie i po głosie",
+      "Szanujemy zachowanie zwierząt i ich siedliska",
+      "Przestrzegamy przepisów parków dotyczących pojazdów, tras i godzin"
+    ],
+    "dontTitle": "Czego nie robimy",
+    "dont": [
+      "Nie wabimy ptaków nagraniami głosów",
+      "Nie niepokoimy zwierząt przy gniazdach ani w okresie rozrodu",
+      "Nie dotykamy zwierząt, nie nęcimy ich i nie osaczamy",
+      "Nie zbieramy okazów ani jaj",
+      "Nie depczemy roślin dla zdjęcia"
+    ]
+  },
+  "cta": {
+    "title": "Szukają Państwo czegoś konkretnego?",
+    "lede": "Prosimy napisać, jakie gatunki najbardziej chcieliby Państwo zobaczyć. Podpowiemy, która wyprawa i jaki sezon dają największą szansę.",
+    "browseTrips": "Zobacz wyprawy",
+    "askWhatsApp": "Zapytaj na WhatsApp",
+    "whatsappMessage": "Dzień dobry, zależy mi na zobaczeniu konkretnego gatunku. Która wyprawa będzie odpowiednia?"
+  },
+  "index": {
+    "summary": "Sfotografowane gatunki i siedliska ({count}): nazwy, status i zasięg",
+    "intro": "Notatki do wszystkich powyższych zdjęć na jednej liście. Status podajemy według Czerwonej listy IUCN, jeśli gatunek ma w niej ocenę."
+  }
+}
